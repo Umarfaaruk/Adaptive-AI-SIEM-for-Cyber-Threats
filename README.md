@@ -1,237 +1,130 @@
-# Adaptive-AI-SIEM-for-Cyber-Threats
+# Adaptive AI SIEM for Cyber Threats
 
+A prototype Security Information and Event Management (SIEM) tool. It classifies a security log line as **Benign**, **Anomaly** or **Attack** with a CNN + LSTM model, and simulates federated learning, where several clients improve one model without sharing their logs.
 
-This repository contains the implementation of a smart **AI-powered Security Information and Event Management (SIEM)** system designed to detect and respond to evolving cyber threats. It leverages a **hybrid CNN + LSTM model** for log classification and integrates **Federated Learning** to train models across decentralized datasets securely and privately.
+![Dashboard with threat counts, model scores and recently classified logs](docs/dashboard.png)
 
----
+## Features
 
-## 📑 Table of Contents
+- Log classification with TF-IDF features and a CNN + LSTM model
+- Federated learning simulation with weighted averaging (FedAvg)
+- Django web app with registration, login, a dashboard and an admin site
+- Every prediction is saved to the database and to an audit log
+- Admins can train the model, run a federated round and download the processed dataset from the dashboard
 
-- [🧠 Introduction](#introduction)
-- [⚙️ Installation](#installation)
-- [🗂 Dataset](#dataset)
-- [🧼 Preprocessing](#preprocessing)
-- [🏗 Model Architecture](#model-architecture)
-- [🌐 Federated Learning Simulation](#federated-learning-simulation)
-- [💻 Web Interface (Django)](#web-interface-django)
-- [🧪 Testing the Model](#testing-the-model)
-- [📋 Threat Logging](#threat-logging)
-- [📈 Results](#results)
-- [🤝 Contributing](#contributing)
-- [📄 License](#license)
+Built with Python, TensorFlow, scikit-learn, pandas and Django 5.2. It uses SQLite by default and supports MySQL.
 
----
+## Getting started
 
-## 🧠 Introduction
-
-This project is a prototype for an **adaptive, intelligent SIEM system** that supports:
-
-- Log-based threat classification using a **hybrid CNN + LSTM** deep learning model
-- Text vectorization using **TF-IDF**
-- Simulated **Federated Learning** to preserve data locality across clients
-- A **Django-based web interface** for real-time predictions and admin training
-
-### 🛠 Built With
-
-- **TensorFlow 2.x**
-- **Scikit-learn**
-- **Pandas / NumPy**
-- **Django 3.x**
-- **MySQL**
-- **HTML/CSS**
-
----
-
-## ⚙️ Installation
-
-To set up the project and its dependencies:
-
-### 1. Clone the Repository
+You need Python 3.11 to 3.13.
 
 ```bash
-git clone https://github.com/your-username/adaptive-ai-siem.git
-cd adaptive-ai-siem
-````
+git clone https://github.com/Umarfaaruk/Adaptive-AI-SIEM-for-Cyber-Threats.git
+cd Adaptive-AI-SIEM-for-Cyber-Threats/backend
 
-### 2. Create a Virtual Environment & Install Dependencies
-
-```bash
-cd backend
+python -m venv .venv
+source .venv/bin/activate        # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
-```
 
-### 3. Set Up the MySQL Database
-
-* Create a MySQL database named `cyber_threat`
-* Update your `backend/cyber_threat/settings.py` with the correct database credentials
-
-### 4. Run Migrations & Launch the Server
-
-```bash
-python manage.py makemigrations
 python manage.py migrate
+python manage.py createsuperuser
+python -m ml.preprocessing
+python -m ml.train
 python manage.py runserver
 ```
 
----
+Open http://127.0.0.1:8000 and log in with the account you created. Accounts made on the registration page can classify logs, but only staff accounts can train the model.
 
-## 🗂 Dataset
+### Settings
 
-Place your dataset in the `datasets/` folder.
+The defaults work for local development. To change them, copy `backend/.env.example` to `backend/.env`. With `DJANGO_DEBUG=false` you must also set `DJANGO_SECRET_KEY`, run `python manage.py collectstatic`, and serve the app over HTTPS.
 
-* **`raw_event_logs.csv`** — Should contain:
+To use MySQL, create a database named `cyber_threat`, run `pip install -r requirements-mysql.txt`, and set `DB_ENGINE=mysql` and the other `DB_` values in `.env`.
 
-  * `log_content` (string): the security log message
-  * `threat_label` (categorical): one of **Benign**, **Anomaly**, or **Attack**
+## Dataset
 
-> ⚠️ Ensure your CSV is clean and encoded in UTF-8.
+`datasets/raw_event_logs.csv` has 2,250 **synthetic** log lines, generated from 90 templates by `python -m ml.generate_dataset`. It is there so that the project runs out of the box.
 
----
+To use your own logs, replace the file with a UTF-8 CSV that has these columns:
 
-## 🧼 Preprocessing
+| Column | Required | Content |
+| --- | --- | --- |
+| `log_content` | Yes | The log line |
+| `threat_label` | Yes | `Benign`, `Anomaly` or `Attack` |
+| `template_id` | No | Groups near-identical lines, so that a group is never in both the training and test rows |
 
-Preprocessing transforms raw log data into a numerical format using **TF-IDF**.
+## Machine learning pipeline
+
+Run these from `backend/`. Each step writes to `backend/artifacts/`.
+
+| Step | Command | Output |
+| --- | --- | --- |
+| 1. Preprocess | `python -m ml.preprocessing` | `cyber_event_profiles.csv`, `tfidf_vectorizer.pkl` |
+| 2. Train | `python -m ml.train` | `trained_model.keras` |
+| 3. Train clients | `python -m ml.federated_client` | `clients/client_model_*.keras` |
+| 4. Aggregate | `python -m ml.federated_aggregator` | `aggregated_model.keras` |
+
+Preprocessing masks IP addresses and numbers, then builds 100 TF-IDF features. The model applies a 1D convolution, max pooling, an LSTM and a dense softmax layer.
+
+In the federated step, the training rows are divided among three clients. Each client fine-tunes a copy of the trained model, and the server averages the weights in proportion to each client's row count. The web app uses the trained model unless `SIEM_ACTIVE_MODEL=federated` is set.
+
+## Results
+
+Measured on 450 synthetic lines from templates that were not used in training:
+
+| Model | Accuracy | Macro F1 |
+| --- | --- | --- |
+| Trained | 0.858 | 0.857 |
+| Federated | 0.884 | 0.884 |
+
+The test rows come from only 18 templates, so small differences between models are not meaningful. A plain logistic regression on the same features scores 0.876, so on this dataset the neural network has no clear advantage. These numbers say nothing about real traffic: train and test on real labelled logs before relying on the results.
+
+Steps 2 and 4 write precision, recall and confusion matrices to `backend/artifacts/metrics.json`.
+
+## Web routes
+
+| Route | Access | Purpose |
+| --- | --- | --- |
+| `/` | Public | Log in |
+| `/register/` | Public | Create an account |
+| `/dashboard/` | Logged in | Counts and recent logs |
+| `/Predict_CyberThreat_Type/` | Logged in | Classify a log |
+| `/train_model/` | Staff, POST | Preprocess and train |
+| `/federated_aggregation/` | Staff, POST | Train clients and aggregate |
+| `/Download_Trained_DataSets/` | Staff | Download the processed dataset |
+| `/admin/` | Staff | Django admin |
+
+Predictions are also written to `backend/logs/threat_logs.log`, one JSON entry per line after the timestamp.
+
+## Project structure
+
+```
+backend/
+  cyber_threat/   Django settings and root URLs
+  siem/           Web app: views, forms, models, audit log
+  ml/             Dataset generator, preprocessing, model, training, federated learning
+  tests/
+frontend/
+  templates/
+  static/
+datasets/         Input logs
+```
+
+## Tests
 
 ```bash
-python ml/preprocessing.py
+cd backend
+pip install -r requirements-dev.txt
+python manage.py test
+ruff check .. && ruff format --check ..
 ```
 
-This generates:
+## Limitations
 
-* `cyber_event_profiles.csv`: Processed log dataset
-* `tfidf_vectorizer.pkl`: Serialized vectorizer for inference
+- It classifies lines that you paste in. It does not collect logs from other systems.
+- Training runs inside the web request, which suits a demo and small datasets.
+- The federated clients are simulated on one machine.
 
----
+## Contributing
 
-## 🏗 Model Architecture
-
-The model architecture uses a combination of **CNN** and **LSTM**:
-
-* 🧩 **TF-IDF**: Converts log content into numerical features
-* 🧠 **CNN Layer**: Extracts local temporal patterns
-* 🔁 **LSTM Layer**: Learns sequential relationships in logs
-* 🎯 **Dense Softmax Output**: Predicts one of three classes
-
-To train the model manually:
-
-```bash
-python ml/model_cnn_lstm.py
-```
-
-Or via admin panel:
-
-```bash
-http://127.0.0.1:8000/train_model/
-```
-
----
-
-## 🌐 Federated Learning Simulation
-
-Federated Learning allows distributed training without centralizing raw data.
-
-### 1. Simulate Client-Side Training
-
-```bash
-python ml/federated_client.py
-```
-
-### 2. Perform Server-Side Aggregation
-
-```bash
-python ml/federated_aggregator.py
-```
-
-Or use the web endpoint:
-
-```
-http://127.0.0.1:8000/federated_aggregation/
-```
-
-Client models are saved as:
-`datasets/client_model_1.h5`, `client_model_2.h5`, etc.
-
----
-
-## 💻 Web Interface (Django)
-
-Access the prediction form at:
-
-```bash
-http://127.0.0.1:8000/Predict_CyberThreat_Type/
-```
-
-### Supported Views:
-
-* `Predict_CyberThreat_Type/` — User log prediction
-* `train_model/` — Trigger training on processed TF-IDF data
-* `federated_aggregation/` — Simulate server-side model merging
-
-### Templates Used:
-
-* `Predict_Form.html`
-* `Predict_Result.html`
-
----
-
-## 🧪 Testing the Model
-
-The Django view `Predict_CyberThreat_Type`:
-
-* Loads the `tfidf_vectorizer.pkl` and trained `.h5` model
-* Transforms user input
-* Predicts class using `model.predict()`
-
-### Sample Inference Code:
-
-```python
-tfidf_vector = tfidf.transform([log_input]).toarray().reshape(1, 100, 1)
-prediction = model.predict(tfidf_vector)
-result = labels[np.argmax(prediction)]
-```
-
----
-
-## 📋 Threat Logging
-
-Each prediction is logged for auditing:
-
-```python
-# utils/logger.py
-log_threat(input_data, result)
-```
-
-Logs are stored at:
-
-```
-logs/threat_logs.log
-```
-
-Each log entry includes a timestamp, log text, and predicted label.
-
----
-
-## 📈 Results
-
-Performance metrics can be visualized using:
-
-* 🟢 Accuracy vs Loss plots
-* 🔵 Confusion Matrix
-* 🟡 Precision / Recall / F1-Score
-
-Use `TensorBoard` or `matplotlib` to enhance visual feedback.
-
----
-
-## 🤝 Contributing
-
-We welcome community contributions!
-
-### Contribution Guide
-
-1. 🍴 Fork this repository
-2. 🌿 Create a new branch (`feature/your-feature`)
-3. 💾 Commit your changes
-4. 🚀 Push and open a pull request
-
-Your suggestions are appreciated to improve this system.
+Fork the repository, create a branch, and open a pull request with a short description of the change.

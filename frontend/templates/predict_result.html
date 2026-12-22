@@ -1,0 +1,24 @@
+{% extends "base.html" %}
+{% block title %}{{ result.label }} | Adaptive AI SIEM{% endblock %}
+{% block width %}medium{% endblock %}
+{% block content %}
+<h1>Prediction</h1>
+<section class="panel">
+    <p class="verdict {{ result.label }}">{{ result.label }}</p>
+    {% for label, score in result.probabilities %}
+    <div class="score">
+        <span>{{ label }}</span>
+        <meter min="0" max="1" value="{{ score|stringformat:'.4f' }}" aria-label="{{ label }} score"></meter>
+        <span class="number">{% widthratio score 1 100 %}%</span>
+    </div>
+    {% endfor %}
+</section>
+<section class="panel">
+    <h2>Log line</h2>
+    <pre class="log">{{ log_text }}</pre>
+</section>
+<div class="actions">
+    <a class="button" href="{% url 'Predict_CyberThreat_Type' %}">Try another log</a>
+    <a class="button quiet" href="{% url 'dashboard' %}">Back to dashboard</a>
+</div>
+{% endblock %}

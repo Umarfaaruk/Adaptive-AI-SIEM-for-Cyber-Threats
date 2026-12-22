@@ -1,0 +1,2251 @@
+log_content,threat_label,template_id
+Accepted password for frank from 203.0.113.127 port 6981 ssh2,Benign,benign-01
+"Unusual login time for erin on web-01, outside business hours",Anomaly,anomaly-03
+POST /api/orders HTTP/1.1 201 created successfully for frank,Benign,benign-09
+Exploit attempt CVE-2021-44228 jndi ldap payload from 203.0.113.109,Attack,attack-20
+Command injection payload ; cat /etc/passwd blocked from 198.51.100.123,Attack,attack-30
+"Service account backup logged in interactively, unusual behaviour",Anomaly,anomaly-24
+"SQL injection detected: UNION SELECT password FROM users, source 198.51.100.193",Attack,attack-06
+"Unusual number of 404 responses for 192.0.2.194, 174 in one minute",Anomaly,anomaly-19
+GET /search?q=<script>alert(820)</script> XSS attempt from 198.51.100.146,Attack,attack-07
+"Service account backup logged in interactively, unusual behaviour",Anomaly,anomaly-24
+"Service account backup logged in interactively, unusual behaviour",Anomaly,anomaly-24
+Unauthorized access attempt blocked for grace from 198.51.100.218,Attack,attack-23
+DNS query for intranet.example.com from 203.0.113.39 resolved in 198 ms,Benign,benign-19
+User erin logged in successfully from 198.51.100.232,Benign,benign-03
+SQL injection attempt blocked from 198.51.100.75: ' OR 1=1 -- in login form,Attack,attack-05
+USB storage device connected to hr-laptop for the first time by bob,Anomaly,anomaly-26
+Unusual user agent seen from 203.0.113.219 on web-02,Anomaly,anomaly-27
+GET /search?q=<script>alert(75)</script> XSS attempt from 192.0.2.26,Attack,attack-07
+"Multiple failed login attempts for admin from 192.0.2.191, account locked",Attack,attack-04
+"Directory traversal attack detected on web-01, path ../../etc/shadow",Attack,attack-10
+"Unusual login time for carol on dc-01, outside business hours",Anomaly,anomaly-03
+"Disk check completed on db-01, status healthy",Benign,benign-28
+"Unexpected increase in failed logins for frank, 429 above baseline",Anomaly,anomaly-30
+session closed for user alice,Benign,benign-06
+Command injection payload ; cat /etc/passwd blocked from 198.51.100.234,Attack,attack-30
+Unusual volume of file downloads by dave on db-01,Anomaly,anomaly-06
+Firewall allowed outbound connection from 203.0.113.77 port 443,Benign,benign-29
+POST /api/orders HTTP/1.1 201 created successfully for erin,Benign,benign-09
+DHCP lease renewed for 192.0.2.194 on db-01,Benign,benign-18
+Unusual user agent seen from 203.0.113.106 on dc-01,Anomaly,anomaly-27
+"Unusual login time for alice on web-02, outside business hours",Anomaly,anomaly-03
+Unauthorized access attempt blocked for erin from 198.51.100.155,Attack,attack-23
+"User dave logged out, session closed after 488 minutes",Benign,benign-04
+Scheduled backup of web-01 completed successfully in 538 seconds,Benign,benign-11
+CPU usage normal at 47 percent on db-01,Benign,benign-27
+Nmap port scan detected from 192.0.2.53 against web-02,Attack,attack-18
+"Certificate for hr-laptop renewed successfully, valid for 95 days",Benign,benign-20
+"Web shell upload attempt detected on web-01, malicious file blocked",Attack,attack-29
+USB storage device connected to dc-01 for the first time by frank,Anomaly,anomaly-26
+"User frank logged out, session closed after 827 minutes",Benign,benign-04
+Nmap port scan detected from 203.0.113.208 against file-01,Attack,attack-18
+Phishing email with malicious attachment detected for erin,Attack,attack-25
+USB storage device connected to db-01 for the first time by heidi,Anomaly,anomaly-26
+"Unusual number of 404 responses for 198.51.100.87, 857 in one minute",Anomaly,anomaly-19
+GET /search?q=<script>alert(25)</script> XSS attempt from 198.51.100.84,Attack,attack-07
+Accepted password for heidi from 192.0.2.64 port 49847 ssh2,Benign,benign-01
+POST /api/orders HTTP/1.1 201 created successfully for heidi,Benign,benign-09
+DNS query for intranet.example.com from 203.0.113.165 resolved in 504 ms,Benign,benign-19
+Scheduled backup of dc-01 completed successfully in 416 seconds,Benign,benign-11
+session closed for user dave,Benign,benign-06
+NTP time synchronized on web-02 with server 198.51.100.129,Benign,benign-30
+Unusual volume of file downloads by frank on db-01,Anomaly,anomaly-06
+"Multiple failed login attempts for admin from 198.51.100.44, account locked",Attack,attack-04
+"Unexpected increase in failed logins for erin, 725 above baseline",Anomaly,anomaly-30
+GET /search?q=<script>alert(183)</script> XSS attempt from 192.0.2.173,Attack,attack-07
+Firewall allowed outbound connection from 192.0.2.36 port 443,Benign,benign-29
+"Antivirus scan completed on file-01, no threats found",Benign,benign-17
+"Unusual number of 404 responses for 192.0.2.128, 820 in one minute",Anomaly,anomaly-19
+Phishing email with malicious attachment detected for dave,Attack,attack-25
+Backup job started on web-02 by scheduled task,Benign,benign-12
+Accepted password for erin from 203.0.113.185 port 8531 ssh2,Benign,benign-01
+Unauthorized access attempt blocked for frank from 198.51.100.43,Attack,attack-23
+Failed password for invalid user frank from 198.51.100.214 port 48212 ssh2,Attack,attack-02
+Firewall allowed outbound connection from 198.51.100.202 port 443,Benign,benign-29
+"Directory traversal attack detected on web-01, path ../../etc/shadow",Attack,attack-10
+"Malware detected on dc-01, trojan payload quarantined",Attack,attack-12
+Command and control traffic detected from db-01 to 198.51.100.38,Attack,attack-14
+Antivirus definitions updated successfully on dc-01,Benign,benign-16
+Unusual database query volume from heidi on hr-laptop,Anomaly,anomaly-22
+"Brute force attack detected, 424 failed password attempts from 192.0.2.82",Attack,attack-03
+"VPN session for frank from unknown device 203.0.113.168, first time seen",Anomaly,anomaly-04
+CPU usage unusually high at 498 percent on db-01 outside business hours,Anomaly,anomaly-10
+"Unusual number of 404 responses for 203.0.113.246, 94 in one minute",Anomaly,anomaly-19
+"Malware detected on web-02, trojan payload quarantined",Attack,attack-12
+"Antivirus scan completed on db-01, no threats found",Benign,benign-17
+"Port scan detected from 192.0.2.203, 11 ports probed on web-02",Attack,attack-17
+User bob changed password successfully,Benign,benign-21
+"Brute force attack detected, 3 failed password attempts from 203.0.113.116",Attack,attack-03
+Unusual volume of file downloads by dave on dc-01,Anomaly,anomaly-06
+"SQL injection detected: UNION SELECT password FROM users, source 198.51.100.217",Attack,attack-06
+"Unusual number of 404 responses for 192.0.2.142, 395 in one minute",Anomaly,anomaly-19
+"DNS queries from 192.0.2.170 above normal baseline, 745 per minute",Anomaly,anomaly-18
+SQL injection attempt blocked from 203.0.113.210: ' OR 1=1 -- in login form,Attack,attack-05
+Account bob inactive for 438 days suddenly logged in from 203.0.113.9,Anomaly,anomaly-21
+File report_885.pdf opened by bob on web-02,Benign,benign-24
+"Port scan detected from 192.0.2.6, 47 ports probed on hr-laptop",Attack,attack-17
+"Web shell upload attempt detected on file-01, malicious file blocked",Attack,attack-29
+"Email delivered to alice from newsletter, status sent",Benign,benign-23
+Large email attachment sent by frank to unknown external address,Anomaly,anomaly-23
+Command and control traffic detected from file-01 to 198.51.100.244,Attack,attack-14
+Malicious powershell encoded payload executed on dc-01,Attack,attack-26
+Accepted publickey for bob from 192.0.2.13 port 43762 ssh2,Benign,benign-02
+Unexpected configuration change on file-01 by erin,Anomaly,anomaly-15
+"Port scan detected from 192.0.2.146, 967 ports probed on dc-01",Attack,attack-17
+Memory usage on db-01 deviates from normal baseline by 52 percent,Anomaly,anomaly-11
+POST /api/orders HTTP/1.1 201 created successfully for erin,Benign,benign-09
+"VPN session for carol from unknown device 203.0.113.214, first time seen",Anomaly,anomaly-04
+"Unexpected traffic spike on file-01, 538 connections per second",Anomaly,anomaly-08
+"Brute force attack detected, 868 failed password attempts from 198.51.100.115",Attack,attack-03
+Unusual user agent seen from 198.51.100.238 on mail-01,Anomaly,anomaly-27
+Scheduled backup of dc-01 completed successfully in 9 seconds,Benign,benign-11
+New unknown device 203.0.113.60 connected to network segment 299,Anomaly,anomaly-14
+Unusual outbound connection from web-02 to 198.51.100.80 on uncommon port 52517,Anomaly,anomaly-09
+Command and control traffic detected from hr-laptop to 198.51.100.17,Attack,attack-14
+"Failed password for root from 198.51.100.103 port 65376 ssh2, attempt 792",Attack,attack-01
+"Antivirus scan completed on dc-01, no threats found",Benign,benign-17
+Large email attachment sent by heidi to unknown external address,Anomaly,anomaly-23
+Backup job started on db-01 by scheduled task,Benign,benign-12
+Remote code execution exploit attempt blocked on web-01 from 192.0.2.40,Attack,attack-21
+GET /../../etc/passwd directory traversal attempt from 192.0.2.244,Attack,attack-09
+GET /index.html HTTP/1.1 200 665 from 198.51.100.243,Benign,benign-07
+"Failed password for root from 198.51.100.55 port 7107 ssh2, attempt 525",Attack,attack-01
+Print job 138 completed for heidi,Benign,benign-25
+"VPN session for erin from unknown device 203.0.113.149, first time seen",Anomaly,anomaly-04
+session closed for user dave,Benign,benign-06
+"Web shell upload attempt detected on file-01, malicious file blocked",Attack,attack-29
+Nmap port scan detected from 198.51.100.185 against web-02,Attack,attack-18
+"API usage by bob deviates from baseline, 828 requests per minute",Anomaly,anomaly-20
+"Certificate for web-02 renewed successfully, valid for 506 days",Benign,benign-20
+"Disk check completed on web-02, status healthy",Benign,benign-28
+"SYN flood detected, 50 packets per second from 192.0.2.82",Attack,attack-16
+"API usage by carol deviates from baseline, 688 requests per minute",Anomaly,anomaly-20
+"SYN flood detected, 331 packets per second from 192.0.2.170",Attack,attack-16
+"Software update installed successfully on file-01, version 803",Benign,benign-15
+"Unexpected increase in failed logins for bob, 216 above baseline",Anomaly,anomaly-30
+GET /static/style.css HTTP/1.1 200 393 from 192.0.2.157,Benign,benign-08
+Service sshd restarted by scheduled maintenance on web-02,Benign,benign-14
+"SYN flood detected, 134 packets per second from 198.51.100.179",Attack,attack-16
+Unknown process running on hr-laptop with unusual memory usage,Anomaly,anomaly-13
+"Email delivered to alice from newsletter, status sent",Benign,benign-23
+Trojan malware beacon to command and control server 192.0.2.162 from file-01,Attack,attack-13
+Antivirus definitions updated successfully on web-02,Benign,benign-16
+"VPN session for erin from unknown device 192.0.2.174, first time seen",Anomaly,anomaly-04
+"DDoS attack detected on db-01, SYN flood from 192.0.2.197",Attack,attack-15
+File report_733.pdf opened by carol on web-02,Benign,benign-24
+"Software update installed successfully on web-01, version 430",Benign,benign-15
+Malicious powershell encoded payload executed on file-01,Attack,attack-26
+XSS attack payload <script> blocked in comment form from 203.0.113.47,Attack,attack-08
+GET /search?q=<script>alert(314)</script> XSS attempt from 203.0.113.224,Attack,attack-07
+session opened for user bob by (uid=0),Benign,benign-05
+session opened for user heidi by (uid=0),Benign,benign-05
+Unexpected restart of service postfix on web-02,Anomaly,anomaly-12
+Unusual outbound connection from web-02 to 192.0.2.1 on uncommon port 35320,Anomaly,anomaly-09
+Unauthorized access attempt blocked for grace from 192.0.2.49,Attack,attack-23
+GET /health HTTP/1.1 200 OK response time 33 ms,Benign,benign-10
+"Software update installed successfully on db-01, version 163",Benign,benign-15
+Password reset completed for alice through self service portal,Benign,benign-22
+Unauthorized access attempt blocked for alice from 192.0.2.234,Attack,attack-23
+"Service account sshd logged in interactively, unusual behaviour",Anomaly,anomaly-24
+Unknown process running on db-01 with unusual memory usage,Anomaly,anomaly-13
+Unauthorized access attempt blocked for frank from 192.0.2.206,Attack,attack-23
+Unexpected restart of service postfix on file-01,Anomaly,anomaly-12
+"Unexpected traffic spike on web-01, 648 connections per second",Anomaly,anomaly-08
+"Multiple failed login attempts for admin from 198.51.100.50, account locked",Attack,attack-04
+GET /health HTTP/1.1 200 OK response time 148 ms,Benign,benign-10
+session opened for user dave by (uid=0),Benign,benign-05
+POST /api/orders HTTP/1.1 201 created successfully for bob,Benign,benign-09
+"Clock drift of 714 seconds detected on file-01, unexpected deviation",Anomaly,anomaly-25
+Data exfiltration detected from db-01 to malicious address 198.51.100.154,Attack,attack-28
+"Service account nginx logged in interactively, unusual behaviour",Anomaly,anomaly-24
+"User alice logged out, session closed after 595 minutes",Benign,benign-04
+"Rare parent process started shell on dc-01, unusual behaviour",Anomaly,anomaly-29
+Nmap port scan detected from 198.51.100.188 against hr-laptop,Attack,attack-18
+DNS query for intranet.example.com from 203.0.113.13 resolved in 8 ms,Benign,benign-19
+Outbound traffic from file-01 is 701 percent above baseline,Anomaly,anomaly-07
+"Failed password for root from 198.51.100.202 port 15978 ssh2, attempt 143",Attack,attack-01
+VPN session established for heidi from 198.51.100.16 during business hours,Benign,benign-26
+"Antivirus scan completed on db-01, no threats found",Benign,benign-17
+Privilege escalation exploit detected on file-01 by bob,Attack,attack-19
+"Login for alice from new country at unusual hour, source 203.0.113.81",Anomaly,anomaly-01
+Print job 145 completed for dave,Benign,benign-25
+"VPN session for bob from unknown device 192.0.2.218, first time seen",Anomaly,anomaly-04
+Large email attachment sent by dave to unknown external address,Anomaly,anomaly-23
+"DNS queries from 203.0.113.232 above normal baseline, 790 per minute",Anomaly,anomaly-18
+"Service account postfix logged in interactively, unusual behaviour",Anomaly,anomaly-24
+Data exfiltration detected from mail-01 to malicious address 203.0.113.36,Attack,attack-28
+Accepted publickey for heidi from 198.51.100.56 port 64509 ssh2,Benign,benign-02
+Backup size for web-01 deviates 126 percent from normal,Anomaly,anomaly-28
+"Unexpected increase in failed logins for grace, 231 above baseline",Anomaly,anomaly-30
+"User alice accessed 623 files in one minute, above normal baseline",Anomaly,anomaly-05
+Remote code execution exploit attempt blocked on file-01 from 203.0.113.148,Attack,attack-21
+User bob logged in from two different locations within 954 minutes,Anomaly,anomaly-02
+"Rare parent process started shell on dc-01, unusual behaviour",Anomaly,anomaly-29
+User frank logged in from two different locations within 209 minutes,Anomaly,anomaly-02
+"Multiple failed login attempts for admin from 203.0.113.102, account locked",Attack,attack-04
+Password reset completed for grace through self service portal,Benign,benign-22
+"User grace logged out, session closed after 763 minutes",Benign,benign-04
+DNS query for intranet.example.com from 198.51.100.235 resolved in 381 ms,Benign,benign-19
+"DNS queries from 192.0.2.173 above normal baseline, 853 per minute",Anomaly,anomaly-18
+"Unexpected increase in failed logins for heidi, 851 above baseline",Anomaly,anomaly-30
+GET /index.html HTTP/1.1 200 481 from 198.51.100.113,Benign,benign-07
+Accepted password for frank from 192.0.2.55 port 60867 ssh2,Benign,benign-01
+"Clock drift of 175 seconds detected on hr-laptop, unexpected deviation",Anomaly,anomaly-25
+"DNS queries from 203.0.113.73 above normal baseline, 199 per minute",Anomaly,anomaly-18
+GET /static/style.css HTTP/1.1 200 937 from 203.0.113.122,Benign,benign-08
+Backup size for db-01 deviates 448 percent from normal,Anomaly,anomaly-28
+Accepted publickey for alice from 192.0.2.104 port 48748 ssh2,Benign,benign-02
+SQL injection attempt blocked from 203.0.113.18: ' OR 1=1 -- in login form,Attack,attack-05
+Unauthorized login attempt detected on mail-01 from 192.0.2.57,Attack,attack-24
+Accepted password for alice from 192.0.2.130 port 40477 ssh2,Benign,benign-01
+USB storage device connected to hr-laptop for the first time by grace,Anomaly,anomaly-26
+DHCP lease renewed for 192.0.2.26 on web-02,Benign,benign-18
+Credential dumping with mimikatz detected on web-02,Attack,attack-27
+Failed password for invalid user alice from 203.0.113.166 port 9136 ssh2,Attack,attack-02
+"Clock drift of 641 seconds detected on db-01, unexpected deviation",Anomaly,anomaly-25
+"User carol accessed 152 files in one minute, above normal baseline",Anomaly,anomaly-05
+New scheduled task created on db-01 at unusual hour by erin,Anomaly,anomaly-16
+Command and control traffic detected from file-01 to 192.0.2.109,Attack,attack-14
+Memory usage on mail-01 deviates from normal baseline by 871 percent,Anomaly,anomaly-11
+"Unexpected increase in failed logins for heidi, 790 above baseline",Anomaly,anomaly-30
+"Malware detected on db-01, trojan payload quarantined",Attack,attack-12
+Phishing email with malicious attachment detected for frank,Attack,attack-25
+New unknown device 203.0.113.170 connected to network segment 718,Anomaly,anomaly-14
+Firewall allowed outbound connection from 192.0.2.81 port 443,Benign,benign-29
+"User heidi accessed 3 files in one minute, above normal baseline",Anomaly,anomaly-05
+Unauthorized login attempt detected on hr-laptop from 198.51.100.143,Attack,attack-24
+"Disk check completed on dc-01, status healthy",Benign,benign-28
+Unusual database query volume from carol on file-01,Anomaly,anomaly-22
+"User erin logged out, session closed after 748 minutes",Benign,benign-04
+Malicious powershell encoded payload executed on db-01,Attack,attack-26
+Credential dumping with mimikatz detected on web-02,Attack,attack-27
+Backup job started on db-01 by scheduled task,Benign,benign-12
+Outbound traffic from web-02 is 858 percent above baseline,Anomaly,anomaly-07
+"Service account sshd logged in interactively, unusual behaviour",Anomaly,anomaly-24
+"Directory traversal attack detected on web-01, path ../../etc/shadow",Attack,attack-10
+New scheduled task created on mail-01 at unusual hour by bob,Anomaly,anomaly-16
+"Service account postfix logged in interactively, unusual behaviour",Anomaly,anomaly-24
+Scheduled backup of web-02 completed successfully in 648 seconds,Benign,benign-11
+POST /api/orders HTTP/1.1 201 created successfully for dave,Benign,benign-09
+NTP time synchronized on web-01 with server 198.51.100.114,Benign,benign-30
+Unexpected configuration change on mail-01 by heidi,Anomaly,anomaly-15
+"Software update installed successfully on dc-01, version 740",Benign,benign-15
+Outbound traffic from db-01 is 904 percent above baseline,Anomaly,anomaly-07
+Account bob inactive for 246 days suddenly logged in from 192.0.2.252,Anomaly,anomaly-21
+Service nginx started successfully on hr-laptop,Benign,benign-13
+Unusual user agent seen from 203.0.113.95 on db-01,Anomaly,anomaly-27
+DHCP lease renewed for 203.0.113.31 on web-02,Benign,benign-18
+DHCP lease renewed for 203.0.113.234 on file-01,Benign,benign-18
+"Brute force attack detected, 254 failed password attempts from 203.0.113.173",Attack,attack-03
+CPU usage normal at 173 percent on web-01,Benign,benign-27
+Backup job started on web-02 by scheduled task,Benign,benign-12
+Reverse shell payload detected on mail-01 connecting to 198.51.100.237 port 13676,Attack,attack-22
+Trojan malware beacon to command and control server 192.0.2.155 from dc-01,Attack,attack-13
+"Login for alice from new country at unusual hour, source 192.0.2.107",Anomaly,anomaly-01
+User frank logged in successfully from 192.0.2.118,Benign,benign-03
+New scheduled task created on file-01 at unusual hour by heidi,Anomaly,anomaly-16
+Outbound traffic from mail-01 is 650 percent above baseline,Anomaly,anomaly-07
+"DDoS attack detected on file-01, SYN flood from 192.0.2.254",Attack,attack-15
+DNS query for intranet.example.com from 203.0.113.173 resolved in 827 ms,Benign,benign-19
+Backup size for dc-01 deviates 281 percent from normal,Anomaly,anomaly-28
+GET /index.html HTTP/1.1 200 754 from 192.0.2.228,Benign,benign-07
+Backup size for file-01 deviates 506 percent from normal,Anomaly,anomaly-28
+Remote code execution exploit attempt blocked on hr-laptop from 203.0.113.26,Attack,attack-21
+CPU usage unusually high at 427 percent on file-01 outside business hours,Anomaly,anomaly-10
+"Unexpected traffic spike on hr-laptop, 279 connections per second",Anomaly,anomaly-08
+session opened for user alice by (uid=0),Benign,benign-05
+Malicious powershell encoded payload executed on dc-01,Attack,attack-26
+Reverse shell payload detected on db-01 connecting to 192.0.2.20 port 33414,Attack,attack-22
+"Failed password for root from 198.51.100.195 port 3454 ssh2, attempt 678",Attack,attack-01
+Unusual outbound connection from dc-01 to 192.0.2.68 on uncommon port 6215,Anomaly,anomaly-09
+Service nginx started successfully on web-02,Benign,benign-13
+Unusual outbound connection from hr-laptop to 203.0.113.116 on uncommon port 18858,Anomaly,anomaly-09
+Print job 550 completed for carol,Benign,benign-25
+"Unusual login time for erin on dc-01, outside business hours",Anomaly,anomaly-03
+"User bob accessed 230 files in one minute, above normal baseline",Anomaly,anomaly-05
+"Antivirus scan completed on file-01, no threats found",Benign,benign-17
+"Rare parent process started shell on web-02, unusual behaviour",Anomaly,anomaly-29
+"SYN flood detected, 893 packets per second from 198.51.100.176",Attack,attack-16
+Exploit attempt CVE-2021-44228 jndi ldap payload from 198.51.100.135,Attack,attack-20
+"Unexpected traffic spike on dc-01, 990 connections per second",Anomaly,anomaly-08
+GET /health HTTP/1.1 200 OK response time 331 ms,Benign,benign-10
+Backup job started on mail-01 by scheduled task,Benign,benign-12
+"Email delivered to dave from newsletter, status sent",Benign,benign-23
+Command injection payload ; cat /etc/passwd blocked from 192.0.2.131,Attack,attack-30
+Unauthorized access attempt blocked for frank from 192.0.2.148,Attack,attack-23
+User dave logged in successfully from 203.0.113.28,Benign,benign-03
+DNS query for intranet.example.com from 203.0.113.185 resolved in 550 ms,Benign,benign-19
+Phishing email with malicious attachment detected for heidi,Attack,attack-25
+"SYN flood detected, 231 packets per second from 203.0.113.31",Attack,attack-16
+Print job 273 completed for frank,Benign,benign-25
+session closed for user bob,Benign,benign-06
+Data exfiltration detected from db-01 to malicious address 198.51.100.90,Attack,attack-28
+Unexpected configuration change on db-01 by alice,Anomaly,anomaly-15
+GET /index.html HTTP/1.1 200 986 from 192.0.2.24,Benign,benign-07
+"Disk check completed on mail-01, status healthy",Benign,benign-28
+Unexpected configuration change on mail-01 by bob,Anomaly,anomaly-15
+"Failed password for root from 203.0.113.44 port 6609 ssh2, attempt 274",Attack,attack-01
+NTP time synchronized on hr-laptop with server 198.51.100.254,Benign,benign-30
+DHCP lease renewed for 198.51.100.60 on web-02,Benign,benign-18
+"Directory traversal attack detected on dc-01, path ../../etc/shadow",Attack,attack-10
+GET /static/style.css HTTP/1.1 200 131 from 198.51.100.247,Benign,benign-08
+Backup job started on hr-laptop by scheduled task,Benign,benign-12
+Unusual user agent seen from 203.0.113.222 on dc-01,Anomaly,anomaly-27
+XSS attack payload <script> blocked in comment form from 203.0.113.103,Attack,attack-08
+"API usage by erin deviates from baseline, 198 requests per minute",Anomaly,anomaly-20
+Unauthorized login attempt detected on hr-laptop from 203.0.113.20,Attack,attack-24
+Exploit attempt CVE-2021-44228 jndi ldap payload from 203.0.113.38,Attack,attack-20
+"User heidi logged out, session closed after 126 minutes",Benign,benign-04
+Phishing email with malicious attachment detected for frank,Attack,attack-25
+GET /../../etc/passwd directory traversal attempt from 203.0.113.84,Attack,attack-09
+Memory usage on mail-01 deviates from normal baseline by 293 percent,Anomaly,anomaly-11
+"Unexpected increase in failed logins for heidi, 745 above baseline",Anomaly,anomaly-30
+New unknown device 203.0.113.74 connected to network segment 625,Anomaly,anomaly-14
+"Rare parent process started shell on mail-01, unusual behaviour",Anomaly,anomaly-29
+Privilege escalation exploit detected on web-01 by carol,Attack,attack-19
+Phishing email with malicious attachment detected for bob,Attack,attack-25
+Data exfiltration detected from file-01 to malicious address 198.51.100.168,Attack,attack-28
+Password reset completed for grace through self service portal,Benign,benign-22
+"Email delivered to erin from newsletter, status sent",Benign,benign-23
+Unauthorized login attempt detected on web-02 from 192.0.2.88,Attack,attack-24
+Reverse shell payload detected on web-02 connecting to 203.0.113.125 port 29431,Attack,attack-22
+"Malware detected on mail-01, trojan payload quarantined",Attack,attack-12
+"API usage by carol deviates from baseline, 568 requests per minute",Anomaly,anomaly-20
+"Web shell upload attempt detected on dc-01, malicious file blocked",Attack,attack-29
+New unknown device 198.51.100.105 connected to network segment 83,Anomaly,anomaly-14
+New unknown device 203.0.113.148 connected to network segment 619,Anomaly,anomaly-14
+session opened for user bob by (uid=0),Benign,benign-05
+Accepted password for erin from 192.0.2.179 port 28720 ssh2,Benign,benign-01
+"Service account postfix logged in interactively, unusual behaviour",Anomaly,anomaly-24
+Command and control traffic detected from web-01 to 192.0.2.135,Attack,attack-14
+Service nginx started successfully on file-01,Benign,benign-13
+Phishing email with malicious attachment detected for alice,Attack,attack-25
+Malicious powershell encoded payload executed on web-01,Attack,attack-26
+Command and control traffic detected from file-01 to 192.0.2.136,Attack,attack-14
+Large email attachment sent by alice to unknown external address,Anomaly,anomaly-23
+Unknown process running on web-02 with unusual memory usage,Anomaly,anomaly-13
+Command and control traffic detected from file-01 to 203.0.113.26,Attack,attack-14
+"Unusual login time for heidi on file-01, outside business hours",Anomaly,anomaly-03
+"Directory traversal attack detected on db-01, path ../../etc/shadow",Attack,attack-10
+"Web shell upload attempt detected on dc-01, malicious file blocked",Attack,attack-29
+"Software update installed successfully on mail-01, version 519",Benign,benign-15
+Unauthorized login attempt detected on web-02 from 198.51.100.99,Attack,attack-24
+VPN session established for dave from 198.51.100.137 during business hours,Benign,benign-26
+Unexpected configuration change on db-01 by frank,Anomaly,anomaly-15
+"Service account sshd logged in interactively, unusual behaviour",Anomaly,anomaly-24
+"VPN session for erin from unknown device 192.0.2.82, first time seen",Anomaly,anomaly-04
+Unauthorized login attempt detected on file-01 from 203.0.113.156,Attack,attack-24
+GET /health HTTP/1.1 200 OK response time 849 ms,Benign,benign-10
+New unknown device 198.51.100.187 connected to network segment 986,Anomaly,anomaly-14
+DHCP lease renewed for 198.51.100.173 on web-01,Benign,benign-18
+USB storage device connected to mail-01 for the first time by grace,Anomaly,anomaly-26
+File report_71.pdf opened by carol on dc-01,Benign,benign-24
+"User heidi logged out, session closed after 732 minutes",Benign,benign-04
+Unusual volume of file downloads by erin on file-01,Anomaly,anomaly-06
+Backup size for web-01 deviates 311 percent from normal,Anomaly,anomaly-28
+Account heidi inactive for 405 days suddenly logged in from 192.0.2.109,Anomaly,anomaly-21
+Unusual volume of file downloads by carol on web-01,Anomaly,anomaly-06
+"SQL injection detected: UNION SELECT password FROM users, source 203.0.113.245",Attack,attack-06
+DNS query for intranet.example.com from 198.51.100.204 resolved in 82 ms,Benign,benign-19
+Unusual user agent seen from 192.0.2.22 on dc-01,Anomaly,anomaly-27
+Command injection payload ; cat /etc/passwd blocked from 192.0.2.117,Attack,attack-30
+"Unusual login time for erin on web-01, outside business hours",Anomaly,anomaly-03
+Trojan malware beacon to command and control server 203.0.113.253 from web-01,Attack,attack-13
+"DDoS attack detected on web-02, SYN flood from 192.0.2.203",Attack,attack-15
+"DNS queries from 192.0.2.135 above normal baseline, 703 per minute",Anomaly,anomaly-18
+XSS attack payload <script> blocked in comment form from 198.51.100.30,Attack,attack-08
+Unexpected restart of service backup on web-01,Anomaly,anomaly-12
+Service nginx started successfully on web-01,Benign,benign-13
+"Rare parent process started shell on mail-01, unusual behaviour",Anomaly,anomaly-29
+Trojan malware beacon to command and control server 198.51.100.36 from hr-laptop,Attack,attack-13
+session closed for user erin,Benign,benign-06
+Scheduled backup of web-01 completed successfully in 787 seconds,Benign,benign-11
+"Port scan detected from 203.0.113.66, 643 ports probed on hr-laptop",Attack,attack-17
+"Malware detected on hr-laptop, trojan payload quarantined",Attack,attack-12
+Privilege escalation exploit detected on web-02 by erin,Attack,attack-19
+"Service account nginx logged in interactively, unusual behaviour",Anomaly,anomaly-24
+"Web shell upload attempt detected on dc-01, malicious file blocked",Attack,attack-29
+Account bob inactive for 921 days suddenly logged in from 192.0.2.21,Anomaly,anomaly-21
+Accepted password for frank from 203.0.113.18 port 4027 ssh2,Benign,benign-01
+Print job 723 completed for bob,Benign,benign-25
+"Unexpected increase in failed logins for frank, 140 above baseline",Anomaly,anomaly-30
+SQL injection attempt blocked from 203.0.113.145: ' OR 1=1 -- in login form,Attack,attack-05
+VPN session established for grace from 192.0.2.47 during business hours,Benign,benign-26
+"Malware detected on web-01, trojan payload quarantined",Attack,attack-12
+Nmap port scan detected from 203.0.113.128 against mail-01,Attack,attack-18
+GET /../../etc/passwd directory traversal attempt from 203.0.113.115,Attack,attack-09
+NTP time synchronized on file-01 with server 203.0.113.36,Benign,benign-30
+"SQL injection detected: UNION SELECT password FROM users, source 203.0.113.49",Attack,attack-06
+Service sshd restarted by scheduled maintenance on file-01,Benign,benign-14
+"Unusual login time for erin on file-01, outside business hours",Anomaly,anomaly-03
+CPU usage unusually high at 985 percent on dc-01 outside business hours,Anomaly,anomaly-10
+"API usage by grace deviates from baseline, 398 requests per minute",Anomaly,anomaly-20
+Service nginx started successfully on hr-laptop,Benign,benign-13
+Unexpected restart of service nginx on file-01,Anomaly,anomaly-12
+session closed for user frank,Benign,benign-06
+"API usage by frank deviates from baseline, 55 requests per minute",Anomaly,anomaly-20
+Unusual user agent seen from 192.0.2.103 on dc-01,Anomaly,anomaly-27
+"Malware detected on dc-01, trojan payload quarantined",Attack,attack-12
+Unusual volume of file downloads by erin on dc-01,Anomaly,anomaly-06
+Account carol inactive for 644 days suddenly logged in from 192.0.2.134,Anomaly,anomaly-21
+GET /health HTTP/1.1 200 OK response time 981 ms,Benign,benign-10
+session opened for user erin by (uid=0),Benign,benign-05
+GET /health HTTP/1.1 200 OK response time 378 ms,Benign,benign-10
+Failed password for invalid user frank from 198.51.100.29 port 8945 ssh2,Attack,attack-02
+"User frank logged out, session closed after 915 minutes",Benign,benign-04
+USB storage device connected to mail-01 for the first time by erin,Anomaly,anomaly-26
+Antivirus definitions updated successfully on file-01,Benign,benign-16
+Unexpected configuration change on web-02 by carol,Anomaly,anomaly-15
+"Unusual login time for dave on db-01, outside business hours",Anomaly,anomaly-03
+Account heidi inactive for 87 days suddenly logged in from 198.51.100.127,Anomaly,anomaly-21
+Remote code execution exploit attempt blocked on hr-laptop from 192.0.2.95,Attack,attack-21
+Reverse shell payload detected on web-01 connecting to 198.51.100.163 port 42410,Attack,attack-22
+"Unusual number of 404 responses for 192.0.2.45, 53 in one minute",Anomaly,anomaly-19
+"SYN flood detected, 762 packets per second from 203.0.113.208",Attack,attack-16
+"Unexpected traffic spike on dc-01, 347 connections per second",Anomaly,anomaly-08
+"Rare parent process started shell on web-02, unusual behaviour",Anomaly,anomaly-29
+New unknown device 192.0.2.15 connected to network segment 359,Anomaly,anomaly-14
+"DDoS attack detected on web-02, SYN flood from 203.0.113.163",Attack,attack-15
+File report_513.pdf opened by bob on mail-01,Benign,benign-24
+XSS attack payload <script> blocked in comment form from 203.0.113.137,Attack,attack-08
+Memory usage on web-01 deviates from normal baseline by 143 percent,Anomaly,anomaly-11
+User erin added to admin group outside change window,Anomaly,anomaly-17
+Unusual user agent seen from 198.51.100.226 on mail-01,Anomaly,anomaly-27
+"Ransomware activity detected on web-01, 755 files encrypted",Attack,attack-11
+XSS attack payload <script> blocked in comment form from 198.51.100.119,Attack,attack-08
+"Clock drift of 133 seconds detected on db-01, unexpected deviation",Anomaly,anomaly-25
+Antivirus definitions updated successfully on web-01,Benign,benign-16
+Backup job started on db-01 by scheduled task,Benign,benign-12
+CPU usage unusually high at 566 percent on web-02 outside business hours,Anomaly,anomaly-10
+Unauthorized access attempt blocked for alice from 192.0.2.27,Attack,attack-23
+"Web shell upload attempt detected on db-01, malicious file blocked",Attack,attack-29
+CPU usage unusually high at 331 percent on file-01 outside business hours,Anomaly,anomaly-10
+New unknown device 198.51.100.159 connected to network segment 572,Anomaly,anomaly-14
+USB storage device connected to web-02 for the first time by carol,Anomaly,anomaly-26
+Unusual database query volume from bob on file-01,Anomaly,anomaly-22
+Outbound traffic from dc-01 is 984 percent above baseline,Anomaly,anomaly-07
+Command injection payload ; cat /etc/passwd blocked from 192.0.2.237,Attack,attack-30
+"Web shell upload attempt detected on web-02, malicious file blocked",Attack,attack-29
+DHCP lease renewed for 203.0.113.197 on web-01,Benign,benign-18
+"User frank logged out, session closed after 923 minutes",Benign,benign-04
+User grace logged in from two different locations within 463 minutes,Anomaly,anomaly-02
+"Disk check completed on web-01, status healthy",Benign,benign-28
+User heidi logged in from two different locations within 512 minutes,Anomaly,anomaly-02
+Data exfiltration detected from mail-01 to malicious address 192.0.2.140,Attack,attack-28
+CPU usage unusually high at 840 percent on db-01 outside business hours,Anomaly,anomaly-10
+Unexpected restart of service nginx on dc-01,Anomaly,anomaly-12
+"Disk check completed on hr-laptop, status healthy",Benign,benign-28
+CPU usage normal at 36 percent on web-02,Benign,benign-27
+Backup size for web-01 deviates 364 percent from normal,Anomaly,anomaly-28
+User erin logged in successfully from 192.0.2.171,Benign,benign-03
+"Unexpected traffic spike on dc-01, 881 connections per second",Anomaly,anomaly-08
+POST /api/orders HTTP/1.1 201 created successfully for frank,Benign,benign-09
+USB storage device connected to file-01 for the first time by carol,Anomaly,anomaly-26
+USB storage device connected to web-02 for the first time by carol,Anomaly,anomaly-26
+Outbound traffic from mail-01 is 512 percent above baseline,Anomaly,anomaly-07
+VPN session established for frank from 198.51.100.89 during business hours,Benign,benign-26
+Phishing email with malicious attachment detected for frank,Attack,attack-25
+CPU usage normal at 862 percent on dc-01,Benign,benign-27
+Malicious powershell encoded payload executed on web-01,Attack,attack-26
+User carol added to admin group outside change window,Anomaly,anomaly-17
+Failed password for invalid user dave from 198.51.100.171 port 52455 ssh2,Attack,attack-02
+Credential dumping with mimikatz detected on web-01,Attack,attack-27
+User erin changed password successfully,Benign,benign-21
+User heidi added to admin group outside change window,Anomaly,anomaly-17
+Privilege escalation exploit detected on web-02 by alice,Attack,attack-19
+Trojan malware beacon to command and control server 192.0.2.10 from hr-laptop,Attack,attack-13
+"Software update installed successfully on mail-01, version 294",Benign,benign-15
+Firewall allowed outbound connection from 203.0.113.207 port 443,Benign,benign-29
+"SYN flood detected, 977 packets per second from 198.51.100.135",Attack,attack-16
+Unusual user agent seen from 198.51.100.121 on dc-01,Anomaly,anomaly-27
+Unexpected restart of service backup on web-01,Anomaly,anomaly-12
+"User grace accessed 716 files in one minute, above normal baseline",Anomaly,anomaly-05
+CPU usage unusually high at 707 percent on dc-01 outside business hours,Anomaly,anomaly-10
+Phishing email with malicious attachment detected for dave,Attack,attack-25
+"Software update installed successfully on file-01, version 529",Benign,benign-15
+Command and control traffic detected from mail-01 to 203.0.113.176,Attack,attack-14
+"Software update installed successfully on db-01, version 633",Benign,benign-15
+Password reset completed for bob through self service portal,Benign,benign-22
+"Brute force attack detected, 95 failed password attempts from 198.51.100.98",Attack,attack-03
+Remote code execution exploit attempt blocked on db-01 from 203.0.113.62,Attack,attack-21
+"Ransomware activity detected on hr-laptop, 366 files encrypted",Attack,attack-11
+User bob logged in successfully from 192.0.2.130,Benign,benign-03
+Command and control traffic detected from dc-01 to 198.51.100.174,Attack,attack-14
+"Unexpected increase in failed logins for alice, 249 above baseline",Anomaly,anomaly-30
+Exploit attempt CVE-2021-44228 jndi ldap payload from 192.0.2.40,Attack,attack-20
+"SYN flood detected, 260 packets per second from 198.51.100.141",Attack,attack-16
+"SQL injection detected: UNION SELECT password FROM users, source 192.0.2.37",Attack,attack-06
+Account alice inactive for 137 days suddenly logged in from 203.0.113.139,Anomaly,anomaly-21
+GET /../../etc/passwd directory traversal attempt from 192.0.2.159,Attack,attack-09
+New scheduled task created on dc-01 at unusual hour by bob,Anomaly,anomaly-16
+"Web shell upload attempt detected on web-01, malicious file blocked",Attack,attack-29
+"Service account backup logged in interactively, unusual behaviour",Anomaly,anomaly-24
+"SQL injection detected: UNION SELECT password FROM users, source 203.0.113.248",Attack,attack-06
+Unusual user agent seen from 192.0.2.77 on db-01,Anomaly,anomaly-27
+Trojan malware beacon to command and control server 192.0.2.168 from web-02,Attack,attack-13
+GET /search?q=<script>alert(875)</script> XSS attempt from 192.0.2.113,Attack,attack-07
+Unusual volume of file downloads by heidi on mail-01,Anomaly,anomaly-06
+Remote code execution exploit attempt blocked on db-01 from 203.0.113.111,Attack,attack-21
+CPU usage normal at 398 percent on mail-01,Benign,benign-27
+GET /static/style.css HTTP/1.1 200 969 from 192.0.2.19,Benign,benign-08
+GET /search?q=<script>alert(567)</script> XSS attempt from 203.0.113.151,Attack,attack-07
+Data exfiltration detected from web-02 to malicious address 203.0.113.210,Attack,attack-28
+Firewall allowed outbound connection from 198.51.100.163 port 443,Benign,benign-29
+Unexpected configuration change on file-01 by frank,Anomaly,anomaly-15
+"Unusual number of 404 responses for 192.0.2.237, 39 in one minute",Anomaly,anomaly-19
+User heidi logged in from two different locations within 665 minutes,Anomaly,anomaly-02
+session opened for user frank by (uid=0),Benign,benign-05
+Command and control traffic detected from db-01 to 192.0.2.97,Attack,attack-14
+"Antivirus scan completed on hr-laptop, no threats found",Benign,benign-17
+Privilege escalation exploit detected on db-01 by alice,Attack,attack-19
+session closed for user heidi,Benign,benign-06
+Account heidi inactive for 546 days suddenly logged in from 192.0.2.121,Anomaly,anomaly-21
+Unusual volume of file downloads by heidi on web-02,Anomaly,anomaly-06
+CPU usage unusually high at 283 percent on file-01 outside business hours,Anomaly,anomaly-10
+"VPN session for bob from unknown device 203.0.113.190, first time seen",Anomaly,anomaly-04
+Memory usage on web-02 deviates from normal baseline by 153 percent,Anomaly,anomaly-11
+"Directory traversal attack detected on dc-01, path ../../etc/shadow",Attack,attack-10
+"Multiple failed login attempts for admin from 198.51.100.246, account locked",Attack,attack-04
+"Ransomware activity detected on web-02, 555 files encrypted",Attack,attack-11
+User carol added to admin group outside change window,Anomaly,anomaly-17
+"Login for grace from new country at unusual hour, source 192.0.2.34",Anomaly,anomaly-01
+"Unexpected traffic spike on mail-01, 268 connections per second",Anomaly,anomaly-08
+SQL injection attempt blocked from 198.51.100.151: ' OR 1=1 -- in login form,Attack,attack-05
+"Port scan detected from 192.0.2.117, 662 ports probed on web-01",Attack,attack-17
+"Antivirus scan completed on web-02, no threats found",Benign,benign-17
+"API usage by dave deviates from baseline, 206 requests per minute",Anomaly,anomaly-20
+Account carol inactive for 43 days suddenly logged in from 198.51.100.251,Anomaly,anomaly-21
+Outbound traffic from db-01 is 591 percent above baseline,Anomaly,anomaly-07
+CPU usage unusually high at 721 percent on dc-01 outside business hours,Anomaly,anomaly-10
+GET /../../etc/passwd directory traversal attempt from 192.0.2.114,Attack,attack-09
+Unauthorized access attempt blocked for carol from 192.0.2.230,Attack,attack-23
+"Unexpected increase in failed logins for heidi, 357 above baseline",Anomaly,anomaly-30
+session closed for user alice,Benign,benign-06
+Large email attachment sent by frank to unknown external address,Anomaly,anomaly-23
+Large email attachment sent by heidi to unknown external address,Anomaly,anomaly-23
+Unauthorized access attempt blocked for grace from 198.51.100.127,Attack,attack-23
+"Unexpected increase in failed logins for erin, 607 above baseline",Anomaly,anomaly-30
+GET /health HTTP/1.1 200 OK response time 100 ms,Benign,benign-10
+Unauthorized login attempt detected on dc-01 from 192.0.2.24,Attack,attack-24
+DHCP lease renewed for 192.0.2.194 on hr-laptop,Benign,benign-18
+Credential dumping with mimikatz detected on web-02,Attack,attack-27
+Failed password for invalid user alice from 198.51.100.18 port 58068 ssh2,Attack,attack-02
+Large email attachment sent by carol to unknown external address,Anomaly,anomaly-23
+"SQL injection detected: UNION SELECT password FROM users, source 198.51.100.117",Attack,attack-06
+"Brute force attack detected, 288 failed password attempts from 192.0.2.186",Attack,attack-03
+GET /static/style.css HTTP/1.1 200 331 from 198.51.100.117,Benign,benign-08
+"DDoS attack detected on web-02, SYN flood from 192.0.2.71",Attack,attack-15
+"API usage by alice deviates from baseline, 259 requests per minute",Anomaly,anomaly-20
+Failed password for invalid user dave from 203.0.113.12 port 63812 ssh2,Attack,attack-02
+"Directory traversal attack detected on hr-laptop, path ../../etc/shadow",Attack,attack-10
+"Web shell upload attempt detected on hr-laptop, malicious file blocked",Attack,attack-29
+Unexpected configuration change on dc-01 by alice,Anomaly,anomaly-15
+"Rare parent process started shell on dc-01, unusual behaviour",Anomaly,anomaly-29
+Malicious powershell encoded payload executed on web-01,Attack,attack-26
+"Unexpected increase in failed logins for grace, 869 above baseline",Anomaly,anomaly-30
+Password reset completed for bob through self service portal,Benign,benign-22
+"Unexpected traffic spike on dc-01, 893 connections per second",Anomaly,anomaly-08
+"SYN flood detected, 936 packets per second from 192.0.2.11",Attack,attack-16
+"Clock drift of 875 seconds detected on mail-01, unexpected deviation",Anomaly,anomaly-25
+Command injection payload ; cat /etc/passwd blocked from 198.51.100.37,Attack,attack-30
+POST /api/orders HTTP/1.1 201 created successfully for dave,Benign,benign-09
+"SQL injection detected: UNION SELECT password FROM users, source 203.0.113.87",Attack,attack-06
+User heidi added to admin group outside change window,Anomaly,anomaly-17
+Unexpected restart of service mysqld on mail-01,Anomaly,anomaly-12
+VPN session established for bob from 203.0.113.26 during business hours,Benign,benign-26
+Trojan malware beacon to command and control server 192.0.2.109 from db-01,Attack,attack-13
+Unusual database query volume from heidi on db-01,Anomaly,anomaly-22
+NTP time synchronized on mail-01 with server 192.0.2.10,Benign,benign-30
+"User heidi logged out, session closed after 285 minutes",Benign,benign-04
+"Ransomware activity detected on hr-laptop, 965 files encrypted",Attack,attack-11
+DHCP lease renewed for 198.51.100.53 on mail-01,Benign,benign-18
+User frank logged in successfully from 198.51.100.250,Benign,benign-03
+GET /static/style.css HTTP/1.1 200 72 from 203.0.113.10,Benign,benign-08
+GET /index.html HTTP/1.1 200 97 from 192.0.2.142,Benign,benign-07
+User alice changed password successfully,Benign,benign-21
+Unusual database query volume from frank on db-01,Anomaly,anomaly-22
+Privilege escalation exploit detected on mail-01 by frank,Attack,attack-19
+Memory usage on hr-laptop deviates from normal baseline by 44 percent,Anomaly,anomaly-11
+Backup size for web-02 deviates 132 percent from normal,Anomaly,anomaly-28
+"Web shell upload attempt detected on web-02, malicious file blocked",Attack,attack-29
+GET /static/style.css HTTP/1.1 200 385 from 192.0.2.76,Benign,benign-08
+"DDoS attack detected on mail-01, SYN flood from 192.0.2.26",Attack,attack-15
+"User grace accessed 910 files in one minute, above normal baseline",Anomaly,anomaly-05
+"Unexpected traffic spike on web-02, 961 connections per second",Anomaly,anomaly-08
+SQL injection attempt blocked from 198.51.100.50: ' OR 1=1 -- in login form,Attack,attack-05
+Unexpected configuration change on dc-01 by heidi,Anomaly,anomaly-15
+"Rare parent process started shell on hr-laptop, unusual behaviour",Anomaly,anomaly-29
+"Clock drift of 693 seconds detected on file-01, unexpected deviation",Anomaly,anomaly-25
+Scheduled backup of file-01 completed successfully in 75 seconds,Benign,benign-11
+Password reset completed for carol through self service portal,Benign,benign-22
+"SQL injection detected: UNION SELECT password FROM users, source 203.0.113.91",Attack,attack-06
+Service nginx started successfully on file-01,Benign,benign-13
+CPU usage unusually high at 841 percent on web-01 outside business hours,Anomaly,anomaly-10
+New unknown device 203.0.113.226 connected to network segment 245,Anomaly,anomaly-14
+Remote code execution exploit attempt blocked on db-01 from 198.51.100.233,Attack,attack-21
+Backup size for db-01 deviates 947 percent from normal,Anomaly,anomaly-28
+XSS attack payload <script> blocked in comment form from 203.0.113.26,Attack,attack-08
+Credential dumping with mimikatz detected on mail-01,Attack,attack-27
+User bob changed password successfully,Benign,benign-21
+Unexpected restart of service sshd on dc-01,Anomaly,anomaly-12
+"Unusual login time for alice on hr-laptop, outside business hours",Anomaly,anomaly-03
+Scheduled backup of db-01 completed successfully in 334 seconds,Benign,benign-11
+Privilege escalation exploit detected on db-01 by alice,Attack,attack-19
+"Directory traversal attack detected on file-01, path ../../etc/shadow",Attack,attack-10
+XSS attack payload <script> blocked in comment form from 192.0.2.113,Attack,attack-08
+Unexpected restart of service mysqld on hr-laptop,Anomaly,anomaly-12
+Phishing email with malicious attachment detected for frank,Attack,attack-25
+Unknown process running on mail-01 with unusual memory usage,Anomaly,anomaly-13
+Account grace inactive for 465 days suddenly logged in from 192.0.2.96,Anomaly,anomaly-21
+Accepted password for dave from 192.0.2.219 port 16280 ssh2,Benign,benign-01
+Unusual volume of file downloads by frank on web-01,Anomaly,anomaly-06
+"SQL injection detected: UNION SELECT password FROM users, source 192.0.2.116",Attack,attack-06
+Memory usage on web-01 deviates from normal baseline by 224 percent,Anomaly,anomaly-11
+"Port scan detected from 198.51.100.99, 114 ports probed on file-01",Attack,attack-17
+Print job 97 completed for grace,Benign,benign-25
+"Malware detected on hr-laptop, trojan payload quarantined",Attack,attack-12
+New scheduled task created on web-01 at unusual hour by heidi,Anomaly,anomaly-16
+POST /api/orders HTTP/1.1 201 created successfully for heidi,Benign,benign-09
+"Web shell upload attempt detected on db-01, malicious file blocked",Attack,attack-29
+Unauthorized login attempt detected on file-01 from 198.51.100.58,Attack,attack-24
+Unexpected restart of service backup on db-01,Anomaly,anomaly-12
+session opened for user frank by (uid=0),Benign,benign-05
+"Certificate for hr-laptop renewed successfully, valid for 175 days",Benign,benign-20
+SQL injection attempt blocked from 192.0.2.62: ' OR 1=1 -- in login form,Attack,attack-05
+Unexpected configuration change on file-01 by heidi,Anomaly,anomaly-15
+"API usage by grace deviates from baseline, 620 requests per minute",Anomaly,anomaly-20
+User erin logged in successfully from 203.0.113.166,Benign,benign-03
+"Ransomware activity detected on web-01, 786 files encrypted",Attack,attack-11
+Outbound traffic from web-01 is 364 percent above baseline,Anomaly,anomaly-07
+User frank added to admin group outside change window,Anomaly,anomaly-17
+Firewall allowed outbound connection from 203.0.113.166 port 443,Benign,benign-29
+Command injection payload ; cat /etc/passwd blocked from 192.0.2.95,Attack,attack-30
+File report_561.pdf opened by frank on file-01,Benign,benign-24
+GET /health HTTP/1.1 200 OK response time 609 ms,Benign,benign-10
+"Unexpected traffic spike on db-01, 265 connections per second",Anomaly,anomaly-08
+Memory usage on file-01 deviates from normal baseline by 229 percent,Anomaly,anomaly-11
+"Failed password for root from 198.51.100.210 port 10053 ssh2, attempt 127",Attack,attack-01
+"Brute force attack detected, 724 failed password attempts from 192.0.2.63",Attack,attack-03
+Memory usage on hr-laptop deviates from normal baseline by 847 percent,Anomaly,anomaly-11
+"User erin accessed 180 files in one minute, above normal baseline",Anomaly,anomaly-05
+User grace logged in successfully from 198.51.100.94,Benign,benign-03
+GET /static/style.css HTTP/1.1 200 304 from 203.0.113.92,Benign,benign-08
+Unusual volume of file downloads by bob on mail-01,Anomaly,anomaly-06
+Command and control traffic detected from db-01 to 198.51.100.105,Attack,attack-14
+Trojan malware beacon to command and control server 203.0.113.232 from db-01,Attack,attack-13
+Scheduled backup of db-01 completed successfully in 982 seconds,Benign,benign-11
+Exploit attempt CVE-2021-44228 jndi ldap payload from 192.0.2.94,Attack,attack-20
+"Ransomware activity detected on hr-laptop, 549 files encrypted",Attack,attack-11
+"VPN session for heidi from unknown device 198.51.100.199, first time seen",Anomaly,anomaly-04
+DNS query for intranet.example.com from 203.0.113.63 resolved in 233 ms,Benign,benign-19
+Unexpected restart of service sshd on hr-laptop,Anomaly,anomaly-12
+"DNS queries from 198.51.100.170 above normal baseline, 79 per minute",Anomaly,anomaly-18
+Privilege escalation exploit detected on hr-laptop by grace,Attack,attack-19
+Reverse shell payload detected on hr-laptop connecting to 203.0.113.156 port 57044,Attack,attack-22
+"Ransomware activity detected on mail-01, 346 files encrypted",Attack,attack-11
+"Port scan detected from 192.0.2.187, 446 ports probed on web-02",Attack,attack-17
+Failed password for invalid user heidi from 203.0.113.109 port 55316 ssh2,Attack,attack-02
+File report_602.pdf opened by dave on dc-01,Benign,benign-24
+DNS query for intranet.example.com from 192.0.2.36 resolved in 561 ms,Benign,benign-19
+User erin logged in successfully from 192.0.2.68,Benign,benign-03
+New scheduled task created on dc-01 at unusual hour by dave,Anomaly,anomaly-16
+"Port scan detected from 203.0.113.74, 945 ports probed on web-02",Attack,attack-17
+New scheduled task created on web-01 at unusual hour by alice,Anomaly,anomaly-16
+XSS attack payload <script> blocked in comment form from 198.51.100.144,Attack,attack-08
+XSS attack payload <script> blocked in comment form from 192.0.2.20,Attack,attack-08
+"Failed password for root from 203.0.113.86 port 26582 ssh2, attempt 744",Attack,attack-01
+"Failed password for root from 198.51.100.77 port 38539 ssh2, attempt 756",Attack,attack-01
+"API usage by carol deviates from baseline, 185 requests per minute",Anomaly,anomaly-20
+session opened for user grace by (uid=0),Benign,benign-05
+"Ransomware activity detected on db-01, 879 files encrypted",Attack,attack-11
+USB storage device connected to mail-01 for the first time by dave,Anomaly,anomaly-26
+"VPN session for dave from unknown device 203.0.113.76, first time seen",Anomaly,anomaly-04
+Account erin inactive for 970 days suddenly logged in from 198.51.100.205,Anomaly,anomaly-21
+New unknown device 198.51.100.135 connected to network segment 539,Anomaly,anomaly-14
+GET /search?q=<script>alert(437)</script> XSS attempt from 198.51.100.58,Attack,attack-07
+Password reset completed for frank through self service portal,Benign,benign-22
+"VPN session for carol from unknown device 192.0.2.142, first time seen",Anomaly,anomaly-04
+Unauthorized access attempt blocked for frank from 198.51.100.32,Attack,attack-23
+"Service account mysqld logged in interactively, unusual behaviour",Anomaly,anomaly-24
+Nmap port scan detected from 192.0.2.16 against db-01,Attack,attack-18
+User carol changed password successfully,Benign,benign-21
+"SQL injection detected: UNION SELECT password FROM users, source 203.0.113.251",Attack,attack-06
+POST /api/orders HTTP/1.1 201 created successfully for frank,Benign,benign-09
+User alice logged in from two different locations within 56 minutes,Anomaly,anomaly-02
+session opened for user erin by (uid=0),Benign,benign-05
+Data exfiltration detected from file-01 to malicious address 192.0.2.100,Attack,attack-28
+Backup job started on web-02 by scheduled task,Benign,benign-12
+GET /index.html HTTP/1.1 200 507 from 198.51.100.129,Benign,benign-07
+"Brute force attack detected, 909 failed password attempts from 203.0.113.60",Attack,attack-03
+"User carol accessed 781 files in one minute, above normal baseline",Anomaly,anomaly-05
+Service nginx started successfully on mail-01,Benign,benign-13
+"Unexpected traffic spike on web-01, 697 connections per second",Anomaly,anomaly-08
+"Login for dave from new country at unusual hour, source 203.0.113.134",Anomaly,anomaly-01
+"User dave accessed 467 files in one minute, above normal baseline",Anomaly,anomaly-05
+"Ransomware activity detected on mail-01, 172 files encrypted",Attack,attack-11
+Antivirus definitions updated successfully on web-02,Benign,benign-16
+"Certificate for mail-01 renewed successfully, valid for 882 days",Benign,benign-20
+"User erin accessed 618 files in one minute, above normal baseline",Anomaly,anomaly-05
+"Multiple failed login attempts for admin from 203.0.113.161, account locked",Attack,attack-04
+Password reset completed for grace through self service portal,Benign,benign-22
+Unauthorized login attempt detected on hr-laptop from 198.51.100.188,Attack,attack-24
+CPU usage normal at 642 percent on mail-01,Benign,benign-27
+"Certificate for db-01 renewed successfully, valid for 207 days",Benign,benign-20
+Large email attachment sent by carol to unknown external address,Anomaly,anomaly-23
+"SYN flood detected, 374 packets per second from 198.51.100.29",Attack,attack-16
+Remote code execution exploit attempt blocked on hr-laptop from 198.51.100.55,Attack,attack-21
+"Port scan detected from 192.0.2.15, 710 ports probed on mail-01",Attack,attack-17
+"Brute force attack detected, 732 failed password attempts from 198.51.100.47",Attack,attack-03
+Print job 675 completed for frank,Benign,benign-25
+Exploit attempt CVE-2021-44228 jndi ldap payload from 198.51.100.134,Attack,attack-20
+"Ransomware activity detected on file-01, 655 files encrypted",Attack,attack-11
+Large email attachment sent by alice to unknown external address,Anomaly,anomaly-23
+GET /index.html HTTP/1.1 200 355 from 198.51.100.138,Benign,benign-07
+"Directory traversal attack detected on web-02, path ../../etc/shadow",Attack,attack-10
+"Certificate for dc-01 renewed successfully, valid for 399 days",Benign,benign-20
+Command injection payload ; cat /etc/passwd blocked from 198.51.100.213,Attack,attack-30
+"Clock drift of 423 seconds detected on mail-01, unexpected deviation",Anomaly,anomaly-25
+User bob changed password successfully,Benign,benign-21
+"Service account postfix logged in interactively, unusual behaviour",Anomaly,anomaly-24
+Reverse shell payload detected on db-01 connecting to 198.51.100.52 port 63494,Attack,attack-22
+Accepted password for bob from 203.0.113.187 port 17067 ssh2,Benign,benign-01
+CPU usage unusually high at 954 percent on web-02 outside business hours,Anomaly,anomaly-10
+NTP time synchronized on mail-01 with server 192.0.2.209,Benign,benign-30
+Privilege escalation exploit detected on dc-01 by grace,Attack,attack-19
+File report_207.pdf opened by frank on web-01,Benign,benign-24
+"DDoS attack detected on mail-01, SYN flood from 192.0.2.197",Attack,attack-15
+GET /search?q=<script>alert(671)</script> XSS attempt from 203.0.113.4,Attack,attack-07
+GET /health HTTP/1.1 200 OK response time 705 ms,Benign,benign-10
+CPU usage normal at 51 percent on db-01,Benign,benign-27
+Command injection payload ; cat /etc/passwd blocked from 198.51.100.188,Attack,attack-30
+Malicious powershell encoded payload executed on hr-laptop,Attack,attack-26
+"API usage by carol deviates from baseline, 644 requests per minute",Anomaly,anomaly-20
+Print job 364 completed for heidi,Benign,benign-25
+GET /index.html HTTP/1.1 200 154 from 203.0.113.58,Benign,benign-07
+session closed for user frank,Benign,benign-06
+Reverse shell payload detected on web-02 connecting to 192.0.2.231 port 15242,Attack,attack-22
+Unusual user agent seen from 203.0.113.35 on mail-01,Anomaly,anomaly-27
+Service nginx started successfully on web-01,Benign,benign-13
+Memory usage on dc-01 deviates from normal baseline by 501 percent,Anomaly,anomaly-11
+User grace logged in from two different locations within 434 minutes,Anomaly,anomaly-02
+"Certificate for web-01 renewed successfully, valid for 570 days",Benign,benign-20
+"SQL injection detected: UNION SELECT password FROM users, source 198.51.100.64",Attack,attack-06
+Credential dumping with mimikatz detected on db-01,Attack,attack-27
+New scheduled task created on dc-01 at unusual hour by erin,Anomaly,anomaly-16
+"Port scan detected from 192.0.2.84, 210 ports probed on dc-01",Attack,attack-17
+User alice logged in from two different locations within 693 minutes,Anomaly,anomaly-02
+Service nginx started successfully on db-01,Benign,benign-13
+Reverse shell payload detected on hr-laptop connecting to 203.0.113.253 port 38992,Attack,attack-22
+Unexpected configuration change on file-01 by frank,Anomaly,anomaly-15
+Phishing email with malicious attachment detected for alice,Attack,attack-25
+Malicious powershell encoded payload executed on file-01,Attack,attack-26
+Unusual volume of file downloads by grace on web-02,Anomaly,anomaly-06
+GET /health HTTP/1.1 200 OK response time 112 ms,Benign,benign-10
+"Failed password for root from 203.0.113.109 port 34137 ssh2, attempt 115",Attack,attack-01
+Exploit attempt CVE-2021-44228 jndi ldap payload from 192.0.2.71,Attack,attack-20
+"Directory traversal attack detected on mail-01, path ../../etc/shadow",Attack,attack-10
+"SYN flood detected, 800 packets per second from 203.0.113.99",Attack,attack-16
+session closed for user dave,Benign,benign-06
+Accepted publickey for dave from 192.0.2.139 port 9695 ssh2,Benign,benign-02
+Print job 241 completed for grace,Benign,benign-25
+Backup job started on dc-01 by scheduled task,Benign,benign-12
+File report_246.pdf opened by bob on db-01,Benign,benign-24
+Exploit attempt CVE-2021-44228 jndi ldap payload from 203.0.113.237,Attack,attack-20
+Firewall allowed outbound connection from 198.51.100.119 port 443,Benign,benign-29
+DNS query for intranet.example.com from 198.51.100.16 resolved in 655 ms,Benign,benign-19
+Account dave inactive for 275 days suddenly logged in from 198.51.100.91,Anomaly,anomaly-21
+Command and control traffic detected from hr-laptop to 198.51.100.56,Attack,attack-14
+"Failed password for root from 192.0.2.198 port 1675 ssh2, attempt 736",Attack,attack-01
+Account alice inactive for 723 days suddenly logged in from 192.0.2.166,Anomaly,anomaly-21
+"Software update installed successfully on hr-laptop, version 828",Benign,benign-15
+Unknown process running on web-01 with unusual memory usage,Anomaly,anomaly-13
+Phishing email with malicious attachment detected for frank,Attack,attack-25
+User erin changed password successfully,Benign,benign-21
+NTP time synchronized on web-01 with server 203.0.113.49,Benign,benign-30
+Nmap port scan detected from 192.0.2.8 against mail-01,Attack,attack-18
+SQL injection attempt blocked from 198.51.100.150: ' OR 1=1 -- in login form,Attack,attack-05
+"Unusual number of 404 responses for 192.0.2.152, 345 in one minute",Anomaly,anomaly-19
+CPU usage normal at 562 percent on web-02,Benign,benign-27
+SQL injection attempt blocked from 203.0.113.113: ' OR 1=1 -- in login form,Attack,attack-05
+Unknown process running on hr-laptop with unusual memory usage,Anomaly,anomaly-13
+Scheduled backup of web-01 completed successfully in 395 seconds,Benign,benign-11
+"Ransomware activity detected on web-01, 690 files encrypted",Attack,attack-11
+Command injection payload ; cat /etc/passwd blocked from 198.51.100.5,Attack,attack-30
+Account dave inactive for 915 days suddenly logged in from 198.51.100.149,Anomaly,anomaly-21
+Unauthorized login attempt detected on mail-01 from 192.0.2.202,Attack,attack-24
+Service postfix restarted by scheduled maintenance on dc-01,Benign,benign-14
+Failed password for invalid user carol from 203.0.113.189 port 17252 ssh2,Attack,attack-02
+Unauthorized login attempt detected on db-01 from 198.51.100.170,Attack,attack-24
+Antivirus definitions updated successfully on hr-laptop,Benign,benign-16
+"SYN flood detected, 902 packets per second from 203.0.113.179",Attack,attack-16
+"VPN session for frank from unknown device 203.0.113.218, first time seen",Anomaly,anomaly-04
+"SYN flood detected, 153 packets per second from 198.51.100.11",Attack,attack-16
+"DDoS attack detected on web-01, SYN flood from 203.0.113.231",Attack,attack-15
+File report_739.pdf opened by grace on web-02,Benign,benign-24
+Data exfiltration detected from web-02 to malicious address 198.51.100.26,Attack,attack-28
+"Port scan detected from 203.0.113.227, 272 ports probed on db-01",Attack,attack-17
+session closed for user heidi,Benign,benign-06
+"Multiple failed login attempts for admin from 203.0.113.109, account locked",Attack,attack-04
+"Unexpected increase in failed logins for alice, 194 above baseline",Anomaly,anomaly-30
+"Brute force attack detected, 861 failed password attempts from 198.51.100.154",Attack,attack-03
+DNS query for intranet.example.com from 198.51.100.132 resolved in 511 ms,Benign,benign-19
+CPU usage normal at 409 percent on web-01,Benign,benign-27
+VPN session established for heidi from 192.0.2.182 during business hours,Benign,benign-26
+"User heidi accessed 422 files in one minute, above normal baseline",Anomaly,anomaly-05
+Unauthorized login attempt detected on file-01 from 203.0.113.126,Attack,attack-24
+Outbound traffic from web-01 is 335 percent above baseline,Anomaly,anomaly-07
+"Software update installed successfully on hr-laptop, version 19",Benign,benign-15
+Privilege escalation exploit detected on mail-01 by bob,Attack,attack-19
+User frank logged in from two different locations within 983 minutes,Anomaly,anomaly-02
+NTP time synchronized on web-02 with server 198.51.100.61,Benign,benign-30
+Credential dumping with mimikatz detected on mail-01,Attack,attack-27
+"Web shell upload attempt detected on dc-01, malicious file blocked",Attack,attack-29
+User alice logged in successfully from 198.51.100.12,Benign,benign-03
+NTP time synchronized on web-01 with server 203.0.113.127,Benign,benign-30
+"Certificate for dc-01 renewed successfully, valid for 254 days",Benign,benign-20
+DHCP lease renewed for 198.51.100.98 on file-01,Benign,benign-18
+Accepted password for heidi from 203.0.113.196 port 12732 ssh2,Benign,benign-01
+"Rare parent process started shell on web-01, unusual behaviour",Anomaly,anomaly-29
+New unknown device 198.51.100.210 connected to network segment 778,Anomaly,anomaly-14
+"Multiple failed login attempts for admin from 198.51.100.207, account locked",Attack,attack-04
+Unusual outbound connection from web-02 to 198.51.100.4 on uncommon port 11992,Anomaly,anomaly-09
+User dave logged in from two different locations within 805 minutes,Anomaly,anomaly-02
+NTP time synchronized on web-02 with server 203.0.113.130,Benign,benign-30
+session opened for user erin by (uid=0),Benign,benign-05
+CPU usage unusually high at 635 percent on web-02 outside business hours,Anomaly,anomaly-10
+Large email attachment sent by dave to unknown external address,Anomaly,anomaly-23
+Unusual database query volume from erin on web-02,Anomaly,anomaly-22
+DHCP lease renewed for 198.51.100.137 on hr-laptop,Benign,benign-18
+"DDoS attack detected on web-02, SYN flood from 198.51.100.123",Attack,attack-15
+Unexpected configuration change on web-01 by bob,Anomaly,anomaly-15
+GET /search?q=<script>alert(803)</script> XSS attempt from 198.51.100.211,Attack,attack-07
+GET /search?q=<script>alert(397)</script> XSS attempt from 198.51.100.17,Attack,attack-07
+Password reset completed for heidi through self service portal,Benign,benign-22
+Exploit attempt CVE-2021-44228 jndi ldap payload from 203.0.113.106,Attack,attack-20
+Data exfiltration detected from web-02 to malicious address 203.0.113.212,Attack,attack-28
+"Disk check completed on dc-01, status healthy",Benign,benign-28
+Memory usage on web-02 deviates from normal baseline by 458 percent,Anomaly,anomaly-11
+"Brute force attack detected, 253 failed password attempts from 203.0.113.116",Attack,attack-03
+Accepted password for heidi from 198.51.100.21 port 37202 ssh2,Benign,benign-01
+"DNS queries from 203.0.113.246 above normal baseline, 90 per minute",Anomaly,anomaly-18
+Remote code execution exploit attempt blocked on web-02 from 203.0.113.101,Attack,attack-21
+DNS query for intranet.example.com from 203.0.113.237 resolved in 922 ms,Benign,benign-19
+USB storage device connected to hr-laptop for the first time by alice,Anomaly,anomaly-26
+User alice added to admin group outside change window,Anomaly,anomaly-17
+GET /../../etc/passwd directory traversal attempt from 203.0.113.195,Attack,attack-09
+New unknown device 192.0.2.28 connected to network segment 184,Anomaly,anomaly-14
+User erin added to admin group outside change window,Anomaly,anomaly-17
+"Ransomware activity detected on web-01, 386 files encrypted",Attack,attack-11
+CPU usage normal at 77 percent on web-01,Benign,benign-27
+User dave changed password successfully,Benign,benign-21
+Outbound traffic from mail-01 is 229 percent above baseline,Anomaly,anomaly-07
+Outbound traffic from file-01 is 244 percent above baseline,Anomaly,anomaly-07
+"DNS queries from 192.0.2.134 above normal baseline, 695 per minute",Anomaly,anomaly-18
+GET /health HTTP/1.1 200 OK response time 623 ms,Benign,benign-10
+"Unusual number of 404 responses for 198.51.100.157, 857 in one minute",Anomaly,anomaly-19
+SQL injection attempt blocked from 203.0.113.199: ' OR 1=1 -- in login form,Attack,attack-05
+Data exfiltration detected from file-01 to malicious address 192.0.2.88,Attack,attack-28
+Scheduled backup of file-01 completed successfully in 615 seconds,Benign,benign-11
+DNS query for intranet.example.com from 203.0.113.44 resolved in 513 ms,Benign,benign-19
+DNS query for intranet.example.com from 203.0.113.228 resolved in 488 ms,Benign,benign-19
+"Clock drift of 677 seconds detected on mail-01, unexpected deviation",Anomaly,anomaly-25
+POST /api/orders HTTP/1.1 201 created successfully for carol,Benign,benign-09
+Data exfiltration detected from dc-01 to malicious address 203.0.113.156,Attack,attack-28
+User alice logged in successfully from 203.0.113.64,Benign,benign-03
+New unknown device 203.0.113.15 connected to network segment 587,Anomaly,anomaly-14
+session closed for user erin,Benign,benign-06
+Exploit attempt CVE-2021-44228 jndi ldap payload from 203.0.113.251,Attack,attack-20
+"API usage by erin deviates from baseline, 584 requests per minute",Anomaly,anomaly-20
+Unauthorized login attempt detected on db-01 from 203.0.113.228,Attack,attack-24
+Unusual volume of file downloads by alice on hr-laptop,Anomaly,anomaly-06
+GET /static/style.css HTTP/1.1 200 934 from 198.51.100.26,Benign,benign-08
+GET /health HTTP/1.1 200 OK response time 797 ms,Benign,benign-10
+NTP time synchronized on mail-01 with server 203.0.113.52,Benign,benign-30
+Antivirus definitions updated successfully on web-02,Benign,benign-16
+DNS query for intranet.example.com from 203.0.113.254 resolved in 667 ms,Benign,benign-19
+GET /index.html HTTP/1.1 200 450 from 192.0.2.238,Benign,benign-07
+Data exfiltration detected from mail-01 to malicious address 203.0.113.97,Attack,attack-28
+User frank changed password successfully,Benign,benign-21
+Command injection payload ; cat /etc/passwd blocked from 203.0.113.59,Attack,attack-30
+Antivirus definitions updated successfully on db-01,Benign,benign-16
+Exploit attempt CVE-2021-44228 jndi ldap payload from 192.0.2.51,Attack,attack-20
+"Unusual login time for dave on web-02, outside business hours",Anomaly,anomaly-03
+"Directory traversal attack detected on web-01, path ../../etc/shadow",Attack,attack-10
+"SYN flood detected, 91 packets per second from 192.0.2.150",Attack,attack-16
+Unusual outbound connection from web-02 to 198.51.100.69 on uncommon port 9218,Anomaly,anomaly-09
+Antivirus definitions updated successfully on dc-01,Benign,benign-16
+Unknown process running on dc-01 with unusual memory usage,Anomaly,anomaly-13
+"Clock drift of 572 seconds detected on mail-01, unexpected deviation",Anomaly,anomaly-25
+"Rare parent process started shell on db-01, unusual behaviour",Anomaly,anomaly-29
+VPN session established for frank from 192.0.2.151 during business hours,Benign,benign-26
+GET /search?q=<script>alert(701)</script> XSS attempt from 203.0.113.209,Attack,attack-07
+CPU usage unusually high at 52 percent on file-01 outside business hours,Anomaly,anomaly-10
+Scheduled backup of dc-01 completed successfully in 945 seconds,Benign,benign-11
+Unusual volume of file downloads by dave on file-01,Anomaly,anomaly-06
+Service mysqld restarted by scheduled maintenance on web-01,Benign,benign-14
+"DNS queries from 192.0.2.230 above normal baseline, 714 per minute",Anomaly,anomaly-18
+Unusual outbound connection from file-01 to 192.0.2.141 on uncommon port 25511,Anomaly,anomaly-09
+NTP time synchronized on web-01 with server 203.0.113.166,Benign,benign-30
+XSS attack payload <script> blocked in comment form from 192.0.2.227,Attack,attack-08
+Unusual database query volume from carol on mail-01,Anomaly,anomaly-22
+Unusual database query volume from alice on hr-laptop,Anomaly,anomaly-22
+User carol changed password successfully,Benign,benign-21
+VPN session established for grace from 192.0.2.61 during business hours,Benign,benign-26
+Print job 304 completed for alice,Benign,benign-25
+session closed for user alice,Benign,benign-06
+GET /health HTTP/1.1 200 OK response time 519 ms,Benign,benign-10
+Account carol inactive for 116 days suddenly logged in from 192.0.2.43,Anomaly,anomaly-21
+"Rare parent process started shell on dc-01, unusual behaviour",Anomaly,anomaly-29
+"Unexpected traffic spike on web-01, 326 connections per second",Anomaly,anomaly-08
+Unexpected configuration change on dc-01 by frank,Anomaly,anomaly-15
+"Antivirus scan completed on file-01, no threats found",Benign,benign-17
+Outbound traffic from dc-01 is 920 percent above baseline,Anomaly,anomaly-07
+SQL injection attempt blocked from 192.0.2.250: ' OR 1=1 -- in login form,Attack,attack-05
+"API usage by frank deviates from baseline, 597 requests per minute",Anomaly,anomaly-20
+GET /../../etc/passwd directory traversal attempt from 192.0.2.86,Attack,attack-09
+New unknown device 192.0.2.223 connected to network segment 185,Anomaly,anomaly-14
+GET /../../etc/passwd directory traversal attempt from 198.51.100.63,Attack,attack-09
+Backup size for hr-laptop deviates 572 percent from normal,Anomaly,anomaly-28
+Unusual user agent seen from 203.0.113.59 on file-01,Anomaly,anomaly-27
+CPU usage normal at 705 percent on dc-01,Benign,benign-27
+Outbound traffic from mail-01 is 139 percent above baseline,Anomaly,anomaly-07
+User carol logged in from two different locations within 905 minutes,Anomaly,anomaly-02
+Service nginx restarted by scheduled maintenance on dc-01,Benign,benign-14
+"VPN session for frank from unknown device 203.0.113.62, first time seen",Anomaly,anomaly-04
+New scheduled task created on db-01 at unusual hour by grace,Anomaly,anomaly-16
+SQL injection attempt blocked from 198.51.100.49: ' OR 1=1 -- in login form,Attack,attack-05
+Backup job started on dc-01 by scheduled task,Benign,benign-12
+"Antivirus scan completed on hr-laptop, no threats found",Benign,benign-17
+GET /static/style.css HTTP/1.1 200 409 from 198.51.100.160,Benign,benign-08
+Command injection payload ; cat /etc/passwd blocked from 198.51.100.144,Attack,attack-30
+"Malware detected on db-01, trojan payload quarantined",Attack,attack-12
+Unexpected restart of service sshd on file-01,Anomaly,anomaly-12
+"VPN session for alice from unknown device 203.0.113.104, first time seen",Anomaly,anomaly-04
+SQL injection attempt blocked from 192.0.2.250: ' OR 1=1 -- in login form,Attack,attack-05
+Trojan malware beacon to command and control server 198.51.100.202 from mail-01,Attack,attack-13
+"Login for carol from new country at unusual hour, source 203.0.113.191",Anomaly,anomaly-01
+"Port scan detected from 203.0.113.156, 73 ports probed on dc-01",Attack,attack-17
+Command injection payload ; cat /etc/passwd blocked from 192.0.2.67,Attack,attack-30
+"DDoS attack detected on db-01, SYN flood from 198.51.100.28",Attack,attack-15
+GET /health HTTP/1.1 200 OK response time 789 ms,Benign,benign-10
+Failed password for invalid user carol from 203.0.113.31 port 46536 ssh2,Attack,attack-02
+Password reset completed for dave through self service portal,Benign,benign-22
+Remote code execution exploit attempt blocked on dc-01 from 192.0.2.243,Attack,attack-21
+XSS attack payload <script> blocked in comment form from 203.0.113.172,Attack,attack-08
+"Unexpected increase in failed logins for alice, 164 above baseline",Anomaly,anomaly-30
+"Multiple failed login attempts for admin from 192.0.2.72, account locked",Attack,attack-04
+User heidi logged in from two different locations within 750 minutes,Anomaly,anomaly-02
+"Rare parent process started shell on web-01, unusual behaviour",Anomaly,anomaly-29
+Firewall allowed outbound connection from 203.0.113.102 port 443,Benign,benign-29
+"Directory traversal attack detected on db-01, path ../../etc/shadow",Attack,attack-10
+Trojan malware beacon to command and control server 203.0.113.138 from file-01,Attack,attack-13
+session opened for user alice by (uid=0),Benign,benign-05
+VPN session established for frank from 192.0.2.97 during business hours,Benign,benign-26
+USB storage device connected to hr-laptop for the first time by bob,Anomaly,anomaly-26
+User carol logged in from two different locations within 729 minutes,Anomaly,anomaly-02
+Service sshd restarted by scheduled maintenance on db-01,Benign,benign-14
+Unusual database query volume from frank on mail-01,Anomaly,anomaly-22
+Print job 256 completed for alice,Benign,benign-25
+User bob added to admin group outside change window,Anomaly,anomaly-17
+SQL injection attempt blocked from 203.0.113.131: ' OR 1=1 -- in login form,Attack,attack-05
+POST /api/orders HTTP/1.1 201 created successfully for frank,Benign,benign-09
+CPU usage unusually high at 655 percent on file-01 outside business hours,Anomaly,anomaly-10
+"Ransomware activity detected on dc-01, 717 files encrypted",Attack,attack-11
+GET /../../etc/passwd directory traversal attempt from 203.0.113.128,Attack,attack-09
+"Web shell upload attempt detected on db-01, malicious file blocked",Attack,attack-29
+Failed password for invalid user grace from 198.51.100.145 port 30670 ssh2,Attack,attack-02
+"Web shell upload attempt detected on hr-laptop, malicious file blocked",Attack,attack-29
+Command and control traffic detected from hr-laptop to 203.0.113.137,Attack,attack-14
+Reverse shell payload detected on web-01 connecting to 203.0.113.32 port 8041,Attack,attack-22
+Nmap port scan detected from 203.0.113.109 against file-01,Attack,attack-18
+Unusual volume of file downloads by bob on hr-laptop,Anomaly,anomaly-06
+GET /static/style.css HTTP/1.1 200 391 from 203.0.113.220,Benign,benign-08
+Unexpected configuration change on hr-laptop by grace,Anomaly,anomaly-15
+File report_803.pdf opened by alice on web-02,Benign,benign-24
+session opened for user carol by (uid=0),Benign,benign-05
+POST /api/orders HTTP/1.1 201 created successfully for bob,Benign,benign-09
+Trojan malware beacon to command and control server 203.0.113.160 from db-01,Attack,attack-13
+"Antivirus scan completed on mail-01, no threats found",Benign,benign-17
+Malicious powershell encoded payload executed on file-01,Attack,attack-26
+session closed for user frank,Benign,benign-06
+User bob added to admin group outside change window,Anomaly,anomaly-17
+"Multiple failed login attempts for admin from 203.0.113.45, account locked",Attack,attack-04
+Print job 406 completed for alice,Benign,benign-25
+Antivirus definitions updated successfully on db-01,Benign,benign-16
+session closed for user carol,Benign,benign-06
+"Clock drift of 557 seconds detected on hr-laptop, unexpected deviation",Anomaly,anomaly-25
+User carol added to admin group outside change window,Anomaly,anomaly-17
+"Unusual number of 404 responses for 203.0.113.240, 343 in one minute",Anomaly,anomaly-19
+Reverse shell payload detected on dc-01 connecting to 192.0.2.77 port 1688,Attack,attack-22
+User grace changed password successfully,Benign,benign-21
+Unauthorized access attempt blocked for bob from 203.0.113.157,Attack,attack-23
+"Email delivered to dave from newsletter, status sent",Benign,benign-23
+Backup job started on dc-01 by scheduled task,Benign,benign-12
+"Directory traversal attack detected on mail-01, path ../../etc/shadow",Attack,attack-10
+"Failed password for root from 192.0.2.63 port 55734 ssh2, attempt 830",Attack,attack-01
+Failed password for invalid user carol from 198.51.100.13 port 62419 ssh2,Attack,attack-02
+Trojan malware beacon to command and control server 203.0.113.138 from web-01,Attack,attack-13
+Nmap port scan detected from 192.0.2.99 against file-01,Attack,attack-18
+File report_552.pdf opened by grace on mail-01,Benign,benign-24
+"Software update installed successfully on web-02, version 53",Benign,benign-15
+"Port scan detected from 192.0.2.131, 858 ports probed on file-01",Attack,attack-17
+GET /index.html HTTP/1.1 200 394 from 198.51.100.142,Benign,benign-07
+File report_477.pdf opened by erin on file-01,Benign,benign-24
+"DDoS attack detected on web-02, SYN flood from 203.0.113.201",Attack,attack-15
+Command injection payload ; cat /etc/passwd blocked from 203.0.113.183,Attack,attack-30
+"SYN flood detected, 561 packets per second from 192.0.2.20",Attack,attack-16
+"Certificate for web-01 renewed successfully, valid for 79 days",Benign,benign-20
+Command and control traffic detected from hr-laptop to 192.0.2.97,Attack,attack-14
+USB storage device connected to db-01 for the first time by alice,Anomaly,anomaly-26
+Service nginx started successfully on file-01,Benign,benign-13
+"Login for bob from new country at unusual hour, source 203.0.113.164",Anomaly,anomaly-01
+Backup job started on web-01 by scheduled task,Benign,benign-12
+Service nginx started successfully on dc-01,Benign,benign-13
+Account heidi inactive for 810 days suddenly logged in from 203.0.113.104,Anomaly,anomaly-21
+"Web shell upload attempt detected on web-01, malicious file blocked",Attack,attack-29
+Nmap port scan detected from 192.0.2.236 against file-01,Attack,attack-18
+"SQL injection detected: UNION SELECT password FROM users, source 198.51.100.216",Attack,attack-06
+"User frank logged out, session closed after 525 minutes",Benign,benign-04
+"Multiple failed login attempts for admin from 203.0.113.21, account locked",Attack,attack-04
+Memory usage on file-01 deviates from normal baseline by 587 percent,Anomaly,anomaly-11
+"Email delivered to grace from newsletter, status sent",Benign,benign-23
+Credential dumping with mimikatz detected on mail-01,Attack,attack-27
+USB storage device connected to db-01 for the first time by bob,Anomaly,anomaly-26
+"User frank logged out, session closed after 739 minutes",Benign,benign-04
+Data exfiltration detected from file-01 to malicious address 198.51.100.50,Attack,attack-28
+File report_896.pdf opened by erin on web-02,Benign,benign-24
+Unusual database query volume from carol on hr-laptop,Anomaly,anomaly-22
+"Port scan detected from 192.0.2.7, 439 ports probed on web-02",Attack,attack-17
+Accepted publickey for bob from 192.0.2.87 port 2402 ssh2,Benign,benign-02
+"Antivirus scan completed on dc-01, no threats found",Benign,benign-17
+Scheduled backup of web-02 completed successfully in 650 seconds,Benign,benign-11
+Failed password for invalid user dave from 198.51.100.174 port 35512 ssh2,Attack,attack-02
+Credential dumping with mimikatz detected on hr-laptop,Attack,attack-27
+Service postfix restarted by scheduled maintenance on web-01,Benign,benign-14
+"Clock drift of 697 seconds detected on hr-laptop, unexpected deviation",Anomaly,anomaly-25
+Memory usage on db-01 deviates from normal baseline by 794 percent,Anomaly,anomaly-11
+"Unexpected traffic spike on file-01, 716 connections per second",Anomaly,anomaly-08
+"SYN flood detected, 313 packets per second from 198.51.100.94",Attack,attack-16
+Outbound traffic from web-02 is 694 percent above baseline,Anomaly,anomaly-07
+Credential dumping with mimikatz detected on dc-01,Attack,attack-27
+CPU usage normal at 492 percent on db-01,Benign,benign-27
+"Disk check completed on web-01, status healthy",Benign,benign-28
+Firewall allowed outbound connection from 198.51.100.118 port 443,Benign,benign-29
+SQL injection attempt blocked from 192.0.2.27: ' OR 1=1 -- in login form,Attack,attack-05
+Unusual outbound connection from file-01 to 203.0.113.153 on uncommon port 11181,Anomaly,anomaly-09
+User erin logged in from two different locations within 981 minutes,Anomaly,anomaly-02
+CPU usage normal at 695 percent on file-01,Benign,benign-27
+"User bob accessed 739 files in one minute, above normal baseline",Anomaly,anomaly-05
+Account bob inactive for 596 days suddenly logged in from 203.0.113.241,Anomaly,anomaly-21
+File report_917.pdf opened by carol on db-01,Benign,benign-24
+session closed for user erin,Benign,benign-06
+DNS query for intranet.example.com from 203.0.113.222 resolved in 761 ms,Benign,benign-19
+Unexpected configuration change on web-01 by erin,Anomaly,anomaly-15
+Accepted publickey for heidi from 198.51.100.49 port 7205 ssh2,Benign,benign-02
+Unauthorized access attempt blocked for alice from 192.0.2.120,Attack,attack-23
+Exploit attempt CVE-2021-44228 jndi ldap payload from 198.51.100.251,Attack,attack-20
+GET /static/style.css HTTP/1.1 200 318 from 203.0.113.166,Benign,benign-08
+"API usage by bob deviates from baseline, 781 requests per minute",Anomaly,anomaly-20
+XSS attack payload <script> blocked in comment form from 192.0.2.238,Attack,attack-08
+Phishing email with malicious attachment detected for carol,Attack,attack-25
+Unknown process running on file-01 with unusual memory usage,Anomaly,anomaly-13
+Scheduled backup of web-02 completed successfully in 780 seconds,Benign,benign-11
+"VPN session for erin from unknown device 203.0.113.131, first time seen",Anomaly,anomaly-04
+Accepted publickey for grace from 198.51.100.120 port 57636 ssh2,Benign,benign-02
+"Clock drift of 321 seconds detected on hr-laptop, unexpected deviation",Anomaly,anomaly-25
+"VPN session for heidi from unknown device 192.0.2.75, first time seen",Anomaly,anomaly-04
+"API usage by dave deviates from baseline, 223 requests per minute",Anomaly,anomaly-20
+USB storage device connected to dc-01 for the first time by dave,Anomaly,anomaly-26
+"DNS queries from 192.0.2.71 above normal baseline, 65 per minute",Anomaly,anomaly-18
+"Software update installed successfully on file-01, version 547",Benign,benign-15
+Remote code execution exploit attempt blocked on db-01 from 203.0.113.210,Attack,attack-21
+Credential dumping with mimikatz detected on mail-01,Attack,attack-27
+"Rare parent process started shell on file-01, unusual behaviour",Anomaly,anomaly-29
+"Email delivered to grace from newsletter, status sent",Benign,benign-23
+Unusual user agent seen from 203.0.113.58 on mail-01,Anomaly,anomaly-27
+"Clock drift of 321 seconds detected on web-01, unexpected deviation",Anomaly,anomaly-25
+"Unexpected increase in failed logins for dave, 226 above baseline",Anomaly,anomaly-30
+Remote code execution exploit attempt blocked on file-01 from 198.51.100.60,Attack,attack-21
+Unusual outbound connection from hr-laptop to 203.0.113.171 on uncommon port 65387,Anomaly,anomaly-09
+Exploit attempt CVE-2021-44228 jndi ldap payload from 203.0.113.34,Attack,attack-20
+Privilege escalation exploit detected on web-02 by grace,Attack,attack-19
+New unknown device 198.51.100.203 connected to network segment 317,Anomaly,anomaly-14
+Unknown process running on mail-01 with unusual memory usage,Anomaly,anomaly-13
+Credential dumping with mimikatz detected on file-01,Attack,attack-27
+"DNS queries from 192.0.2.15 above normal baseline, 610 per minute",Anomaly,anomaly-18
+Antivirus definitions updated successfully on web-01,Benign,benign-16
+Command injection payload ; cat /etc/passwd blocked from 192.0.2.246,Attack,attack-30
+Unusual volume of file downloads by alice on web-02,Anomaly,anomaly-06
+Malicious powershell encoded payload executed on db-01,Attack,attack-26
+Password reset completed for carol through self service portal,Benign,benign-22
+Antivirus definitions updated successfully on web-02,Benign,benign-16
+Accepted publickey for grace from 198.51.100.109 port 46675 ssh2,Benign,benign-02
+Unusual database query volume from alice on hr-laptop,Anomaly,anomaly-22
+Credential dumping with mimikatz detected on web-01,Attack,attack-27
+"Unusual number of 404 responses for 203.0.113.182, 791 in one minute",Anomaly,anomaly-19
+"Clock drift of 784 seconds detected on dc-01, unexpected deviation",Anomaly,anomaly-25
+GET /index.html HTTP/1.1 200 324 from 192.0.2.117,Benign,benign-07
+Nmap port scan detected from 198.51.100.118 against db-01,Attack,attack-18
+User frank logged in from two different locations within 939 minutes,Anomaly,anomaly-02
+"DDoS attack detected on mail-01, SYN flood from 198.51.100.77",Attack,attack-15
+SQL injection attempt blocked from 203.0.113.17: ' OR 1=1 -- in login form,Attack,attack-05
+"Unexpected increase in failed logins for carol, 90 above baseline",Anomaly,anomaly-30
+Exploit attempt CVE-2021-44228 jndi ldap payload from 198.51.100.10,Attack,attack-20
+CPU usage normal at 277 percent on mail-01,Benign,benign-27
+"SYN flood detected, 5 packets per second from 198.51.100.53",Attack,attack-16
+"User grace logged out, session closed after 417 minutes",Benign,benign-04
+New unknown device 198.51.100.197 connected to network segment 118,Anomaly,anomaly-14
+Unknown process running on hr-laptop with unusual memory usage,Anomaly,anomaly-13
+"Certificate for db-01 renewed successfully, valid for 560 days",Benign,benign-20
+"Unexpected traffic spike on mail-01, 130 connections per second",Anomaly,anomaly-08
+Firewall allowed outbound connection from 203.0.113.196 port 443,Benign,benign-29
+GET /search?q=<script>alert(735)</script> XSS attempt from 192.0.2.219,Attack,attack-07
+Unusual volume of file downloads by erin on hr-laptop,Anomaly,anomaly-06
+"Malware detected on web-01, trojan payload quarantined",Attack,attack-12
+Backup job started on db-01 by scheduled task,Benign,benign-12
+Scheduled backup of dc-01 completed successfully in 943 seconds,Benign,benign-11
+GET /search?q=<script>alert(677)</script> XSS attempt from 192.0.2.60,Attack,attack-07
+USB storage device connected to db-01 for the first time by grace,Anomaly,anomaly-26
+GET /index.html HTTP/1.1 200 521 from 198.51.100.240,Benign,benign-07
+"Software update installed successfully on web-02, version 512",Benign,benign-15
+Nmap port scan detected from 198.51.100.109 against db-01,Attack,attack-18
+Command injection payload ; cat /etc/passwd blocked from 203.0.113.96,Attack,attack-30
+User frank added to admin group outside change window,Anomaly,anomaly-17
+"Malware detected on file-01, trojan payload quarantined",Attack,attack-12
+NTP time synchronized on web-02 with server 192.0.2.59,Benign,benign-30
+User carol added to admin group outside change window,Anomaly,anomaly-17
+User heidi logged in successfully from 192.0.2.58,Benign,benign-03
+Print job 110 completed for bob,Benign,benign-25
+CPU usage normal at 655 percent on web-02,Benign,benign-27
+Outbound traffic from web-01 is 555 percent above baseline,Anomaly,anomaly-07
+"Web shell upload attempt detected on dc-01, malicious file blocked",Attack,attack-29
+Phishing email with malicious attachment detected for erin,Attack,attack-25
+Credential dumping with mimikatz detected on file-01,Attack,attack-27
+Print job 556 completed for dave,Benign,benign-25
+Data exfiltration detected from file-01 to malicious address 192.0.2.70,Attack,attack-28
+Password reset completed for bob through self service portal,Benign,benign-22
+Unexpected configuration change on web-02 by erin,Anomaly,anomaly-15
+Accepted publickey for carol from 192.0.2.218 port 13202 ssh2,Benign,benign-02
+Print job 680 completed for grace,Benign,benign-25
+Phishing email with malicious attachment detected for erin,Attack,attack-25
+"DNS queries from 192.0.2.126 above normal baseline, 952 per minute",Anomaly,anomaly-18
+"Malware detected on dc-01, trojan payload quarantined",Attack,attack-12
+Failed password for invalid user heidi from 192.0.2.222 port 48725 ssh2,Attack,attack-02
+session opened for user alice by (uid=0),Benign,benign-05
+Data exfiltration detected from web-02 to malicious address 192.0.2.151,Attack,attack-28
+Reverse shell payload detected on web-02 connecting to 203.0.113.230 port 15556,Attack,attack-22
+Memory usage on db-01 deviates from normal baseline by 424 percent,Anomaly,anomaly-11
+"Directory traversal attack detected on web-02, path ../../etc/shadow",Attack,attack-10
+"User erin logged out, session closed after 414 minutes",Benign,benign-04
+File report_973.pdf opened by alice on db-01,Benign,benign-24
+Reverse shell payload detected on web-02 connecting to 198.51.100.27 port 39273,Attack,attack-22
+"User bob logged out, session closed after 158 minutes",Benign,benign-04
+Large email attachment sent by heidi to unknown external address,Anomaly,anomaly-23
+Exploit attempt CVE-2021-44228 jndi ldap payload from 198.51.100.146,Attack,attack-20
+Unknown process running on file-01 with unusual memory usage,Anomaly,anomaly-13
+"Directory traversal attack detected on web-01, path ../../etc/shadow",Attack,attack-10
+"SQL injection detected: UNION SELECT password FROM users, source 198.51.100.46",Attack,attack-06
+"Disk check completed on web-01, status healthy",Benign,benign-28
+Accepted password for frank from 192.0.2.211 port 3127 ssh2,Benign,benign-01
+XSS attack payload <script> blocked in comment form from 198.51.100.171,Attack,attack-08
+GET /index.html HTTP/1.1 200 194 from 198.51.100.106,Benign,benign-07
+User erin logged in from two different locations within 959 minutes,Anomaly,anomaly-02
+New unknown device 192.0.2.75 connected to network segment 139,Anomaly,anomaly-14
+Failed password for invalid user carol from 203.0.113.163 port 31231 ssh2,Attack,attack-02
+Failed password for invalid user erin from 192.0.2.31 port 25368 ssh2,Attack,attack-02
+GET /health HTTP/1.1 200 OK response time 601 ms,Benign,benign-10
+NTP time synchronized on dc-01 with server 198.51.100.206,Benign,benign-30
+New unknown device 192.0.2.120 connected to network segment 817,Anomaly,anomaly-14
+"Disk check completed on dc-01, status healthy",Benign,benign-28
+"SYN flood detected, 712 packets per second from 192.0.2.204",Attack,attack-16
+Command and control traffic detected from web-01 to 203.0.113.200,Attack,attack-14
+Unexpected restart of service mysqld on dc-01,Anomaly,anomaly-12
+Outbound traffic from dc-01 is 243 percent above baseline,Anomaly,anomaly-07
+GET /health HTTP/1.1 200 OK response time 362 ms,Benign,benign-10
+Password reset completed for frank through self service portal,Benign,benign-22
+"DDoS attack detected on mail-01, SYN flood from 198.51.100.73",Attack,attack-15
+Unauthorized login attempt detected on db-01 from 203.0.113.22,Attack,attack-24
+Remote code execution exploit attempt blocked on web-01 from 203.0.113.251,Attack,attack-21
+"User alice accessed 417 files in one minute, above normal baseline",Anomaly,anomaly-05
+"Unusual login time for alice on hr-laptop, outside business hours",Anomaly,anomaly-03
+CPU usage unusually high at 43 percent on dc-01 outside business hours,Anomaly,anomaly-10
+Accepted password for erin from 192.0.2.76 port 29516 ssh2,Benign,benign-01
+"Unexpected traffic spike on db-01, 795 connections per second",Anomaly,anomaly-08
+"DNS queries from 192.0.2.158 above normal baseline, 110 per minute",Anomaly,anomaly-18
+"SYN flood detected, 934 packets per second from 203.0.113.184",Attack,attack-16
+"API usage by dave deviates from baseline, 117 requests per minute",Anomaly,anomaly-20
+Reverse shell payload detected on hr-laptop connecting to 203.0.113.76 port 31632,Attack,attack-22
+Service nginx restarted by scheduled maintenance on web-01,Benign,benign-14
+Accepted publickey for bob from 203.0.113.130 port 40933 ssh2,Benign,benign-02
+"VPN session for carol from unknown device 192.0.2.147, first time seen",Anomaly,anomaly-04
+POST /api/orders HTTP/1.1 201 created successfully for dave,Benign,benign-09
+Firewall allowed outbound connection from 203.0.113.128 port 443,Benign,benign-29
+"Unexpected increase in failed logins for grace, 750 above baseline",Anomaly,anomaly-30
+Unusual outbound connection from dc-01 to 198.51.100.3 on uncommon port 51216,Anomaly,anomaly-09
+POST /api/orders HTTP/1.1 201 created successfully for alice,Benign,benign-09
+Unknown process running on mail-01 with unusual memory usage,Anomaly,anomaly-13
+"Unusual number of 404 responses for 203.0.113.49, 38 in one minute",Anomaly,anomaly-19
+Service mysqld restarted by scheduled maintenance on db-01,Benign,benign-14
+XSS attack payload <script> blocked in comment form from 203.0.113.32,Attack,attack-08
+"Failed password for root from 203.0.113.104 port 51840 ssh2, attempt 204",Attack,attack-01
+"Service account backup logged in interactively, unusual behaviour",Anomaly,anomaly-24
+User alice logged in successfully from 192.0.2.52,Benign,benign-03
+CPU usage unusually high at 374 percent on hr-laptop outside business hours,Anomaly,anomaly-10
+User alice logged in from two different locations within 701 minutes,Anomaly,anomaly-02
+Backup size for mail-01 deviates 545 percent from normal,Anomaly,anomaly-28
+File report_142.pdf opened by alice on db-01,Benign,benign-24
+"Malware detected on file-01, trojan payload quarantined",Attack,attack-12
+"Multiple failed login attempts for admin from 198.51.100.217, account locked",Attack,attack-04
+"Software update installed successfully on web-01, version 825",Benign,benign-15
+User dave logged in from two different locations within 705 minutes,Anomaly,anomaly-02
+Exploit attempt CVE-2021-44228 jndi ldap payload from 198.51.100.211,Attack,attack-20
+"DDoS attack detected on mail-01, SYN flood from 198.51.100.15",Attack,attack-15
+"Brute force attack detected, 426 failed password attempts from 198.51.100.112",Attack,attack-03
+"DDoS attack detected on db-01, SYN flood from 203.0.113.186",Attack,attack-15
+DHCP lease renewed for 192.0.2.194 on web-02,Benign,benign-18
+"User grace logged out, session closed after 706 minutes",Benign,benign-04
+"SYN flood detected, 649 packets per second from 192.0.2.167",Attack,attack-16
+"SYN flood detected, 227 packets per second from 198.51.100.78",Attack,attack-16
+Backup job started on hr-laptop by scheduled task,Benign,benign-12
+"Port scan detected from 192.0.2.64, 87 ports probed on dc-01",Attack,attack-17
+"SQL injection detected: UNION SELECT password FROM users, source 198.51.100.203",Attack,attack-06
+Malicious powershell encoded payload executed on mail-01,Attack,attack-26
+Accepted password for dave from 198.51.100.57 port 30463 ssh2,Benign,benign-01
+Unexpected restart of service postfix on db-01,Anomaly,anomaly-12
+"Disk check completed on dc-01, status healthy",Benign,benign-28
+Privilege escalation exploit detected on web-02 by alice,Attack,attack-19
+"Failed password for root from 192.0.2.207 port 49898 ssh2, attempt 597",Attack,attack-01
+"Certificate for mail-01 renewed successfully, valid for 391 days",Benign,benign-20
+USB storage device connected to web-02 for the first time by bob,Anomaly,anomaly-26
+DNS query for intranet.example.com from 192.0.2.85 resolved in 390 ms,Benign,benign-19
+User frank logged in successfully from 198.51.100.73,Benign,benign-03
+"Service account sshd logged in interactively, unusual behaviour",Anomaly,anomaly-24
+"Web shell upload attempt detected on dc-01, malicious file blocked",Attack,attack-29
+"Multiple failed login attempts for admin from 198.51.100.1, account locked",Attack,attack-04
+session closed for user bob,Benign,benign-06
+New unknown device 198.51.100.134 connected to network segment 649,Anomaly,anomaly-14
+Command and control traffic detected from hr-laptop to 192.0.2.113,Attack,attack-14
+Unusual database query volume from alice on web-02,Anomaly,anomaly-22
+"User erin accessed 72 files in one minute, above normal baseline",Anomaly,anomaly-05
+"Port scan detected from 198.51.100.209, 316 ports probed on dc-01",Attack,attack-17
+"Multiple failed login attempts for admin from 203.0.113.187, account locked",Attack,attack-04
+"Unusual login time for heidi on hr-laptop, outside business hours",Anomaly,anomaly-03
+Scheduled backup of mail-01 completed successfully in 88 seconds,Benign,benign-11
+CPU usage normal at 711 percent on mail-01,Benign,benign-27
+Scheduled backup of hr-laptop completed successfully in 264 seconds,Benign,benign-11
+User erin logged in from two different locations within 210 minutes,Anomaly,anomaly-02
+GET /static/style.css HTTP/1.1 200 237 from 198.51.100.199,Benign,benign-08
+"Certificate for db-01 renewed successfully, valid for 300 days",Benign,benign-20
+Unauthorized access attempt blocked for grace from 198.51.100.82,Attack,attack-23
+"Login for dave from new country at unusual hour, source 198.51.100.144",Anomaly,anomaly-01
+Unusual outbound connection from mail-01 to 192.0.2.189 on uncommon port 3220,Anomaly,anomaly-09
+DHCP lease renewed for 192.0.2.106 on web-02,Benign,benign-18
+"Unusual login time for carol on mail-01, outside business hours",Anomaly,anomaly-03
+New scheduled task created on hr-laptop at unusual hour by carol,Anomaly,anomaly-16
+"Failed password for root from 198.51.100.41 port 48757 ssh2, attempt 301",Attack,attack-01
+Malicious powershell encoded payload executed on db-01,Attack,attack-26
+Firewall allowed outbound connection from 198.51.100.17 port 443,Benign,benign-29
+Service postfix restarted by scheduled maintenance on mail-01,Benign,benign-14
+CPU usage unusually high at 573 percent on web-02 outside business hours,Anomaly,anomaly-10
+Accepted password for bob from 198.51.100.163 port 55688 ssh2,Benign,benign-01
+Failed password for invalid user frank from 198.51.100.8 port 52876 ssh2,Attack,attack-02
+New scheduled task created on file-01 at unusual hour by dave,Anomaly,anomaly-16
+Service nginx started successfully on dc-01,Benign,benign-13
+User dave changed password successfully,Benign,benign-21
+Privilege escalation exploit detected on hr-laptop by bob,Attack,attack-19
+Unusual volume of file downloads by alice on web-02,Anomaly,anomaly-06
+"Antivirus scan completed on web-01, no threats found",Benign,benign-17
+Command injection payload ; cat /etc/passwd blocked from 203.0.113.113,Attack,attack-30
+Antivirus definitions updated successfully on hr-laptop,Benign,benign-16
+GET /index.html HTTP/1.1 200 54 from 203.0.113.114,Benign,benign-07
+VPN session established for frank from 192.0.2.7 during business hours,Benign,benign-26
+"Port scan detected from 203.0.113.22, 144 ports probed on file-01",Attack,attack-17
+"Software update installed successfully on mail-01, version 623",Benign,benign-15
+"Antivirus scan completed on file-01, no threats found",Benign,benign-17
+Backup size for web-01 deviates 466 percent from normal,Anomaly,anomaly-28
+Accepted password for bob from 192.0.2.152 port 28675 ssh2,Benign,benign-01
+"Unexpected traffic spike on db-01, 455 connections per second",Anomaly,anomaly-08
+Service backup restarted by scheduled maintenance on db-01,Benign,benign-14
+Nmap port scan detected from 203.0.113.87 against mail-01,Attack,attack-18
+GET /search?q=<script>alert(134)</script> XSS attempt from 198.51.100.41,Attack,attack-07
+Phishing email with malicious attachment detected for bob,Attack,attack-25
+"Malware detected on dc-01, trojan payload quarantined",Attack,attack-12
+VPN session established for alice from 203.0.113.217 during business hours,Benign,benign-26
+"Clock drift of 208 seconds detected on hr-laptop, unexpected deviation",Anomaly,anomaly-25
+session opened for user grace by (uid=0),Benign,benign-05
+Privilege escalation exploit detected on mail-01 by frank,Attack,attack-19
+Scheduled backup of hr-laptop completed successfully in 332 seconds,Benign,benign-11
+Backup job started on file-01 by scheduled task,Benign,benign-12
+Reverse shell payload detected on file-01 connecting to 203.0.113.6 port 34971,Attack,attack-22
+Backup size for mail-01 deviates 576 percent from normal,Anomaly,anomaly-28
+XSS attack payload <script> blocked in comment form from 192.0.2.121,Attack,attack-08
+"Unusual number of 404 responses for 203.0.113.148, 142 in one minute",Anomaly,anomaly-19
+Print job 565 completed for carol,Benign,benign-25
+SQL injection attempt blocked from 192.0.2.103: ' OR 1=1 -- in login form,Attack,attack-05
+Unexpected restart of service mysqld on dc-01,Anomaly,anomaly-12
+Service sshd restarted by scheduled maintenance on dc-01,Benign,benign-14
+User bob logged in successfully from 192.0.2.70,Benign,benign-03
+"Unusual number of 404 responses for 203.0.113.11, 123 in one minute",Anomaly,anomaly-19
+"Port scan detected from 198.51.100.84, 642 ports probed on mail-01",Attack,attack-17
+"DNS queries from 198.51.100.98 above normal baseline, 325 per minute",Anomaly,anomaly-18
+Data exfiltration detected from hr-laptop to malicious address 203.0.113.12,Attack,attack-28
+GET /search?q=<script>alert(693)</script> XSS attempt from 192.0.2.86,Attack,attack-07
+Credential dumping with mimikatz detected on dc-01,Attack,attack-27
+POST /api/orders HTTP/1.1 201 created successfully for carol,Benign,benign-09
+Unexpected restart of service backup on web-02,Anomaly,anomaly-12
+"Certificate for file-01 renewed successfully, valid for 794 days",Benign,benign-20
+"User erin logged out, session closed after 964 minutes",Benign,benign-04
+Print job 268 completed for frank,Benign,benign-25
+"Unusual login time for grace on db-01, outside business hours",Anomaly,anomaly-03
+"Web shell upload attempt detected on web-02, malicious file blocked",Attack,attack-29
+"Malware detected on web-02, trojan payload quarantined",Attack,attack-12
+Reverse shell payload detected on dc-01 connecting to 203.0.113.14 port 19044,Attack,attack-22
+"Login for dave from new country at unusual hour, source 198.51.100.210",Anomaly,anomaly-01
+Command injection payload ; cat /etc/passwd blocked from 203.0.113.241,Attack,attack-30
+"Certificate for file-01 renewed successfully, valid for 838 days",Benign,benign-20
+"SQL injection detected: UNION SELECT password FROM users, source 198.51.100.251",Attack,attack-06
+Command injection payload ; cat /etc/passwd blocked from 192.0.2.169,Attack,attack-30
+Unusual volume of file downloads by grace on file-01,Anomaly,anomaly-06
+Credential dumping with mimikatz detected on hr-laptop,Attack,attack-27
+Trojan malware beacon to command and control server 203.0.113.47 from hr-laptop,Attack,attack-13
+"Unexpected traffic spike on hr-laptop, 930 connections per second",Anomaly,anomaly-08
+"Malware detected on mail-01, trojan payload quarantined",Attack,attack-12
+Unusual volume of file downloads by bob on file-01,Anomaly,anomaly-06
+Accepted publickey for dave from 192.0.2.43 port 25860 ssh2,Benign,benign-02
+"Port scan detected from 192.0.2.188, 288 ports probed on dc-01",Attack,attack-17
+Command and control traffic detected from mail-01 to 192.0.2.67,Attack,attack-14
+Phishing email with malicious attachment detected for alice,Attack,attack-25
+Command injection payload ; cat /etc/passwd blocked from 203.0.113.205,Attack,attack-30
+VPN session established for dave from 192.0.2.254 during business hours,Benign,benign-26
+NTP time synchronized on hr-laptop with server 198.51.100.225,Benign,benign-30
+Antivirus definitions updated successfully on web-02,Benign,benign-16
+POST /api/orders HTTP/1.1 201 created successfully for alice,Benign,benign-09
+"Disk check completed on dc-01, status healthy",Benign,benign-28
+"Disk check completed on db-01, status healthy",Benign,benign-28
+"Failed password for root from 198.51.100.188 port 58072 ssh2, attempt 103",Attack,attack-01
+"User grace accessed 608 files in one minute, above normal baseline",Anomaly,anomaly-05
+Service nginx restarted by scheduled maintenance on web-02,Benign,benign-14
+Accepted password for frank from 198.51.100.227 port 60959 ssh2,Benign,benign-01
+NTP time synchronized on file-01 with server 203.0.113.28,Benign,benign-30
+Phishing email with malicious attachment detected for alice,Attack,attack-25
+POST /api/orders HTTP/1.1 201 created successfully for dave,Benign,benign-09
+Command injection payload ; cat /etc/passwd blocked from 198.51.100.149,Attack,attack-30
+"Port scan detected from 192.0.2.80, 908 ports probed on hr-laptop",Attack,attack-17
+"Unusual number of 404 responses for 192.0.2.99, 707 in one minute",Anomaly,anomaly-19
+"Port scan detected from 203.0.113.169, 890 ports probed on db-01",Attack,attack-17
+"SQL injection detected: UNION SELECT password FROM users, source 198.51.100.168",Attack,attack-06
+"Login for carol from new country at unusual hour, source 198.51.100.223",Anomaly,anomaly-01
+Remote code execution exploit attempt blocked on file-01 from 192.0.2.51,Attack,attack-21
+Unauthorized access attempt blocked for alice from 192.0.2.32,Attack,attack-23
+Unusual outbound connection from file-01 to 203.0.113.176 on uncommon port 18840,Anomaly,anomaly-09
+"Directory traversal attack detected on file-01, path ../../etc/shadow",Attack,attack-10
+"Multiple failed login attempts for admin from 198.51.100.134, account locked",Attack,attack-04
+Antivirus definitions updated successfully on mail-01,Benign,benign-16
+"Rare parent process started shell on web-01, unusual behaviour",Anomaly,anomaly-29
+Unknown process running on web-02 with unusual memory usage,Anomaly,anomaly-13
+GET /health HTTP/1.1 200 OK response time 683 ms,Benign,benign-10
+User carol logged in successfully from 198.51.100.150,Benign,benign-03
+Password reset completed for carol through self service portal,Benign,benign-22
+Unusual outbound connection from mail-01 to 192.0.2.47 on uncommon port 9977,Anomaly,anomaly-09
+DHCP lease renewed for 198.51.100.78 on mail-01,Benign,benign-18
+Password reset completed for carol through self service portal,Benign,benign-22
+"Clock drift of 642 seconds detected on db-01, unexpected deviation",Anomaly,anomaly-25
+Unknown process running on web-02 with unusual memory usage,Anomaly,anomaly-13
+Unusual user agent seen from 203.0.113.67 on file-01,Anomaly,anomaly-27
+"Email delivered to bob from newsletter, status sent",Benign,benign-23
+New scheduled task created on web-01 at unusual hour by heidi,Anomaly,anomaly-16
+Unexpected restart of service backup on db-01,Anomaly,anomaly-12
+Firewall allowed outbound connection from 203.0.113.45 port 443,Benign,benign-29
+"Antivirus scan completed on mail-01, no threats found",Benign,benign-17
+File report_944.pdf opened by alice on web-02,Benign,benign-24
+Large email attachment sent by alice to unknown external address,Anomaly,anomaly-23
+Firewall allowed outbound connection from 203.0.113.10 port 443,Benign,benign-29
+Unusual volume of file downloads by carol on mail-01,Anomaly,anomaly-06
+XSS attack payload <script> blocked in comment form from 198.51.100.14,Attack,attack-08
+User bob added to admin group outside change window,Anomaly,anomaly-17
+GET /search?q=<script>alert(888)</script> XSS attempt from 198.51.100.245,Attack,attack-07
+Service nginx started successfully on dc-01,Benign,benign-13
+Trojan malware beacon to command and control server 192.0.2.70 from file-01,Attack,attack-13
+"DNS queries from 192.0.2.166 above normal baseline, 113 per minute",Anomaly,anomaly-18
+"User frank logged out, session closed after 987 minutes",Benign,benign-04
+"Directory traversal attack detected on dc-01, path ../../etc/shadow",Attack,attack-10
+Unusual database query volume from dave on mail-01,Anomaly,anomaly-22
+Outbound traffic from web-02 is 375 percent above baseline,Anomaly,anomaly-07
+GET /../../etc/passwd directory traversal attempt from 198.51.100.45,Attack,attack-09
+Data exfiltration detected from mail-01 to malicious address 192.0.2.6,Attack,attack-28
+Firewall allowed outbound connection from 203.0.113.23 port 443,Benign,benign-29
+NTP time synchronized on dc-01 with server 192.0.2.186,Benign,benign-30
+"DNS queries from 198.51.100.119 above normal baseline, 693 per minute",Anomaly,anomaly-18
+"Multiple failed login attempts for admin from 203.0.113.237, account locked",Attack,attack-04
+"Brute force attack detected, 247 failed password attempts from 192.0.2.14",Attack,attack-03
+GET /static/style.css HTTP/1.1 200 655 from 192.0.2.60,Benign,benign-08
+Phishing email with malicious attachment detected for carol,Attack,attack-25
+"Multiple failed login attempts for admin from 198.51.100.127, account locked",Attack,attack-04
+Password reset completed for heidi through self service portal,Benign,benign-22
+Print job 383 completed for alice,Benign,benign-25
+"Unexpected increase in failed logins for heidi, 592 above baseline",Anomaly,anomaly-30
+"Web shell upload attempt detected on mail-01, malicious file blocked",Attack,attack-29
+"Email delivered to dave from newsletter, status sent",Benign,benign-23
+Antivirus definitions updated successfully on db-01,Benign,benign-16
+Trojan malware beacon to command and control server 192.0.2.243 from web-02,Attack,attack-13
+Malicious powershell encoded payload executed on web-02,Attack,attack-26
+VPN session established for erin from 203.0.113.1 during business hours,Benign,benign-26
+"Malware detected on hr-laptop, trojan payload quarantined",Attack,attack-12
+Backup job started on web-02 by scheduled task,Benign,benign-12
+"Email delivered to dave from newsletter, status sent",Benign,benign-23
+"Brute force attack detected, 125 failed password attempts from 203.0.113.230",Attack,attack-03
+File report_592.pdf opened by erin on file-01,Benign,benign-24
+Privilege escalation exploit detected on dc-01 by carol,Attack,attack-19
+session opened for user frank by (uid=0),Benign,benign-05
+Failed password for invalid user frank from 192.0.2.211 port 52047 ssh2,Attack,attack-02
+Scheduled backup of file-01 completed successfully in 462 seconds,Benign,benign-11
+Unauthorized login attempt detected on web-01 from 203.0.113.64,Attack,attack-24
+Large email attachment sent by carol to unknown external address,Anomaly,anomaly-23
+USB storage device connected to file-01 for the first time by bob,Anomaly,anomaly-26
+VPN session established for dave from 192.0.2.208 during business hours,Benign,benign-26
+User grace changed password successfully,Benign,benign-21
+"Ransomware activity detected on web-01, 9 files encrypted",Attack,attack-11
+"Unexpected traffic spike on web-01, 672 connections per second",Anomaly,anomaly-08
+"Login for bob from new country at unusual hour, source 192.0.2.143",Anomaly,anomaly-01
+Large email attachment sent by heidi to unknown external address,Anomaly,anomaly-23
+DHCP lease renewed for 192.0.2.206 on dc-01,Benign,benign-18
+"Port scan detected from 192.0.2.127, 472 ports probed on web-02",Attack,attack-17
+GET /../../etc/passwd directory traversal attempt from 192.0.2.4,Attack,attack-09
+"SYN flood detected, 159 packets per second from 192.0.2.137",Attack,attack-16
+Unusual database query volume from carol on web-02,Anomaly,anomaly-22
+Unauthorized access attempt blocked for bob from 203.0.113.194,Attack,attack-23
+XSS attack payload <script> blocked in comment form from 198.51.100.7,Attack,attack-08
+Antivirus definitions updated successfully on hr-laptop,Benign,benign-16
+Backup size for mail-01 deviates 31 percent from normal,Anomaly,anomaly-28
+"Software update installed successfully on db-01, version 817",Benign,benign-15
+"Web shell upload attempt detected on dc-01, malicious file blocked",Attack,attack-29
+GET /health HTTP/1.1 200 OK response time 495 ms,Benign,benign-10
+GET /static/style.css HTTP/1.1 200 160 from 198.51.100.223,Benign,benign-08
+Malicious powershell encoded payload executed on dc-01,Attack,attack-26
+User grace added to admin group outside change window,Anomaly,anomaly-17
+GET /static/style.css HTTP/1.1 200 878 from 203.0.113.99,Benign,benign-08
+Backup size for db-01 deviates 256 percent from normal,Anomaly,anomaly-28
+User erin added to admin group outside change window,Anomaly,anomaly-17
+Failed password for invalid user heidi from 203.0.113.23 port 57775 ssh2,Attack,attack-02
+"Disk check completed on hr-laptop, status healthy",Benign,benign-28
+GET /health HTTP/1.1 200 OK response time 721 ms,Benign,benign-10
+Firewall allowed outbound connection from 192.0.2.223 port 443,Benign,benign-29
+Trojan malware beacon to command and control server 198.51.100.205 from web-01,Attack,attack-13
+Unauthorized login attempt detected on web-01 from 192.0.2.148,Attack,attack-24
+"Malware detected on db-01, trojan payload quarantined",Attack,attack-12
+Accepted password for bob from 203.0.113.68 port 53919 ssh2,Benign,benign-01
+Large email attachment sent by bob to unknown external address,Anomaly,anomaly-23
+"Software update installed successfully on web-02, version 328",Benign,benign-15
+"VPN session for frank from unknown device 198.51.100.44, first time seen",Anomaly,anomaly-04
+Unexpected restart of service postfix on web-02,Anomaly,anomaly-12
+Unusual user agent seen from 198.51.100.108 on file-01,Anomaly,anomaly-27
+Privilege escalation exploit detected on hr-laptop by erin,Attack,attack-19
+"API usage by alice deviates from baseline, 471 requests per minute",Anomaly,anomaly-20
+"Email delivered to bob from newsletter, status sent",Benign,benign-23
+"User alice logged out, session closed after 825 minutes",Benign,benign-04
+Privilege escalation exploit detected on web-02 by bob,Attack,attack-19
+"Software update installed successfully on db-01, version 355",Benign,benign-15
+Trojan malware beacon to command and control server 203.0.113.172 from web-01,Attack,attack-13
+Password reset completed for erin through self service portal,Benign,benign-22
+"Web shell upload attempt detected on hr-laptop, malicious file blocked",Attack,attack-29
+"Port scan detected from 198.51.100.44, 231 ports probed on hr-laptop",Attack,attack-17
+Unauthorized access attempt blocked for dave from 192.0.2.144,Attack,attack-23
+session closed for user bob,Benign,benign-06
+GET /search?q=<script>alert(205)</script> XSS attempt from 198.51.100.7,Attack,attack-07
+"Clock drift of 685 seconds detected on db-01, unexpected deviation",Anomaly,anomaly-25
+"Clock drift of 886 seconds detected on file-01, unexpected deviation",Anomaly,anomaly-25
+XSS attack payload <script> blocked in comment form from 198.51.100.116,Attack,attack-08
+GET /../../etc/passwd directory traversal attempt from 198.51.100.12,Attack,attack-09
+"Clock drift of 402 seconds detected on mail-01, unexpected deviation",Anomaly,anomaly-25
+Accepted publickey for bob from 192.0.2.251 port 50870 ssh2,Benign,benign-02
+Unknown process running on web-02 with unusual memory usage,Anomaly,anomaly-13
+"Login for frank from new country at unusual hour, source 198.51.100.225",Anomaly,anomaly-01
+"Web shell upload attempt detected on mail-01, malicious file blocked",Attack,attack-29
+Trojan malware beacon to command and control server 203.0.113.230 from dc-01,Attack,attack-13
+"Rare parent process started shell on db-01, unusual behaviour",Anomaly,anomaly-29
+VPN session established for dave from 192.0.2.240 during business hours,Benign,benign-26
+USB storage device connected to file-01 for the first time by bob,Anomaly,anomaly-26
+"Disk check completed on mail-01, status healthy",Benign,benign-28
+Accepted publickey for dave from 192.0.2.19 port 47413 ssh2,Benign,benign-02
+"DDoS attack detected on mail-01, SYN flood from 203.0.113.52",Attack,attack-15
+Privilege escalation exploit detected on web-01 by frank,Attack,attack-19
+"DDoS attack detected on mail-01, SYN flood from 203.0.113.79",Attack,attack-15
+"Brute force attack detected, 802 failed password attempts from 198.51.100.139",Attack,attack-03
+Unexpected configuration change on dc-01 by erin,Anomaly,anomaly-15
+GET /static/style.css HTTP/1.1 200 94 from 198.51.100.188,Benign,benign-08
+VPN session established for frank from 203.0.113.243 during business hours,Benign,benign-26
+session closed for user erin,Benign,benign-06
+"Rare parent process started shell on db-01, unusual behaviour",Anomaly,anomaly-29
+Large email attachment sent by alice to unknown external address,Anomaly,anomaly-23
+Outbound traffic from mail-01 is 895 percent above baseline,Anomaly,anomaly-07
+session opened for user dave by (uid=0),Benign,benign-05
+GET /health HTTP/1.1 200 OK response time 466 ms,Benign,benign-10
+"User alice accessed 80 files in one minute, above normal baseline",Anomaly,anomaly-05
+GET /index.html HTTP/1.1 200 427 from 203.0.113.181,Benign,benign-07
+Scheduled backup of db-01 completed successfully in 379 seconds,Benign,benign-11
+"Software update installed successfully on dc-01, version 272",Benign,benign-15
+Backup size for file-01 deviates 186 percent from normal,Anomaly,anomaly-28
+Service nginx started successfully on web-01,Benign,benign-13
+"Rare parent process started shell on web-01, unusual behaviour",Anomaly,anomaly-29
+Account alice inactive for 304 days suddenly logged in from 192.0.2.34,Anomaly,anomaly-21
+Reverse shell payload detected on web-01 connecting to 203.0.113.140 port 61356,Attack,attack-22
+"Login for grace from new country at unusual hour, source 203.0.113.8",Anomaly,anomaly-01
+"User dave logged out, session closed after 534 minutes",Benign,benign-04
+POST /api/orders HTTP/1.1 201 created successfully for grace,Benign,benign-09
+"Ransomware activity detected on dc-01, 735 files encrypted",Attack,attack-11
+"Service account mysqld logged in interactively, unusual behaviour",Anomaly,anomaly-24
+SQL injection attempt blocked from 198.51.100.48: ' OR 1=1 -- in login form,Attack,attack-05
+Data exfiltration detected from db-01 to malicious address 203.0.113.219,Attack,attack-28
+Memory usage on mail-01 deviates from normal baseline by 986 percent,Anomaly,anomaly-11
+"Unexpected traffic spike on file-01, 180 connections per second",Anomaly,anomaly-08
+Unusual database query volume from erin on web-02,Anomaly,anomaly-22
+"API usage by frank deviates from baseline, 369 requests per minute",Anomaly,anomaly-20
+Unusual outbound connection from dc-01 to 192.0.2.69 on uncommon port 51857,Anomaly,anomaly-09
+Nmap port scan detected from 192.0.2.4 against web-01,Attack,attack-18
+User carol logged in successfully from 192.0.2.190,Benign,benign-03
+User alice added to admin group outside change window,Anomaly,anomaly-17
+session opened for user bob by (uid=0),Benign,benign-05
+Exploit attempt CVE-2021-44228 jndi ldap payload from 203.0.113.103,Attack,attack-20
+"DDoS attack detected on mail-01, SYN flood from 203.0.113.127",Attack,attack-15
+User dave changed password successfully,Benign,benign-21
+Backup size for mail-01 deviates 889 percent from normal,Anomaly,anomaly-28
+Unusual user agent seen from 203.0.113.56 on mail-01,Anomaly,anomaly-27
+"User bob logged out, session closed after 737 minutes",Benign,benign-04
+Reverse shell payload detected on web-02 connecting to 203.0.113.66 port 61748,Attack,attack-22
+CPU usage unusually high at 196 percent on file-01 outside business hours,Anomaly,anomaly-10
+Large email attachment sent by bob to unknown external address,Anomaly,anomaly-23
+"Email delivered to erin from newsletter, status sent",Benign,benign-23
+"Service account nginx logged in interactively, unusual behaviour",Anomaly,anomaly-24
+User carol logged in successfully from 192.0.2.226,Benign,benign-03
+"Email delivered to heidi from newsletter, status sent",Benign,benign-23
+"API usage by grace deviates from baseline, 57 requests per minute",Anomaly,anomaly-20
+Accepted publickey for carol from 203.0.113.245 port 52052 ssh2,Benign,benign-02
+Unexpected restart of service nginx on web-01,Anomaly,anomaly-12
+User dave changed password successfully,Benign,benign-21
+"Login for heidi from new country at unusual hour, source 203.0.113.113",Anomaly,anomaly-01
+GET /search?q=<script>alert(728)</script> XSS attempt from 198.51.100.111,Attack,attack-07
+CPU usage normal at 406 percent on file-01,Benign,benign-27
+VPN session established for frank from 203.0.113.180 during business hours,Benign,benign-26
+"Unusual number of 404 responses for 192.0.2.9, 74 in one minute",Anomaly,anomaly-19
+XSS attack payload <script> blocked in comment form from 192.0.2.107,Attack,attack-08
+Antivirus definitions updated successfully on dc-01,Benign,benign-16
+Unauthorized access attempt blocked for alice from 192.0.2.13,Attack,attack-23
+NTP time synchronized on file-01 with server 192.0.2.73,Benign,benign-30
+Remote code execution exploit attempt blocked on file-01 from 192.0.2.238,Attack,attack-21
+"Antivirus scan completed on web-01, no threats found",Benign,benign-17
+Accepted password for grace from 198.51.100.98 port 40076 ssh2,Benign,benign-01
+Failed password for invalid user grace from 203.0.113.128 port 42735 ssh2,Attack,attack-02
+"Software update installed successfully on web-02, version 349",Benign,benign-15
+Unauthorized login attempt detected on web-01 from 192.0.2.5,Attack,attack-24
+Command and control traffic detected from web-02 to 192.0.2.22,Attack,attack-14
+Antivirus definitions updated successfully on mail-01,Benign,benign-16
+New scheduled task created on mail-01 at unusual hour by erin,Anomaly,anomaly-16
+Account frank inactive for 635 days suddenly logged in from 198.51.100.94,Anomaly,anomaly-21
+DHCP lease renewed for 192.0.2.249 on file-01,Benign,benign-18
+"Directory traversal attack detected on hr-laptop, path ../../etc/shadow",Attack,attack-10
+Exploit attempt CVE-2021-44228 jndi ldap payload from 198.51.100.240,Attack,attack-20
+Firewall allowed outbound connection from 198.51.100.170 port 443,Benign,benign-29
+"Clock drift of 448 seconds detected on web-02, unexpected deviation",Anomaly,anomaly-25
+Unusual outbound connection from file-01 to 198.51.100.64 on uncommon port 11724,Anomaly,anomaly-09
+NTP time synchronized on hr-laptop with server 192.0.2.218,Benign,benign-30
+User frank logged in successfully from 203.0.113.184,Benign,benign-03
+"Software update installed successfully on db-01, version 518",Benign,benign-15
+Firewall allowed outbound connection from 198.51.100.33 port 443,Benign,benign-29
+Credential dumping with mimikatz detected on web-01,Attack,attack-27
+Reverse shell payload detected on dc-01 connecting to 198.51.100.26 port 33204,Attack,attack-22
+New scheduled task created on file-01 at unusual hour by bob,Anomaly,anomaly-16
+GET /health HTTP/1.1 200 OK response time 52 ms,Benign,benign-10
+Unusual user agent seen from 198.51.100.142 on hr-laptop,Anomaly,anomaly-27
+User heidi changed password successfully,Benign,benign-21
+Unusual user agent seen from 198.51.100.192 on web-02,Anomaly,anomaly-27
+Trojan malware beacon to command and control server 192.0.2.26 from db-01,Attack,attack-13
+Outbound traffic from hr-laptop is 363 percent above baseline,Anomaly,anomaly-07
+"Multiple failed login attempts for admin from 198.51.100.175, account locked",Attack,attack-04
+Unusual volume of file downloads by grace on mail-01,Anomaly,anomaly-06
+Backup job started on dc-01 by scheduled task,Benign,benign-12
+"Rare parent process started shell on hr-laptop, unusual behaviour",Anomaly,anomaly-29
+"Email delivered to grace from newsletter, status sent",Benign,benign-23
+Unusual database query volume from grace on db-01,Anomaly,anomaly-22
+Reverse shell payload detected on file-01 connecting to 198.51.100.52 port 38192,Attack,attack-22
+DHCP lease renewed for 198.51.100.179 on dc-01,Benign,benign-18
+"API usage by dave deviates from baseline, 431 requests per minute",Anomaly,anomaly-20
+GET /index.html HTTP/1.1 200 680 from 203.0.113.127,Benign,benign-07
+Unauthorized login attempt detected on mail-01 from 198.51.100.26,Attack,attack-24
+VPN session established for frank from 192.0.2.89 during business hours,Benign,benign-26
+"SQL injection detected: UNION SELECT password FROM users, source 192.0.2.51",Attack,attack-06
+XSS attack payload <script> blocked in comment form from 198.51.100.180,Attack,attack-08
+NTP time synchronized on hr-laptop with server 192.0.2.178,Benign,benign-30
+Unusual outbound connection from web-02 to 192.0.2.222 on uncommon port 44716,Anomaly,anomaly-09
+Backup size for web-01 deviates 910 percent from normal,Anomaly,anomaly-28
+User bob logged in from two different locations within 586 minutes,Anomaly,anomaly-02
+"Login for dave from new country at unusual hour, source 198.51.100.213",Anomaly,anomaly-01
+"Unusual login time for erin on mail-01, outside business hours",Anomaly,anomaly-03
+New scheduled task created on db-01 at unusual hour by frank,Anomaly,anomaly-16
+"Certificate for file-01 renewed successfully, valid for 140 days",Benign,benign-20
+GET /../../etc/passwd directory traversal attempt from 192.0.2.109,Attack,attack-09
+"Brute force attack detected, 189 failed password attempts from 192.0.2.74",Attack,attack-03
+Memory usage on web-02 deviates from normal baseline by 333 percent,Anomaly,anomaly-11
+Print job 456 completed for bob,Benign,benign-25
+CPU usage normal at 829 percent on web-02,Benign,benign-27
+XSS attack payload <script> blocked in comment form from 192.0.2.108,Attack,attack-08
+"Clock drift of 363 seconds detected on mail-01, unexpected deviation",Anomaly,anomaly-25
+"Ransomware activity detected on db-01, 67 files encrypted",Attack,attack-11
+Outbound traffic from dc-01 is 834 percent above baseline,Anomaly,anomaly-07
+Unexpected restart of service postfix on mail-01,Anomaly,anomaly-12
+Backup job started on file-01 by scheduled task,Benign,benign-12
+session opened for user carol by (uid=0),Benign,benign-05
+GET /index.html HTTP/1.1 200 109 from 198.51.100.83,Benign,benign-07
+"DDoS attack detected on web-02, SYN flood from 192.0.2.187",Attack,attack-15
+Accepted password for bob from 192.0.2.58 port 10168 ssh2,Benign,benign-01
+Unusual outbound connection from file-01 to 198.51.100.203 on uncommon port 16955,Anomaly,anomaly-09
+Service postfix restarted by scheduled maintenance on mail-01,Benign,benign-14
+Backup job started on hr-laptop by scheduled task,Benign,benign-12
+Service nginx started successfully on web-01,Benign,benign-13
+GET /../../etc/passwd directory traversal attempt from 192.0.2.72,Attack,attack-09
+GET /static/style.css HTTP/1.1 200 700 from 203.0.113.106,Benign,benign-08
+"SQL injection detected: UNION SELECT password FROM users, source 192.0.2.137",Attack,attack-06
+Reverse shell payload detected on mail-01 connecting to 203.0.113.70 port 54494,Attack,attack-22
+SQL injection attempt blocked from 203.0.113.15: ' OR 1=1 -- in login form,Attack,attack-05
+Accepted password for erin from 198.51.100.27 port 7102 ssh2,Benign,benign-01
+Service nginx restarted by scheduled maintenance on dc-01,Benign,benign-14
+Reverse shell payload detected on hr-laptop connecting to 198.51.100.228 port 21575,Attack,attack-22
+Credential dumping with mimikatz detected on db-01,Attack,attack-27
+"Clock drift of 401 seconds detected on file-01, unexpected deviation",Anomaly,anomaly-25
+Account erin inactive for 214 days suddenly logged in from 203.0.113.148,Anomaly,anomaly-21
+"Failed password for root from 198.51.100.244 port 56886 ssh2, attempt 530",Attack,attack-01
+"Email delivered to carol from newsletter, status sent",Benign,benign-23
+XSS attack payload <script> blocked in comment form from 203.0.113.43,Attack,attack-08
+"Unusual number of 404 responses for 192.0.2.126, 66 in one minute",Anomaly,anomaly-19
+"Port scan detected from 192.0.2.187, 829 ports probed on web-01",Attack,attack-17
+"DNS queries from 203.0.113.216 above normal baseline, 57 per minute",Anomaly,anomaly-18
+XSS attack payload <script> blocked in comment form from 203.0.113.170,Attack,attack-08
+User carol logged in from two different locations within 768 minutes,Anomaly,anomaly-02
+Privilege escalation exploit detected on web-01 by erin,Attack,attack-19
+Large email attachment sent by bob to unknown external address,Anomaly,anomaly-23
+"Unusual number of 404 responses for 198.51.100.39, 339 in one minute",Anomaly,anomaly-19
+Unknown process running on web-01 with unusual memory usage,Anomaly,anomaly-13
+Scheduled backup of web-01 completed successfully in 605 seconds,Benign,benign-11
+Command injection payload ; cat /etc/passwd blocked from 192.0.2.59,Attack,attack-30
+GET /../../etc/passwd directory traversal attempt from 198.51.100.52,Attack,attack-09
+Password reset completed for erin through self service portal,Benign,benign-22
+"Software update installed successfully on dc-01, version 698",Benign,benign-15
+"Email delivered to bob from newsletter, status sent",Benign,benign-23
+DHCP lease renewed for 192.0.2.138 on mail-01,Benign,benign-18
+"Unexpected increase in failed logins for carol, 347 above baseline",Anomaly,anomaly-30
+POST /api/orders HTTP/1.1 201 created successfully for alice,Benign,benign-09
+Service nginx started successfully on web-01,Benign,benign-13
+"Unusual number of 404 responses for 198.51.100.248, 39 in one minute",Anomaly,anomaly-19
+"Directory traversal attack detected on dc-01, path ../../etc/shadow",Attack,attack-10
+"Antivirus scan completed on web-01, no threats found",Benign,benign-17
+"Clock drift of 71 seconds detected on web-01, unexpected deviation",Anomaly,anomaly-25
+Large email attachment sent by frank to unknown external address,Anomaly,anomaly-23
+Unexpected configuration change on web-02 by grace,Anomaly,anomaly-15
+New scheduled task created on dc-01 at unusual hour by grace,Anomaly,anomaly-16
+User heidi changed password successfully,Benign,benign-21
+Trojan malware beacon to command and control server 198.51.100.222 from dc-01,Attack,attack-13
+Privilege escalation exploit detected on web-01 by heidi,Attack,attack-19
+Unusual database query volume from frank on mail-01,Anomaly,anomaly-22
+"Login for heidi from new country at unusual hour, source 203.0.113.218",Anomaly,anomaly-01
+VPN session established for grace from 192.0.2.165 during business hours,Benign,benign-26
+"Unexpected increase in failed logins for heidi, 505 above baseline",Anomaly,anomaly-30
+Unauthorized access attempt blocked for alice from 192.0.2.121,Attack,attack-23
+"User alice accessed 97 files in one minute, above normal baseline",Anomaly,anomaly-05
+Command and control traffic detected from hr-laptop to 203.0.113.156,Attack,attack-14
+"Email delivered to bob from newsletter, status sent",Benign,benign-23
+Antivirus definitions updated successfully on dc-01,Benign,benign-16
+Accepted publickey for frank from 192.0.2.15 port 16809 ssh2,Benign,benign-02
+Credential dumping with mimikatz detected on file-01,Attack,attack-27
+Firewall allowed outbound connection from 198.51.100.168 port 443,Benign,benign-29
+DNS query for intranet.example.com from 192.0.2.2 resolved in 566 ms,Benign,benign-19
+New scheduled task created on dc-01 at unusual hour by alice,Anomaly,anomaly-16
+Exploit attempt CVE-2021-44228 jndi ldap payload from 203.0.113.177,Attack,attack-20
+Firewall allowed outbound connection from 203.0.113.242 port 443,Benign,benign-29
+session closed for user erin,Benign,benign-06
+Service nginx started successfully on db-01,Benign,benign-13
+Data exfiltration detected from dc-01 to malicious address 198.51.100.181,Attack,attack-28
+Unusual outbound connection from web-02 to 192.0.2.39 on uncommon port 4276,Anomaly,anomaly-09
+Unusual database query volume from heidi on mail-01,Anomaly,anomaly-22
+session closed for user frank,Benign,benign-06
+GET /static/style.css HTTP/1.1 200 496 from 192.0.2.99,Benign,benign-08
+"Disk check completed on web-01, status healthy",Benign,benign-28
+"DDoS attack detected on hr-laptop, SYN flood from 198.51.100.246",Attack,attack-15
+Unexpected configuration change on dc-01 by alice,Anomaly,anomaly-15
+GET /static/style.css HTTP/1.1 200 708 from 203.0.113.247,Benign,benign-08
+Unusual user agent seen from 192.0.2.4 on web-02,Anomaly,anomaly-27
+"Antivirus scan completed on web-02, no threats found",Benign,benign-17
+Antivirus definitions updated successfully on db-01,Benign,benign-16
+Backup size for dc-01 deviates 442 percent from normal,Anomaly,anomaly-28
+VPN session established for alice from 192.0.2.85 during business hours,Benign,benign-26
+"Ransomware activity detected on hr-laptop, 762 files encrypted",Attack,attack-11
+session closed for user erin,Benign,benign-06
+Unusual outbound connection from db-01 to 203.0.113.203 on uncommon port 3103,Anomaly,anomaly-09
+Service nginx started successfully on mail-01,Benign,benign-13
+"Software update installed successfully on dc-01, version 413",Benign,benign-15
+"User heidi accessed 45 files in one minute, above normal baseline",Anomaly,anomaly-05
+Remote code execution exploit attempt blocked on web-01 from 203.0.113.239,Attack,attack-21
+Accepted password for alice from 192.0.2.161 port 11508 ssh2,Benign,benign-01
+Unusual outbound connection from hr-laptop to 203.0.113.32 on uncommon port 17625,Anomaly,anomaly-09
+"Rare parent process started shell on file-01, unusual behaviour",Anomaly,anomaly-29
+Unknown process running on web-01 with unusual memory usage,Anomaly,anomaly-13
+Service backup restarted by scheduled maintenance on web-02,Benign,benign-14
+Backup job started on web-01 by scheduled task,Benign,benign-12
+Unauthorized access attempt blocked for grace from 198.51.100.63,Attack,attack-23
+Failed password for invalid user bob from 198.51.100.228 port 9547 ssh2,Attack,attack-02
+"Disk check completed on web-02, status healthy",Benign,benign-28
+Data exfiltration detected from dc-01 to malicious address 192.0.2.15,Attack,attack-28
+"Unexpected traffic spike on file-01, 653 connections per second",Anomaly,anomaly-08
+Unusual outbound connection from dc-01 to 192.0.2.32 on uncommon port 64895,Anomaly,anomaly-09
+User bob changed password successfully,Benign,benign-21
+"SYN flood detected, 884 packets per second from 203.0.113.142",Attack,attack-16
+Unknown process running on file-01 with unusual memory usage,Anomaly,anomaly-13
+"Login for bob from new country at unusual hour, source 198.51.100.89",Anomaly,anomaly-01
+Unauthorized access attempt blocked for frank from 192.0.2.47,Attack,attack-23
+Account carol inactive for 26 days suddenly logged in from 203.0.113.192,Anomaly,anomaly-21
+Nmap port scan detected from 192.0.2.200 against dc-01,Attack,attack-18
+"Antivirus scan completed on file-01, no threats found",Benign,benign-17
+Unusual user agent seen from 192.0.2.216 on hr-laptop,Anomaly,anomaly-27
+Data exfiltration detected from web-02 to malicious address 192.0.2.207,Attack,attack-28
+Nmap port scan detected from 203.0.113.28 against db-01,Attack,attack-18
+Trojan malware beacon to command and control server 198.51.100.3 from db-01,Attack,attack-13
+Service backup restarted by scheduled maintenance on dc-01,Benign,benign-14
+"Service account postfix logged in interactively, unusual behaviour",Anomaly,anomaly-24
+Malicious powershell encoded payload executed on mail-01,Attack,attack-26
+"Login for grace from new country at unusual hour, source 203.0.113.14",Anomaly,anomaly-01
+Account frank inactive for 883 days suddenly logged in from 203.0.113.163,Anomaly,anomaly-21
+CPU usage normal at 421 percent on web-01,Benign,benign-27
+Unknown process running on mail-01 with unusual memory usage,Anomaly,anomaly-13
+"Email delivered to grace from newsletter, status sent",Benign,benign-23
+USB storage device connected to db-01 for the first time by grace,Anomaly,anomaly-26
+"Rare parent process started shell on dc-01, unusual behaviour",Anomaly,anomaly-29
+Print job 245 completed for grace,Benign,benign-25
+Unusual volume of file downloads by alice on dc-01,Anomaly,anomaly-06
+GET /health HTTP/1.1 200 OK response time 441 ms,Benign,benign-10
+Command injection payload ; cat /etc/passwd blocked from 192.0.2.156,Attack,attack-30
+Accepted password for erin from 198.51.100.230 port 39266 ssh2,Benign,benign-01
+"Unusual login time for grace on hr-laptop, outside business hours",Anomaly,anomaly-03
+"User grace accessed 921 files in one minute, above normal baseline",Anomaly,anomaly-05
+Unexpected configuration change on hr-laptop by heidi,Anomaly,anomaly-15
+Failed password for invalid user carol from 192.0.2.125 port 47629 ssh2,Attack,attack-02
+Backup job started on dc-01 by scheduled task,Benign,benign-12
+CPU usage unusually high at 199 percent on web-01 outside business hours,Anomaly,anomaly-10
+Unknown process running on mail-01 with unusual memory usage,Anomaly,anomaly-13
+"SQL injection detected: UNION SELECT password FROM users, source 198.51.100.141",Attack,attack-06
+Unusual database query volume from carol on hr-laptop,Anomaly,anomaly-22
+Service nginx restarted by scheduled maintenance on file-01,Benign,benign-14
+Memory usage on web-01 deviates from normal baseline by 838 percent,Anomaly,anomaly-11
+"User carol accessed 525 files in one minute, above normal baseline",Anomaly,anomaly-05
+"User dave logged out, session closed after 944 minutes",Benign,benign-04
+Reverse shell payload detected on web-02 connecting to 192.0.2.187 port 46348,Attack,attack-22
+Unauthorized access attempt blocked for frank from 192.0.2.99,Attack,attack-23
+"Antivirus scan completed on web-02, no threats found",Benign,benign-17
+Service backup restarted by scheduled maintenance on mail-01,Benign,benign-14
+GET /health HTTP/1.1 200 OK response time 118 ms,Benign,benign-10
+Failed password for invalid user heidi from 203.0.113.250 port 28347 ssh2,Attack,attack-02
+Unknown process running on web-02 with unusual memory usage,Anomaly,anomaly-13
+Service postfix restarted by scheduled maintenance on web-02,Benign,benign-14
+Nmap port scan detected from 192.0.2.148 against dc-01,Attack,attack-18
+"Brute force attack detected, 56 failed password attempts from 203.0.113.148",Attack,attack-03
+Scheduled backup of file-01 completed successfully in 765 seconds,Benign,benign-11
+"Login for dave from new country at unusual hour, source 198.51.100.94",Anomaly,anomaly-01
+Unauthorized access attempt blocked for grace from 192.0.2.150,Attack,attack-23
+Backup size for hr-laptop deviates 574 percent from normal,Anomaly,anomaly-28
+"User grace accessed 489 files in one minute, above normal baseline",Anomaly,anomaly-05
+POST /api/orders HTTP/1.1 201 created successfully for frank,Benign,benign-09
+GET /index.html HTTP/1.1 200 247 from 203.0.113.156,Benign,benign-07
+Nmap port scan detected from 192.0.2.206 against file-01,Attack,attack-18
+"Failed password for root from 203.0.113.180 port 37305 ssh2, attempt 896",Attack,attack-01
+New scheduled task created on file-01 at unusual hour by erin,Anomaly,anomaly-16
+Unknown process running on web-02 with unusual memory usage,Anomaly,anomaly-13
+Command and control traffic detected from web-02 to 192.0.2.45,Attack,attack-14
+"Web shell upload attempt detected on dc-01, malicious file blocked",Attack,attack-29
+"Unexpected traffic spike on web-02, 681 connections per second",Anomaly,anomaly-08
+CPU usage normal at 162 percent on mail-01,Benign,benign-27
+"Certificate for dc-01 renewed successfully, valid for 732 days",Benign,benign-20
+"Service account nginx logged in interactively, unusual behaviour",Anomaly,anomaly-24
+Phishing email with malicious attachment detected for heidi,Attack,attack-25
+Memory usage on hr-laptop deviates from normal baseline by 755 percent,Anomaly,anomaly-11
+Unexpected configuration change on db-01 by bob,Anomaly,anomaly-15
+Memory usage on web-01 deviates from normal baseline by 518 percent,Anomaly,anomaly-11
+"SQL injection detected: UNION SELECT password FROM users, source 192.0.2.216",Attack,attack-06
+Remote code execution exploit attempt blocked on web-01 from 192.0.2.130,Attack,attack-21
+Nmap port scan detected from 198.51.100.225 against file-01,Attack,attack-18
+DHCP lease renewed for 198.51.100.40 on web-02,Benign,benign-18
+Unusual user agent seen from 192.0.2.29 on db-01,Anomaly,anomaly-27
+Malicious powershell encoded payload executed on file-01,Attack,attack-26
+Accepted password for carol from 192.0.2.172 port 18520 ssh2,Benign,benign-01
+Command and control traffic detected from db-01 to 198.51.100.76,Attack,attack-14
+"API usage by alice deviates from baseline, 798 requests per minute",Anomaly,anomaly-20
+Unauthorized login attempt detected on dc-01 from 192.0.2.18,Attack,attack-24
+Unusual user agent seen from 192.0.2.165 on mail-01,Anomaly,anomaly-27
+CPU usage normal at 723 percent on db-01,Benign,benign-27
+User erin logged in successfully from 198.51.100.174,Benign,benign-03
+Service nginx started successfully on hr-laptop,Benign,benign-13
+GET /../../etc/passwd directory traversal attempt from 203.0.113.190,Attack,attack-09
+Malicious powershell encoded payload executed on hr-laptop,Attack,attack-26
+"SYN flood detected, 256 packets per second from 192.0.2.165",Attack,attack-16
+VPN session established for heidi from 192.0.2.60 during business hours,Benign,benign-26
+Reverse shell payload detected on file-01 connecting to 203.0.113.200 port 53917,Attack,attack-22
+Malicious powershell encoded payload executed on hr-laptop,Attack,attack-26
+Memory usage on db-01 deviates from normal baseline by 832 percent,Anomaly,anomaly-11
+"Brute force attack detected, 93 failed password attempts from 203.0.113.18",Attack,attack-03
+session opened for user grace by (uid=0),Benign,benign-05
+"Certificate for file-01 renewed successfully, valid for 341 days",Benign,benign-20
+Unauthorized access attempt blocked for frank from 192.0.2.240,Attack,attack-23
+User heidi added to admin group outside change window,Anomaly,anomaly-17
+GET /../../etc/passwd directory traversal attempt from 192.0.2.45,Attack,attack-09
+"Unexpected increase in failed logins for carol, 882 above baseline",Anomaly,anomaly-30
+Unknown process running on file-01 with unusual memory usage,Anomaly,anomaly-13
+Unusual outbound connection from mail-01 to 198.51.100.41 on uncommon port 42256,Anomaly,anomaly-09
+Nmap port scan detected from 203.0.113.42 against file-01,Attack,attack-18
+Account bob inactive for 529 days suddenly logged in from 203.0.113.239,Anomaly,anomaly-21
+"VPN session for heidi from unknown device 203.0.113.8, first time seen",Anomaly,anomaly-04
+Backup job started on web-02 by scheduled task,Benign,benign-12
+Trojan malware beacon to command and control server 192.0.2.251 from dc-01,Attack,attack-13
+User bob changed password successfully,Benign,benign-21
+"Unusual number of 404 responses for 198.51.100.241, 893 in one minute",Anomaly,anomaly-19
+Memory usage on dc-01 deviates from normal baseline by 560 percent,Anomaly,anomaly-11
+"Ransomware activity detected on mail-01, 683 files encrypted",Attack,attack-11
+DHCP lease renewed for 192.0.2.46 on hr-laptop,Benign,benign-18
+Service postfix restarted by scheduled maintenance on file-01,Benign,benign-14
+Command and control traffic detected from db-01 to 198.51.100.234,Attack,attack-14
+"SYN flood detected, 105 packets per second from 198.51.100.233",Attack,attack-16
+Credential dumping with mimikatz detected on hr-laptop,Attack,attack-27
+Unusual database query volume from heidi on db-01,Anomaly,anomaly-22
+GET /search?q=<script>alert(322)</script> XSS attempt from 198.51.100.203,Attack,attack-07
+Backup job started on db-01 by scheduled task,Benign,benign-12
+"Disk check completed on web-01, status healthy",Benign,benign-28
+VPN session established for carol from 198.51.100.139 during business hours,Benign,benign-26
+Large email attachment sent by erin to unknown external address,Anomaly,anomaly-23
+POST /api/orders HTTP/1.1 201 created successfully for grace,Benign,benign-09
+User dave added to admin group outside change window,Anomaly,anomaly-17
+CPU usage unusually high at 159 percent on dc-01 outside business hours,Anomaly,anomaly-10
+"Login for carol from new country at unusual hour, source 192.0.2.228",Anomaly,anomaly-01
+Outbound traffic from file-01 is 796 percent above baseline,Anomaly,anomaly-07
+"Certificate for dc-01 renewed successfully, valid for 579 days",Benign,benign-20
+"Multiple failed login attempts for admin from 203.0.113.114, account locked",Attack,attack-04
+Malicious powershell encoded payload executed on hr-laptop,Attack,attack-26
+User dave logged in successfully from 192.0.2.159,Benign,benign-03
+"DNS queries from 203.0.113.91 above normal baseline, 866 per minute",Anomaly,anomaly-18
+DNS query for intranet.example.com from 203.0.113.246 resolved in 538 ms,Benign,benign-19
+"Unexpected traffic spike on mail-01, 222 connections per second",Anomaly,anomaly-08
+POST /api/orders HTTP/1.1 201 created successfully for alice,Benign,benign-09
+"Rare parent process started shell on db-01, unusual behaviour",Anomaly,anomaly-29
+Unexpected configuration change on web-02 by frank,Anomaly,anomaly-15
+"Brute force attack detected, 69 failed password attempts from 198.51.100.142",Attack,attack-03
+"Login for heidi from new country at unusual hour, source 198.51.100.249",Anomaly,anomaly-01
+"Unusual login time for frank on file-01, outside business hours",Anomaly,anomaly-03
+"Unexpected increase in failed logins for frank, 742 above baseline",Anomaly,anomaly-30
+Memory usage on file-01 deviates from normal baseline by 716 percent,Anomaly,anomaly-11
+Accepted publickey for alice from 192.0.2.221 port 22678 ssh2,Benign,benign-02
+User dave logged in from two different locations within 465 minutes,Anomaly,anomaly-02
+User carol changed password successfully,Benign,benign-21
+Unexpected restart of service nginx on dc-01,Anomaly,anomaly-12
+New unknown device 203.0.113.160 connected to network segment 951,Anomaly,anomaly-14
+Backup size for web-01 deviates 189 percent from normal,Anomaly,anomaly-28
+File report_628.pdf opened by alice on web-02,Benign,benign-24
+CPU usage unusually high at 198 percent on web-02 outside business hours,Anomaly,anomaly-10
+"Email delivered to alice from newsletter, status sent",Benign,benign-23
+New scheduled task created on hr-laptop at unusual hour by grace,Anomaly,anomaly-16
+Malicious powershell encoded payload executed on file-01,Attack,attack-26
+DNS query for intranet.example.com from 203.0.113.242 resolved in 347 ms,Benign,benign-19
+GET /static/style.css HTTP/1.1 200 825 from 203.0.113.3,Benign,benign-08
+Unusual volume of file downloads by alice on mail-01,Anomaly,anomaly-06
+File report_320.pdf opened by grace on web-01,Benign,benign-24
+"Login for heidi from new country at unusual hour, source 203.0.113.116",Anomaly,anomaly-01
+Unusual outbound connection from file-01 to 192.0.2.50 on uncommon port 59724,Anomaly,anomaly-09
+"DNS queries from 203.0.113.243 above normal baseline, 946 per minute",Anomaly,anomaly-18
+"Service account mysqld logged in interactively, unusual behaviour",Anomaly,anomaly-24
+Password reset completed for dave through self service portal,Benign,benign-22
+POST /api/orders HTTP/1.1 201 created successfully for grace,Benign,benign-09
+"Antivirus scan completed on file-01, no threats found",Benign,benign-17
+"Unexpected traffic spike on hr-laptop, 83 connections per second",Anomaly,anomaly-08
+"Email delivered to grace from newsletter, status sent",Benign,benign-23
+Print job 941 completed for grace,Benign,benign-25
+Accepted publickey for alice from 192.0.2.13 port 39308 ssh2,Benign,benign-02
+"Failed password for root from 198.51.100.161 port 34283 ssh2, attempt 364",Attack,attack-01
+Unexpected restart of service mysqld on mail-01,Anomaly,anomaly-12
+Remote code execution exploit attempt blocked on hr-laptop from 198.51.100.106,Attack,attack-21
+CPU usage normal at 371 percent on file-01,Benign,benign-27
+SQL injection attempt blocked from 203.0.113.159: ' OR 1=1 -- in login form,Attack,attack-05
+VPN session established for dave from 198.51.100.184 during business hours,Benign,benign-26
+"Ransomware activity detected on hr-laptop, 891 files encrypted",Attack,attack-11
+"API usage by dave deviates from baseline, 335 requests per minute",Anomaly,anomaly-20
+GET /../../etc/passwd directory traversal attempt from 192.0.2.118,Attack,attack-09
+Antivirus definitions updated successfully on web-01,Benign,benign-16
+Remote code execution exploit attempt blocked on mail-01 from 203.0.113.177,Attack,attack-21
+SQL injection attempt blocked from 192.0.2.92: ' OR 1=1 -- in login form,Attack,attack-05
+"Unusual number of 404 responses for 198.51.100.217, 801 in one minute",Anomaly,anomaly-19
+"Failed password for root from 198.51.100.162 port 44605 ssh2, attempt 253",Attack,attack-01
+GET /static/style.css HTTP/1.1 200 887 from 198.51.100.3,Benign,benign-08
+Service nginx started successfully on web-01,Benign,benign-13
+Exploit attempt CVE-2021-44228 jndi ldap payload from 203.0.113.198,Attack,attack-20
+Unexpected configuration change on hr-laptop by erin,Anomaly,anomaly-15
+GET /../../etc/passwd directory traversal attempt from 198.51.100.31,Attack,attack-09
+"Failed password for root from 203.0.113.41 port 2558 ssh2, attempt 30",Attack,attack-01
+Accepted publickey for carol from 203.0.113.43 port 18394 ssh2,Benign,benign-02
+Nmap port scan detected from 198.51.100.208 against hr-laptop,Attack,attack-18
+"User carol accessed 185 files in one minute, above normal baseline",Anomaly,anomaly-05
+"Failed password for root from 192.0.2.250 port 7963 ssh2, attempt 802",Attack,attack-01
+"Brute force attack detected, 119 failed password attempts from 203.0.113.99",Attack,attack-03
+Backup size for mail-01 deviates 448 percent from normal,Anomaly,anomaly-28
+"Unexpected increase in failed logins for grace, 790 above baseline",Anomaly,anomaly-30
+Unexpected restart of service mysqld on file-01,Anomaly,anomaly-12
+GET /index.html HTTP/1.1 200 813 from 192.0.2.16,Benign,benign-07
+GET /index.html HTTP/1.1 200 776 from 203.0.113.11,Benign,benign-07
+GET /index.html HTTP/1.1 200 859 from 198.51.100.186,Benign,benign-07
+"Ransomware activity detected on hr-laptop, 731 files encrypted",Attack,attack-11
+"Email delivered to carol from newsletter, status sent",Benign,benign-23
+"Malware detected on hr-laptop, trojan payload quarantined",Attack,attack-12
+"Failed password for root from 198.51.100.165 port 14467 ssh2, attempt 910",Attack,attack-01
+XSS attack payload <script> blocked in comment form from 203.0.113.207,Attack,attack-08
+Scheduled backup of dc-01 completed successfully in 521 seconds,Benign,benign-11
+"Unusual login time for dave on db-01, outside business hours",Anomaly,anomaly-03
+"Service account backup logged in interactively, unusual behaviour",Anomaly,anomaly-24
+"Login for erin from new country at unusual hour, source 198.51.100.180",Anomaly,anomaly-01
+SQL injection attempt blocked from 198.51.100.25: ' OR 1=1 -- in login form,Attack,attack-05
+GET /search?q=<script>alert(464)</script> XSS attempt from 198.51.100.146,Attack,attack-07
+Scheduled backup of hr-laptop completed successfully in 547 seconds,Benign,benign-11
+Failed password for invalid user heidi from 203.0.113.41 port 62894 ssh2,Attack,attack-02
+"Email delivered to carol from newsletter, status sent",Benign,benign-23
+User carol logged in successfully from 198.51.100.206,Benign,benign-03
+User bob changed password successfully,Benign,benign-21
+Unusual user agent seen from 192.0.2.212 on hr-laptop,Anomaly,anomaly-27
+"Multiple failed login attempts for admin from 198.51.100.240, account locked",Attack,attack-04
+Unusual database query volume from dave on file-01,Anomaly,anomaly-22
+DNS query for intranet.example.com from 203.0.113.251 resolved in 99 ms,Benign,benign-19
+Accepted publickey for bob from 198.51.100.31 port 62732 ssh2,Benign,benign-02
+Print job 845 completed for bob,Benign,benign-25
+File report_945.pdf opened by carol on db-01,Benign,benign-24
+Privilege escalation exploit detected on hr-laptop by grace,Attack,attack-19
+"User heidi logged out, session closed after 529 minutes",Benign,benign-04
+CPU usage unusually high at 656 percent on hr-laptop outside business hours,Anomaly,anomaly-10
+SQL injection attempt blocked from 192.0.2.164: ' OR 1=1 -- in login form,Attack,attack-05
+"Unusual login time for frank on file-01, outside business hours",Anomaly,anomaly-03
+Unexpected restart of service postfix on db-01,Anomaly,anomaly-12
+POST /api/orders HTTP/1.1 201 created successfully for heidi,Benign,benign-09
+Command injection payload ; cat /etc/passwd blocked from 203.0.113.13,Attack,attack-30
+Nmap port scan detected from 198.51.100.33 against web-02,Attack,attack-18
+Failed password for invalid user bob from 203.0.113.160 port 27869 ssh2,Attack,attack-02
+Accepted publickey for grace from 198.51.100.64 port 58334 ssh2,Benign,benign-02
+"Directory traversal attack detected on mail-01, path ../../etc/shadow",Attack,attack-10
+User dave logged in successfully from 198.51.100.222,Benign,benign-03
+Malicious powershell encoded payload executed on web-01,Attack,attack-26
+Unauthorized login attempt detected on web-02 from 203.0.113.111,Attack,attack-24
+User dave changed password successfully,Benign,benign-21
+"Failed password for root from 192.0.2.130 port 7932 ssh2, attempt 173",Attack,attack-01
+Privilege escalation exploit detected on file-01 by dave,Attack,attack-19
+"Web shell upload attempt detected on web-01, malicious file blocked",Attack,attack-29
+"VPN session for dave from unknown device 198.51.100.140, first time seen",Anomaly,anomaly-04
+Credential dumping with mimikatz detected on db-01,Attack,attack-27
+"Login for heidi from new country at unusual hour, source 198.51.100.23",Anomaly,anomaly-01
+"DDoS attack detected on hr-laptop, SYN flood from 198.51.100.250",Attack,attack-15
+Service nginx restarted by scheduled maintenance on file-01,Benign,benign-14
+"SQL injection detected: UNION SELECT password FROM users, source 203.0.113.236",Attack,attack-06
+File report_516.pdf opened by frank on db-01,Benign,benign-24
+DNS query for intranet.example.com from 198.51.100.97 resolved in 489 ms,Benign,benign-19
+"Rare parent process started shell on file-01, unusual behaviour",Anomaly,anomaly-29
+"Ransomware activity detected on hr-laptop, 704 files encrypted",Attack,attack-11
+"Unusual login time for dave on hr-laptop, outside business hours",Anomaly,anomaly-03
+Exploit attempt CVE-2021-44228 jndi ldap payload from 192.0.2.103,Attack,attack-20
+GET /../../etc/passwd directory traversal attempt from 203.0.113.179,Attack,attack-09
+Service nginx started successfully on db-01,Benign,benign-13
+"Antivirus scan completed on db-01, no threats found",Benign,benign-17
+New unknown device 203.0.113.107 connected to network segment 48,Anomaly,anomaly-14
+NTP time synchronized on db-01 with server 198.51.100.42,Benign,benign-30
+DHCP lease renewed for 192.0.2.190 on file-01,Benign,benign-18
+Malicious powershell encoded payload executed on dc-01,Attack,attack-26
+session opened for user dave by (uid=0),Benign,benign-05
+"Service account nginx logged in interactively, unusual behaviour",Anomaly,anomaly-24
+session closed for user heidi,Benign,benign-06
+New scheduled task created on dc-01 at unusual hour by frank,Anomaly,anomaly-16
+"Brute force attack detected, 173 failed password attempts from 198.51.100.168",Attack,attack-03
+"Brute force attack detected, 290 failed password attempts from 203.0.113.216",Attack,attack-03
+Firewall allowed outbound connection from 192.0.2.116 port 443,Benign,benign-29
+Remote code execution exploit attempt blocked on file-01 from 192.0.2.90,Attack,attack-21
+"Disk check completed on web-01, status healthy",Benign,benign-28
+Reverse shell payload detected on db-01 connecting to 198.51.100.158 port 40345,Attack,attack-22
+"Multiple failed login attempts for admin from 192.0.2.28, account locked",Attack,attack-04
+GET /static/style.css HTTP/1.1 200 446 from 192.0.2.192,Benign,benign-08
+User grace logged in from two different locations within 112 minutes,Anomaly,anomaly-02
+"SQL injection detected: UNION SELECT password FROM users, source 198.51.100.228",Attack,attack-06
+Accepted publickey for alice from 192.0.2.105 port 32850 ssh2,Benign,benign-02
+"Unexpected increase in failed logins for heidi, 172 above baseline",Anomaly,anomaly-30
+Nmap port scan detected from 198.51.100.191 against web-02,Attack,attack-18
+Accepted publickey for bob from 192.0.2.138 port 30424 ssh2,Benign,benign-02
+Unexpected configuration change on file-01 by frank,Anomaly,anomaly-15
+"API usage by carol deviates from baseline, 74 requests per minute",Anomaly,anomaly-20
+Scheduled backup of web-02 completed successfully in 673 seconds,Benign,benign-11
+"Disk check completed on dc-01, status healthy",Benign,benign-28
+Account heidi inactive for 440 days suddenly logged in from 198.51.100.4,Anomaly,anomaly-21
+Account dave inactive for 314 days suddenly logged in from 192.0.2.123,Anomaly,anomaly-21
+Nmap port scan detected from 192.0.2.15 against web-02,Attack,attack-18
+GET /health HTTP/1.1 200 OK response time 989 ms,Benign,benign-10
+Unusual database query volume from erin on web-02,Anomaly,anomaly-22
+"Multiple failed login attempts for admin from 198.51.100.80, account locked",Attack,attack-04
+"Antivirus scan completed on db-01, no threats found",Benign,benign-17
+New unknown device 203.0.113.55 connected to network segment 657,Anomaly,anomaly-14
+Service mysqld restarted by scheduled maintenance on dc-01,Benign,benign-14
+"Malware detected on db-01, trojan payload quarantined",Attack,attack-12
+User erin added to admin group outside change window,Anomaly,anomaly-17
+DNS query for intranet.example.com from 203.0.113.240 resolved in 595 ms,Benign,benign-19
+"VPN session for dave from unknown device 203.0.113.190, first time seen",Anomaly,anomaly-04
+Credential dumping with mimikatz detected on mail-01,Attack,attack-27
+VPN session established for frank from 192.0.2.250 during business hours,Benign,benign-26
+"User heidi logged out, session closed after 611 minutes",Benign,benign-04
+XSS attack payload <script> blocked in comment form from 198.51.100.119,Attack,attack-08
+Large email attachment sent by erin to unknown external address,Anomaly,anomaly-23
+"Disk check completed on web-02, status healthy",Benign,benign-28
+Credential dumping with mimikatz detected on web-01,Attack,attack-27
+"Unexpected increase in failed logins for grace, 866 above baseline",Anomaly,anomaly-30
+CPU usage unusually high at 427 percent on db-01 outside business hours,Anomaly,anomaly-10
+Password reset completed for bob through self service portal,Benign,benign-22
+session opened for user alice by (uid=0),Benign,benign-05
+"DDoS attack detected on db-01, SYN flood from 198.51.100.180",Attack,attack-15
+Password reset completed for dave through self service portal,Benign,benign-22
+"Unusual login time for dave on dc-01, outside business hours",Anomaly,anomaly-03
+"User dave accessed 209 files in one minute, above normal baseline",Anomaly,anomaly-05
+Outbound traffic from hr-laptop is 410 percent above baseline,Anomaly,anomaly-07
+GET /search?q=<script>alert(769)</script> XSS attempt from 192.0.2.59,Attack,attack-07
+Unauthorized login attempt detected on hr-laptop from 192.0.2.76,Attack,attack-24
+"VPN session for bob from unknown device 192.0.2.216, first time seen",Anomaly,anomaly-04
+CPU usage normal at 748 percent on hr-laptop,Benign,benign-27
+USB storage device connected to file-01 for the first time by grace,Anomaly,anomaly-26
+Password reset completed for heidi through self service portal,Benign,benign-22
+CPU usage normal at 52 percent on hr-laptop,Benign,benign-27
+"Multiple failed login attempts for admin from 203.0.113.92, account locked",Attack,attack-04
+User alice added to admin group outside change window,Anomaly,anomaly-17
+session opened for user dave by (uid=0),Benign,benign-05
+"VPN session for frank from unknown device 203.0.113.150, first time seen",Anomaly,anomaly-04
+SQL injection attempt blocked from 192.0.2.78: ' OR 1=1 -- in login form,Attack,attack-05
+"Directory traversal attack detected on file-01, path ../../etc/shadow",Attack,attack-10
+Malicious powershell encoded payload executed on db-01,Attack,attack-26
+DHCP lease renewed for 198.51.100.220 on dc-01,Benign,benign-18
+Unexpected restart of service postfix on mail-01,Anomaly,anomaly-12
+Password reset completed for frank through self service portal,Benign,benign-22
+File report_978.pdf opened by alice on web-02,Benign,benign-24
+User dave logged in successfully from 192.0.2.176,Benign,benign-03
+"Certificate for web-01 renewed successfully, valid for 366 days",Benign,benign-20
+Unusual user agent seen from 203.0.113.105 on mail-01,Anomaly,anomaly-27
+"VPN session for carol from unknown device 198.51.100.188, first time seen",Anomaly,anomaly-04
+"API usage by heidi deviates from baseline, 40 requests per minute",Anomaly,anomaly-20
+Memory usage on hr-laptop deviates from normal baseline by 957 percent,Anomaly,anomaly-11
+"Ransomware activity detected on web-02, 677 files encrypted",Attack,attack-11
+"SQL injection detected: UNION SELECT password FROM users, source 192.0.2.114",Attack,attack-06
+GET /../../etc/passwd directory traversal attempt from 192.0.2.110,Attack,attack-09
+CPU usage unusually high at 675 percent on web-01 outside business hours,Anomaly,anomaly-10
+Trojan malware beacon to command and control server 198.51.100.143 from mail-01,Attack,attack-13
+"Multiple failed login attempts for admin from 198.51.100.10, account locked",Attack,attack-04
+Scheduled backup of file-01 completed successfully in 359 seconds,Benign,benign-11
+Backup size for web-01 deviates 292 percent from normal,Anomaly,anomaly-28
+"Unusual login time for alice on hr-laptop, outside business hours",Anomaly,anomaly-03
+Backup size for file-01 deviates 138 percent from normal,Anomaly,anomaly-28
+Firewall allowed outbound connection from 203.0.113.137 port 443,Benign,benign-29
+GET /health HTTP/1.1 200 OK response time 439 ms,Benign,benign-10
+"Clock drift of 780 seconds detected on web-02, unexpected deviation",Anomaly,anomaly-25
+CPU usage normal at 506 percent on mail-01,Benign,benign-27
+Privilege escalation exploit detected on web-02 by bob,Attack,attack-19
+Data exfiltration detected from db-01 to malicious address 203.0.113.148,Attack,attack-28
+Firewall allowed outbound connection from 198.51.100.86 port 443,Benign,benign-29
+DNS query for intranet.example.com from 192.0.2.247 resolved in 603 ms,Benign,benign-19
+"Directory traversal attack detected on mail-01, path ../../etc/shadow",Attack,attack-10
+Memory usage on file-01 deviates from normal baseline by 592 percent,Anomaly,anomaly-11
+"Service account mysqld logged in interactively, unusual behaviour",Anomaly,anomaly-24
+Command and control traffic detected from db-01 to 192.0.2.89,Attack,attack-14
+GET /../../etc/passwd directory traversal attempt from 192.0.2.245,Attack,attack-09
+"DNS queries from 192.0.2.215 above normal baseline, 772 per minute",Anomaly,anomaly-18
+DNS query for intranet.example.com from 192.0.2.182 resolved in 11 ms,Benign,benign-19
+Unusual volume of file downloads by bob on web-01,Anomaly,anomaly-06
+Antivirus definitions updated successfully on web-02,Benign,benign-16
+"Unusual number of 404 responses for 192.0.2.162, 369 in one minute",Anomaly,anomaly-19
+Privilege escalation exploit detected on web-01 by grace,Attack,attack-19
+"Rare parent process started shell on db-01, unusual behaviour",Anomaly,anomaly-29
+SQL injection attempt blocked from 203.0.113.160: ' OR 1=1 -- in login form,Attack,attack-05
+Remote code execution exploit attempt blocked on db-01 from 203.0.113.153,Attack,attack-21
+Exploit attempt CVE-2021-44228 jndi ldap payload from 198.51.100.55,Attack,attack-20
+"DNS queries from 192.0.2.67 above normal baseline, 834 per minute",Anomaly,anomaly-18
+"Unexpected traffic spike on dc-01, 424 connections per second",Anomaly,anomaly-08
+"API usage by heidi deviates from baseline, 279 requests per minute",Anomaly,anomaly-20
+NTP time synchronized on db-01 with server 203.0.113.26,Benign,benign-30
+Exploit attempt CVE-2021-44228 jndi ldap payload from 203.0.113.24,Attack,attack-20
+Backup size for hr-laptop deviates 394 percent from normal,Anomaly,anomaly-28
+Unusual outbound connection from hr-laptop to 192.0.2.24 on uncommon port 10899,Anomaly,anomaly-09
+"Brute force attack detected, 419 failed password attempts from 192.0.2.79",Attack,attack-03
+Phishing email with malicious attachment detected for carol,Attack,attack-25
+GET /../../etc/passwd directory traversal attempt from 192.0.2.237,Attack,attack-09
+GET /index.html HTTP/1.1 200 95 from 203.0.113.209,Benign,benign-07
+NTP time synchronized on web-01 with server 198.51.100.243,Benign,benign-30
+"User alice accessed 535 files in one minute, above normal baseline",Anomaly,anomaly-05
+Remote code execution exploit attempt blocked on hr-laptop from 192.0.2.23,Attack,attack-21
+Backup job started on db-01 by scheduled task,Benign,benign-12
+"Malware detected on mail-01, trojan payload quarantined",Attack,attack-12
+Accepted password for heidi from 203.0.113.177 port 37524 ssh2,Benign,benign-01
+Unusual volume of file downloads by bob on db-01,Anomaly,anomaly-06
+"Software update installed successfully on dc-01, version 54",Benign,benign-15
+"Unusual login time for heidi on mail-01, outside business hours",Anomaly,anomaly-03
+Password reset completed for dave through self service portal,Benign,benign-22
+User grace added to admin group outside change window,Anomaly,anomaly-17
+Reverse shell payload detected on mail-01 connecting to 198.51.100.246 port 42028,Attack,attack-22
+"Login for heidi from new country at unusual hour, source 198.51.100.191",Anomaly,anomaly-01
+Exploit attempt CVE-2021-44228 jndi ldap payload from 198.51.100.28,Attack,attack-20
+Print job 474 completed for carol,Benign,benign-25
+Nmap port scan detected from 203.0.113.39 against web-01,Attack,attack-18
+New unknown device 198.51.100.239 connected to network segment 97,Anomaly,anomaly-14
+"Unusual login time for carol on web-02, outside business hours",Anomaly,anomaly-03
+Outbound traffic from hr-laptop is 790 percent above baseline,Anomaly,anomaly-07
+Failed password for invalid user erin from 192.0.2.210 port 49498 ssh2,Attack,attack-02
+Phishing email with malicious attachment detected for frank,Attack,attack-25
+Memory usage on dc-01 deviates from normal baseline by 967 percent,Anomaly,anomaly-11
+Accepted publickey for erin from 198.51.100.231 port 34943 ssh2,Benign,benign-02
+session closed for user alice,Benign,benign-06
+User alice logged in from two different locations within 860 minutes,Anomaly,anomaly-02
+Large email attachment sent by grace to unknown external address,Anomaly,anomaly-23
+"Antivirus scan completed on mail-01, no threats found",Benign,benign-17
+"Malware detected on hr-laptop, trojan payload quarantined",Attack,attack-12
+GET /index.html HTTP/1.1 200 286 from 203.0.113.114,Benign,benign-07
+Unusual database query volume from erin on mail-01,Anomaly,anomaly-22
+Service nginx started successfully on file-01,Benign,benign-13
+Phishing email with malicious attachment detected for carol,Attack,attack-25
+Data exfiltration detected from web-01 to malicious address 203.0.113.58,Attack,attack-28
+New scheduled task created on mail-01 at unusual hour by heidi,Anomaly,anomaly-16
+"Clock drift of 273 seconds detected on mail-01, unexpected deviation",Anomaly,anomaly-25
+Unauthorized login attempt detected on hr-laptop from 203.0.113.32,Attack,attack-24
+VPN session established for carol from 203.0.113.221 during business hours,Benign,benign-26
+"Service account nginx logged in interactively, unusual behaviour",Anomaly,anomaly-24
+Service nginx started successfully on hr-laptop,Benign,benign-13
+Outbound traffic from file-01 is 870 percent above baseline,Anomaly,anomaly-07
+Service nginx started successfully on web-01,Benign,benign-13
+Backup size for db-01 deviates 159 percent from normal,Anomaly,anomaly-28
+"Certificate for dc-01 renewed successfully, valid for 514 days",Benign,benign-20
+New scheduled task created on web-01 at unusual hour by heidi,Anomaly,anomaly-16
+"Email delivered to heidi from newsletter, status sent",Benign,benign-23
+"Software update installed successfully on mail-01, version 146",Benign,benign-15
+New unknown device 192.0.2.231 connected to network segment 985,Anomaly,anomaly-14
+Data exfiltration detected from web-01 to malicious address 203.0.113.85,Attack,attack-28
+"Ransomware activity detected on web-01, 953 files encrypted",Attack,attack-11
+Trojan malware beacon to command and control server 203.0.113.109 from web-01,Attack,attack-13
+"Certificate for web-01 renewed successfully, valid for 308 days",Benign,benign-20
+DHCP lease renewed for 203.0.113.53 on web-02,Benign,benign-18
+"Unusual number of 404 responses for 192.0.2.216, 780 in one minute",Anomaly,anomaly-19
+"DDoS attack detected on dc-01, SYN flood from 192.0.2.49",Attack,attack-15
+User frank changed password successfully,Benign,benign-21
+Trojan malware beacon to command and control server 203.0.113.169 from hr-laptop,Attack,attack-13
+"Directory traversal attack detected on hr-laptop, path ../../etc/shadow",Attack,attack-10
+User grace added to admin group outside change window,Anomaly,anomaly-17
+"VPN session for bob from unknown device 192.0.2.218, first time seen",Anomaly,anomaly-04
+"Failed password for root from 203.0.113.251 port 47775 ssh2, attempt 820",Attack,attack-01
+session opened for user grace by (uid=0),Benign,benign-05
+Remote code execution exploit attempt blocked on dc-01 from 203.0.113.116,Attack,attack-21
+Accepted publickey for alice from 198.51.100.5 port 8355 ssh2,Benign,benign-02
+User frank logged in from two different locations within 203 minutes,Anomaly,anomaly-02
+GET /index.html HTTP/1.1 200 846 from 198.51.100.222,Benign,benign-07
+session opened for user alice by (uid=0),Benign,benign-05
+"Disk check completed on web-02, status healthy",Benign,benign-28
+Data exfiltration detected from mail-01 to malicious address 192.0.2.86,Attack,attack-28
+"VPN session for heidi from unknown device 198.51.100.101, first time seen",Anomaly,anomaly-04
+Antivirus definitions updated successfully on mail-01,Benign,benign-16
+File report_787.pdf opened by grace on file-01,Benign,benign-24
+New scheduled task created on dc-01 at unusual hour by bob,Anomaly,anomaly-16
+"Unexpected traffic spike on file-01, 495 connections per second",Anomaly,anomaly-08
+DHCP lease renewed for 203.0.113.210 on file-01,Benign,benign-18
+Unknown process running on file-01 with unusual memory usage,Anomaly,anomaly-13
+"DNS queries from 198.51.100.68 above normal baseline, 545 per minute",Anomaly,anomaly-18
+"Disk check completed on dc-01, status healthy",Benign,benign-28
+Outbound traffic from mail-01 is 325 percent above baseline,Anomaly,anomaly-07
+"Malware detected on web-01, trojan payload quarantined",Attack,attack-12
+Exploit attempt CVE-2021-44228 jndi ldap payload from 192.0.2.230,Attack,attack-20
+Unexpected configuration change on web-01 by bob,Anomaly,anomaly-15
+"DNS queries from 192.0.2.43 above normal baseline, 410 per minute",Anomaly,anomaly-18
+"Certificate for db-01 renewed successfully, valid for 106 days",Benign,benign-20
+"Disk check completed on file-01, status healthy",Benign,benign-28
+User frank added to admin group outside change window,Anomaly,anomaly-17
+Unusual user agent seen from 203.0.113.127 on dc-01,Anomaly,anomaly-27
+"Antivirus scan completed on hr-laptop, no threats found",Benign,benign-17
+Unusual database query volume from heidi on dc-01,Anomaly,anomaly-22
+New scheduled task created on file-01 at unusual hour by frank,Anomaly,anomaly-16
+Malicious powershell encoded payload executed on db-01,Attack,attack-26
+"Ransomware activity detected on hr-laptop, 411 files encrypted",Attack,attack-11
+"User bob accessed 167 files in one minute, above normal baseline",Anomaly,anomaly-05
+GET /index.html HTTP/1.1 200 886 from 203.0.113.226,Benign,benign-07
+File report_441.pdf opened by erin on hr-laptop,Benign,benign-24
+NTP time synchronized on mail-01 with server 198.51.100.231,Benign,benign-30
+Large email attachment sent by carol to unknown external address,Anomaly,anomaly-23
+"Brute force attack detected, 327 failed password attempts from 203.0.113.246",Attack,attack-03
+Large email attachment sent by heidi to unknown external address,Anomaly,anomaly-23
+User erin added to admin group outside change window,Anomaly,anomaly-17
+"Directory traversal attack detected on web-02, path ../../etc/shadow",Attack,attack-10
+Unauthorized login attempt detected on web-02 from 203.0.113.56,Attack,attack-24
+Credential dumping with mimikatz detected on web-02,Attack,attack-27
+Phishing email with malicious attachment detected for carol,Attack,attack-25
+GET /static/style.css HTTP/1.1 200 775 from 203.0.113.65,Benign,benign-08
+USB storage device connected to mail-01 for the first time by dave,Anomaly,anomaly-26
+Remote code execution exploit attempt blocked on web-02 from 203.0.113.45,Attack,attack-21
+"Unusual number of 404 responses for 198.51.100.233, 635 in one minute",Anomaly,anomaly-19
+Unusual outbound connection from db-01 to 198.51.100.137 on uncommon port 1569,Anomaly,anomaly-09
+Antivirus definitions updated successfully on dc-01,Benign,benign-16
+New scheduled task created on dc-01 at unusual hour by dave,Anomaly,anomaly-16
+Unauthorized login attempt detected on dc-01 from 203.0.113.117,Attack,attack-24
+Firewall allowed outbound connection from 198.51.100.202 port 443,Benign,benign-29
+"Malware detected on web-01, trojan payload quarantined",Attack,attack-12
+Large email attachment sent by frank to unknown external address,Anomaly,anomaly-23
+"Brute force attack detected, 605 failed password attempts from 203.0.113.83",Attack,attack-03
+"DDoS attack detected on web-02, SYN flood from 198.51.100.192",Attack,attack-15
+"Failed password for root from 198.51.100.3 port 55222 ssh2, attempt 288",Attack,attack-01
+Accepted publickey for grace from 203.0.113.177 port 14206 ssh2,Benign,benign-02
+Print job 154 completed for dave,Benign,benign-25
+Service mysqld restarted by scheduled maintenance on db-01,Benign,benign-14
+Unauthorized login attempt detected on hr-laptop from 203.0.113.166,Attack,attack-24
+"Login for frank from new country at unusual hour, source 192.0.2.30",Anomaly,anomaly-01
+"Email delivered to dave from newsletter, status sent",Benign,benign-23
+Privilege escalation exploit detected on dc-01 by bob,Attack,attack-19
+"DNS queries from 198.51.100.70 above normal baseline, 823 per minute",Anomaly,anomaly-18
+"Malware detected on db-01, trojan payload quarantined",Attack,attack-12
+Command and control traffic detected from mail-01 to 203.0.113.49,Attack,attack-14
+GET /search?q=<script>alert(148)</script> XSS attempt from 198.51.100.52,Attack,attack-07
+Command and control traffic detected from hr-laptop to 192.0.2.187,Attack,attack-14
+"Rare parent process started shell on web-01, unusual behaviour",Anomaly,anomaly-29
+Service nginx started successfully on mail-01,Benign,benign-13
+GET /static/style.css HTTP/1.1 200 308 from 198.51.100.43,Benign,benign-08
+DHCP lease renewed for 198.51.100.248 on web-01,Benign,benign-18
+USB storage device connected to web-02 for the first time by frank,Anomaly,anomaly-26
+USB storage device connected to hr-laptop for the first time by heidi,Anomaly,anomaly-26
+"Certificate for web-01 renewed successfully, valid for 97 days",Benign,benign-20
+"Unusual number of 404 responses for 192.0.2.230, 154 in one minute",Anomaly,anomaly-19
+CPU usage unusually high at 857 percent on web-01 outside business hours,Anomaly,anomaly-10
+"SQL injection detected: UNION SELECT password FROM users, source 198.51.100.206",Attack,attack-06
+User frank changed password successfully,Benign,benign-21
+"Rare parent process started shell on db-01, unusual behaviour",Anomaly,anomaly-29
+"Directory traversal attack detected on web-02, path ../../etc/shadow",Attack,attack-10
+"Multiple failed login attempts for admin from 203.0.113.174, account locked",Attack,attack-04
+Credential dumping with mimikatz detected on web-01,Attack,attack-27
+Phishing email with malicious attachment detected for heidi,Attack,attack-25
+Password reset completed for carol through self service portal,Benign,benign-22
+Backup job started on hr-laptop by scheduled task,Benign,benign-12
+Command injection payload ; cat /etc/passwd blocked from 203.0.113.61,Attack,attack-30
+"User erin logged out, session closed after 555 minutes",Benign,benign-04
+"Ransomware activity detected on web-02, 691 files encrypted",Attack,attack-11
+session closed for user heidi,Benign,benign-06
+User carol changed password successfully,Benign,benign-21
+"Antivirus scan completed on hr-laptop, no threats found",Benign,benign-17
+"Port scan detected from 192.0.2.158, 123 ports probed on db-01",Attack,attack-17
+New unknown device 198.51.100.4 connected to network segment 511,Anomaly,anomaly-14
+GET /../../etc/passwd directory traversal attempt from 203.0.113.209,Attack,attack-09
+"Certificate for web-01 renewed successfully, valid for 391 days",Benign,benign-20
+"Disk check completed on web-01, status healthy",Benign,benign-28
+User grace logged in successfully from 192.0.2.20,Benign,benign-03
+"DDoS attack detected on mail-01, SYN flood from 203.0.113.85",Attack,attack-15
+NTP time synchronized on mail-01 with server 192.0.2.178,Benign,benign-30
+"Unusual login time for frank on mail-01, outside business hours",Anomaly,anomaly-03
+Remote code execution exploit attempt blocked on web-01 from 198.51.100.3,Attack,attack-21
+Print job 950 completed for carol,Benign,benign-25
+Unauthorized access attempt blocked for bob from 203.0.113.27,Attack,attack-23
+GET /../../etc/passwd directory traversal attempt from 198.51.100.113,Attack,attack-09
+GET /search?q=<script>alert(603)</script> XSS attempt from 203.0.113.241,Attack,attack-07
+Service sshd restarted by scheduled maintenance on web-01,Benign,benign-14
+"Certificate for web-01 renewed successfully, valid for 804 days",Benign,benign-20
+Unusual database query volume from alice on hr-laptop,Anomaly,anomaly-22
+USB storage device connected to file-01 for the first time by heidi,Anomaly,anomaly-26
+"DNS queries from 203.0.113.221 above normal baseline, 353 per minute",Anomaly,anomaly-18
+Unknown process running on web-02 with unusual memory usage,Anomaly,anomaly-13
+"Email delivered to heidi from newsletter, status sent",Benign,benign-23
+GET /search?q=<script>alert(177)</script> XSS attempt from 198.51.100.133,Attack,attack-07
