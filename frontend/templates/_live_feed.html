@@ -1,0 +1,18 @@
+{% load humanize %}
+{% if feed %}
+<p><strong>{{ feed.yesterday.records|intcomma }}</strong> unwanted connections from {{ feed.yesterday.sources|intcomma }} addresses were reported on {{ feed.yesterday.date }}.</p>
+<div class="table-wrap">
+    <table>
+        <caption>Most targeted ports, {{ feed.date }} (UTC)</caption>
+        <thead><tr><th scope="col">Port</th><th scope="col" class="number">Reports</th><th scope="col" class="number">Sources</th></tr></thead>
+        <tbody>
+            {% for row in feed.ports %}
+            <tr><td>{{ row.targetport }}</td><td class="number">{{ row.records|intcomma }}</td><td class="number">{{ row.sources|intcomma }}</td></tr>
+            {% endfor %}
+        </tbody>
+    </table>
+</div>
+{% else %}
+<p>The feed is not available right now. It is tried again every few minutes.</p>
+{% endif %}
+<p class="help">Data: <a href="https://isc.sans.edu/">SANS Internet Storm Center, DShield</a>, <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a>. Updated hourly.</p>

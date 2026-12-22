@@ -3,23 +3,13 @@
 Usage: python -m ml.preprocessing
 """
 
-import re
-
 import joblib
 import pandas as pd
 from sklearn.feature_extraction.text import TfidfVectorizer
 from sklearn.model_selection import GroupShuffleSplit, train_test_split
 
 from . import config
-
-IP_ADDRESS = re.compile(r"\b\d{1,3}(?:\.\d{1,3}){3}\b")
-NUMBER = re.compile(r"\b\d+\b")
-
-
-def normalise_log(text):
-    """Mask IP addresses and numbers, which identify an event but not its type."""
-    text = IP_ADDRESS.sub(" ipaddr ", text.lower())
-    return NUMBER.sub(" num ", text)
+from .text import normalise_log
 
 
 def load_raw_logs(path=config.RAW_LOGS_CSV):
@@ -57,19 +47,21 @@ def split(data):
     )
 
 
-def run():
-    data = load_raw_logs()
-    train_rows, _ = split(data)
-    vectorizer = TfidfVectorizer(
+def build_vectorizer():
+    return TfidfVectorizer(
         preprocessor=normalise_log,
-        max_features=config.N_FEATURES,
+        max_features=config.MAX_FEATURES,
         stop_words="english",
         sublinear_tf=True,
     )
+
+
+def run():
+    data = load_raw_logs()
+    train_rows, _ = split(data)
+    vectorizer = build_vectorizer()
     # Fit on the training rows only, so the test rows stay unseen.
     vectorizer.fit(data.loc[train_rows, "log_content"])
-    if len(vectorizer.vocabulary_) < config.N_FEATURES:
-        raise ValueError(f"The logs need at least {config.N_FEATURES} distinct words.")
 
     profiles = pd.DataFrame(
         vectorizer.transform(data["log_content"]).toarray(),
@@ -92,7 +84,7 @@ def load_profiles(part):
     profiles = profiles[profiles["split"] == part]
     features = profiles.drop(columns=["label", "split"]).to_numpy("float32")
     labels = profiles["label"].map(config.LABELS.index).to_numpy()
-    return features.reshape(-1, config.N_FEATURES, 1), labels
+    return features[..., None], labels
 
 
 if __name__ == "__main__":

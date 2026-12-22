@@ -4,6 +4,7 @@ import tempfile
 from pathlib import Path
 from unittest.mock import patch
 
+import joblib
 import numpy as np
 from django.test import SimpleTestCase
 from ml import (
@@ -15,6 +16,9 @@ from ml import (
     preprocessing,
     train,
 )
+from ml.inference import NumpyModel
+from ml.text import normalise_log
+from tensorflow.keras.models import load_model
 
 
 class PipelineTests(SimpleTestCase):
@@ -31,15 +35,10 @@ class PipelineTests(SimpleTestCase):
             "TRAINED_MODEL": root / "trained_model.keras",
             "FEDERATED_MODEL": root / "aggregated_model.keras",
             "CLIENT_DIR": root / "clients",
-            "METRICS_FILE": root / "metrics.json",
         }
-        models = {"trained": paths["TRAINED_MODEL"], "federated": paths["FEDERATED_MODEL"]}
-        for patcher in (
-            patch.multiple(config, **paths),
-            patch.dict(predictor.MODEL_FILES, models),
-        ):
-            patcher.start()
-            cls.addClassCleanup(patcher.stop)
+        patcher = patch.multiple(config, **paths)
+        patcher.start()
+        cls.addClassCleanup(patcher.stop)
         preprocessing.run()
         train.run(epochs=1)
         federated_client.run(n_clients=2)
@@ -48,24 +47,28 @@ class PipelineTests(SimpleTestCase):
     def test_metrics_are_recorded_for_both_models(self):
         metrics = config.read_metrics()
         self.assertEqual(set(metrics), {"trained", "federated"})
-        self.assertEqual(np.sum(metrics["trained"]["confusion_matrix"]), 450)
+        self.assertEqual(
+            np.sum(metrics["trained"]["confusion_matrix"]), metrics["trained"]["test_rows"]
+        )
 
     def test_both_models_predict(self):
-        for name in predictor.MODEL_FILES:
+        for name in ("trained", "federated"):
             result = predictor.predict("Failed password for root from 192.0.2.1", name)
             self.assertIn(result.label, config.LABELS)
             self.assertAlmostEqual(sum(score for _, score in result.probabilities), 1, places=4)
 
+    def test_numpy_model_matches_keras(self):
+        vectorizer = joblib.load(config.VECTORIZER_FILE)
+        keras_model = load_model(config.FEDERATED_MODEL)
+        numpy_model = NumpyModel(config.ARTIFACT_DIR / "federated.npz")
+        for text in ("Failed password for root from 192.0.2.1", "GET / HTTP/1.1 200 GET GET"):
+            features = numpy_model.vectorise(text)
+            np.testing.assert_allclose(features, vectorizer.transform([text]).toarray()[0])
+            expected = keras_model.predict(features.reshape(1, -1, 1), verbose=0)[0]
+            np.testing.assert_allclose(numpy_model.scores(features), expected, atol=1e-5)
+
     def test_label_matches_model_output_index(self):
-        class FixedModel:
-            def __call__(self, _features):
-                return self
-
-            def numpy(self):
-                return np.array([[0.1, 0.7, 0.2]])
-
-        vectorizer = predictor.joblib.load(config.VECTORIZER_FILE)
-        with patch.object(predictor, "_load", return_value=(vectorizer, FixedModel())):
+        with patch.object(NumpyModel, "scores", return_value=np.array([0.1, 0.7, 0.2])):
             self.assertEqual(predictor.predict("failed password").label, "Anomaly")
 
     def test_unknown_words_are_refused(self):
@@ -89,7 +92,7 @@ class UnitTests(SimpleTestCase):
 
     def test_ip_addresses_and_numbers_are_masked(self):
         self.assertEqual(
-            preprocessing.normalise_log("From 10.0.0.1 port 22").split(),
+            normalise_log("From 10.0.0.1 port 22").split(),
             ["from", "ipaddr", "port", "num"],
         )
 

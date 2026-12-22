@@ -1,0 +1,6 @@
+# Needed to train models and run the federated simulation
+-r requirements.txt
+joblib>=1.4,<2
+pandas>=2.2,<4
+scikit-learn>=1.5,<2
+tensorflow>=2.20,<3

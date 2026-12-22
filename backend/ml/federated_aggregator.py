@@ -5,11 +5,13 @@ Usage: python -m ml.federated_aggregator
 
 import json
 
+import joblib
 import numpy as np
 from tensorflow.keras.models import load_model
 
 from . import config
 from .evaluation import evaluate, print_metrics
+from .inference import export
 
 
 def average_weights(client_weights, samples):
@@ -28,6 +30,7 @@ def run():
         average_weights([model.get_weights() for model in models], list(samples.values()))
     )
     merged.save(config.FEDERATED_MODEL)
+    export(merged, joblib.load(config.VECTORIZER_FILE), config.ARTIFACT_DIR / "federated.npz")
     return evaluate(merged, "federated")
 
 

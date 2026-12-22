@@ -1,0 +1,6 @@
+<dl class="tiles">
+    <div><dt>All logs</dt><dd>{{ total }}</dd></div>
+    {% for label, count in tiles %}
+    <div><dt>{{ label }}</dt><dd class="{{ label }}">{{ count }}</dd></div>
+    {% endfor %}
+</dl>

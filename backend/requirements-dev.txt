@@ -1,2 +1,2 @@
--r requirements.txt
+-r requirements-ml.txt
 ruff>=0.12

@@ -41,9 +41,18 @@ TEMPLATES = {
         "File report_{n}.pdf opened by {user} on {host}",
         "Print job {n} completed for {user}",
         "VPN session established for {user} from {ip} during business hours",
-        "CPU usage normal at {n} percent on {host}",
+        "CPU usage normal at {pct} percent on {host}",
         "Disk check completed on {host}, status healthy",
         "Firewall allowed outbound connection from {ip} port 443",
+        "GET /products/{n} HTTP/1.1 200 from {ip}",
+        "GET /dashboard/ HTTP/1.1 200 from {ip}",
+        "GET /login/ HTTP/1.1 200 from {ip}",
+        "POST /login/ HTTP/1.1 302 from {ip}",
+        "GET /about/ HTTP/1.1 200 from {ip}",
+        "GET /admin/ HTTP/1.1 302 from {ip}",
+        "GET /admin/login/ HTTP/1.1 200 from {ip}",
+        "GET /favicon.ico HTTP/1.1 404 from {ip}",
+        "GET /robots.txt HTTP/1.1 200 from {ip}",
         "NTP time synchronized on {host} with server {ip}",
     ],
     "Anomaly": [
@@ -53,11 +62,11 @@ TEMPLATES = {
         "VPN session for {user} from unknown device {ip}, first time seen",
         "User {user} accessed {n} files in one minute, above normal baseline",
         "Unusual volume of file downloads by {user} on {host}",
-        "Outbound traffic from {host} is {n} percent above baseline",
+        "Outbound traffic from {host} is {pct} percent above baseline",
         "Unexpected traffic spike on {host}, {n} connections per second",
         "Unusual outbound connection from {host} to {ip} on uncommon port {port}",
-        "CPU usage unusually high at {n} percent on {host} outside business hours",
-        "Memory usage on {host} deviates from normal baseline by {n} percent",
+        "CPU usage unusually high at {pct} percent on {host} outside business hours",
+        "Memory usage on {host} deviates from normal baseline by {pct} percent",
         "Unexpected restart of service {svc} on {host}",
         "Unknown process running on {host} with unusual memory usage",
         "New unknown device {ip} connected to network segment {n}",
@@ -74,8 +83,13 @@ TEMPLATES = {
         "Clock drift of {n} seconds detected on {host}, unexpected deviation",
         "USB storage device connected to {host} for the first time by {user}",
         "Unusual user agent seen from {ip} on {host}",
-        "Backup size for {host} deviates {n} percent from normal",
+        "Backup size for {host} deviates {pct} percent from normal",
         "Rare parent process started shell on {host}, unusual behaviour",
+        "GET /unlisted-page HTTP/1.1 404 from {ip}",
+        "HEAD /old/unlisted-page HTTP/1.1 404 from {ip}",
+        "POST /unlisted-page HTTP/1.1 405 from {ip}",
+        "OPTIONS / HTTP/1.1 405 unusual method from {ip}",
+        "GET /unlisted-page?id={n} HTTP/1.1 400 from {ip}",
         "Unexpected increase in failed logins for {user}, {n} above baseline",
     ],
     "Attack": [
@@ -108,6 +122,15 @@ TEMPLATES = {
         "Credential dumping with mimikatz detected on {host}",
         "Data exfiltration detected from {host} to malicious address {ip}",
         "Web shell upload attempt detected on {host}, malicious file blocked",
+        "GET /search?q=<script>alert({n})</script> HTTP/1.1 404 from {ip}",
+        "GET /?id={n} UNION SELECT password FROM users HTTP/1.1 200 from {ip}",
+        "GET /.env HTTP/1.1 404 from {ip}",
+        "GET /../../etc/passwd HTTP/1.1 404 from {ip}",
+        "GET /api/.env HTTP/1.1 403 from {ip}",
+        "GET /wp-login.php HTTP/1.1 404 from {ip}",
+        "GET /.git/config HTTP/1.1 404 from {ip}",
+        "GET /phpmyadmin/index.php HTTP/1.1 404 from {ip}",
+        "GET /cgi-bin/../../../../bin/sh HTTP/1.1 400 from {ip}",
         "Command injection payload ; cat /etc/passwd blocked from {ip}",
     ],
 }
@@ -118,15 +141,16 @@ SERVICES = ("nginx", "mysqld", "sshd", "backup", "postfix")
 
 
 def fill(template, rng):
-    return template.format(
-        user=rng.choice(USERS),
-        host=rng.choice(HOSTS),
-        svc=rng.choice(SERVICES),
+    values = {
+        "user": rng.choice(USERS),
+        "host": rng.choice(HOSTS),
+        "svc": rng.choice(SERVICES),
         # Documentation ranges (RFC 5737), so no line points at a real machine.
-        ip=f"{rng.choice(('192.0.2', '198.51.100', '203.0.113'))}.{rng.randint(1, 254)}",
-        port=rng.randint(1024, 65535),
-        n=rng.randint(2, 990),
-    )
+        "ip": f"{rng.choice(('192.0.2', '198.51.100', '203.0.113'))}.{rng.randint(1, 254)}",
+        "port": rng.randint(1024, 65535),
+        "n": rng.randint(2, 990),
+    }
+    return template.format(**values, pct=values["n"] % 97 + 2)
 
 
 def run(path=config.RAW_LOGS_CSV):

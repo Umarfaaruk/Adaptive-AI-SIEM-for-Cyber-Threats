@@ -4,7 +4,7 @@ from pathlib import Path
 from unittest.mock import patch
 
 from django.contrib.auth import get_user_model
-from django.test import TestCase
+from django.test import TestCase, override_settings
 from django.urls import reverse
 from ml import config, predictor
 from siem.models import ThreatEvent
@@ -23,9 +23,9 @@ class WebTests(TestCase):
         self.staff = users.create_user("boss", password="s3cret-pass", is_staff=True)
 
     def test_private_pages_redirect_to_login(self):
-        for name in ("dashboard", "Predict_CyberThreat_Type", "Download_Trained_DataSets"):
+        for name in ("dashboard", "Download_Trained_DataSets"):
             response = self.client.get(reverse(name))
-            self.assertRedirects(response, f"/?next={reverse(name)}")
+            self.assertRedirects(response, f"/login/?next={reverse(name)}")
 
     def test_register_logs_the_user_in(self):
         response = self.client.post(
@@ -41,7 +41,7 @@ class WebTests(TestCase):
         response = self.client.post(PREDICT_URL, {"log_text": "<b>sql injection</b>"})
         self.assertContains(response, "Attack")
         self.assertContains(response, "&lt;b&gt;sql injection&lt;/b&gt;")
-        self.assertEqual(ThreatEvent.objects.get().label, "Attack")
+        self.assertEqual(ThreatEvent.objects.get(user=self.user).label, "Attack")
         log.assert_called_once_with("<b>sql injection</b>", "Attack", 0.9)
 
     def test_empty_log_is_rejected(self):
@@ -49,11 +49,10 @@ class WebTests(TestCase):
         response = self.client.post(PREDICT_URL, {"log_text": "  "})
         self.assertContains(response, "This field is required.")
 
-    def test_untrained_model_gives_a_clear_error(self):
-        self.client.force_login(self.user)
-        with patch("siem.views.predictor.is_ready", return_value=False):
-            response = self.client.post(PREDICT_URL, {"log_text": "failed password"})
-        self.assertContains(response, "not trained yet", status_code=503)
+    def test_visitor_text_is_not_stored(self):
+        response = self.client.post(PREDICT_URL, {"log_text": "failed password my-secret-text"})
+        self.assertContains(response, "my-secret-text")
+        self.assertFalse(ThreatEvent.objects.filter(log_text__contains="my-secret").exists())
 
     def test_users_see_only_their_own_events(self):
         ThreatEvent.objects.create(
@@ -70,6 +69,12 @@ class WebTests(TestCase):
             self.assertEqual(self.client.post(reverse(name)).status_code, 403)
             self.client.force_login(self.staff)
             self.assertEqual(self.client.get(reverse(name)).status_code, 405)
+
+    @override_settings(SIEM_TRAINING_AVAILABLE=False)
+    def test_training_is_refused_without_the_ml_packages(self):
+        self.client.force_login(self.staff)
+        response = self.client.post(reverse("train_model"), follow=True)
+        self.assertContains(response, "requirements-ml.txt")
 
     def test_dataset_download(self):
         with tempfile.TemporaryDirectory() as folder:
