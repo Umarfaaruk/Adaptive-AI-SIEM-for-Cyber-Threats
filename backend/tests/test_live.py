@@ -27,6 +27,9 @@ class LiveTests(TestCase):
         self.assertContains(response, "Sample</td>")
         self.assertEqual(ThreatEvent.objects.filter(source="sample").count(), 12)
 
+    def test_uptime_checks_with_head_requests_work(self):
+        self.assertEqual(self.client.head("/").status_code, 200)
+
     def test_polling_does_not_add_samples_too_fast_or_record_itself(self):
         self.client.get("/")
         before = ThreatEvent.objects.count()
