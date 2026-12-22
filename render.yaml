@@ -1,0 +1,16 @@
+services:
+  - type: web
+    name: adaptive-ai-siem
+    runtime: python
+    plan: free
+    region: singapore
+    buildCommand: cd backend && pip install -r requirements.txt && python manage.py collectstatic --noinput
+    startCommand: cd backend && python manage.py migrate --noinput && gunicorn cyber_threat.wsgi --workers 1 --threads 4
+    healthCheckPath: /healthz
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.13.5
+      - key: DJANGO_DEBUG
+        value: "false"
+      - key: DJANGO_SECRET_KEY
+        generateValue: true

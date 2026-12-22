@@ -10,8 +10,21 @@ class ThreatEvent(models.Model):
         ANOMALY = "Anomaly"
         ATTACK = "Attack"
 
+    class Source(models.TextChoices):
+        USER = "user", "Submitted"
+        API = "api", "API"
+        SITE = "site", "Site visit"
+        SAMPLE = "sample", "Sample"
+
     user = models.ForeignKey(
-        settings.AUTH_USER_MODEL, on_delete=models.CASCADE, related_name="threat_events"
+        settings.AUTH_USER_MODEL,
+        on_delete=models.CASCADE,
+        related_name="threat_events",
+        null=True,
+        blank=True,
+    )
+    source = models.CharField(
+        max_length=10, choices=Source.choices, default=Source.USER, db_index=True
     )
     log_text = models.TextField()
     label = models.CharField(max_length=10, choices=Label.choices, db_index=True)

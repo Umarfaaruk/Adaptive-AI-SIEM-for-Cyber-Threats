@@ -1,6 +1,7 @@
 """Django settings. Values come from the environment or backend/.env."""
 
 import os
+from importlib.util import find_spec
 from pathlib import Path
 
 from django.core.exceptions import ImproperlyConfigured
@@ -28,6 +29,10 @@ if not SECRET_KEY:
     SECRET_KEY = "insecure-key-for-local-development-only"
 
 ALLOWED_HOSTS = env_list("DJANGO_ALLOWED_HOSTS", "localhost,127.0.0.1")
+if os.getenv("RENDER"):
+    # Render sets these and terminates HTTPS in front of the app.
+    ALLOWED_HOSTS.append(os.environ["RENDER_EXTERNAL_HOSTNAME"])
+    SECURE_PROXY_SSL_HEADER = ("HTTP_X_FORWARDED_PROTO", "https")
 CSRF_TRUSTED_ORIGINS = env_list("DJANGO_CSRF_TRUSTED_ORIGINS")
 
 INSTALLED_APPS = [
@@ -37,6 +42,7 @@ INSTALLED_APPS = [
     "django.contrib.sessions",
     "django.contrib.messages",
     "django.contrib.staticfiles",
+    "django.contrib.humanize",
     "siem",
 ]
 
@@ -49,6 +55,7 @@ MIDDLEWARE = [
     "django.contrib.auth.middleware.AuthenticationMiddleware",
     "django.contrib.messages.middleware.MessageMiddleware",
     "django.middleware.clickjacking.XFrameOptionsMiddleware",
+    "siem.live.SiteRequestMiddleware",
 ]
 
 ROOT_URLCONF = "cyber_threat.urls"
@@ -106,7 +113,7 @@ AUTH_PASSWORD_VALIDATORS = [
 
 LOGIN_URL = "login"
 LOGIN_REDIRECT_URL = "dashboard"
-LOGOUT_REDIRECT_URL = "login"
+LOGOUT_REDIRECT_URL = "live"
 
 LANGUAGE_CODE = "en-us"
 TIME_ZONE = "Asia/Kolkata"
@@ -122,6 +129,11 @@ CSRF_COOKIE_SECURE = not DEBUG
 SIEM_ACTIVE_MODEL = os.getenv("SIEM_ACTIVE_MODEL", "trained").strip().lower()
 if SIEM_ACTIVE_MODEL not in {"trained", "federated"}:
     raise ImproperlyConfigured("SIEM_ACTIVE_MODEL must be 'trained' or 'federated'.")
+
+# Lets other systems send logs to POST /api/logs/. The endpoint is off when empty.
+SIEM_INGEST_TOKEN = os.getenv("SIEM_INGEST_TOKEN", "")
+# Training needs the packages in requirements-ml.txt.
+SIEM_TRAINING_AVAILABLE = all(find_spec(name) for name in ("tensorflow", "sklearn", "pandas"))
 
 LOG_DIR = BASE_DIR / "logs"
 LOG_DIR.mkdir(exist_ok=True)

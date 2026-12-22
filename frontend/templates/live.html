@@ -1,0 +1,25 @@
+{% extends "base.html" %}
+{% load static %}
+{% block title %}Live threat monitor | Adaptive AI SIEM{% endblock %}
+{% block content %}
+<h1>Live threat monitor</h1>
+<p class="lead">A CNN + LSTM model reads each log line and marks it benign, anomaly or attack.</p>
+
+<form class="panel" method="post" action="{% url 'Predict_CyberThreat_Type' %}">
+    {% csrf_token %}
+    <h2>Try it with your own log</h2>
+    <div class="field">
+        <label for="id_log_text">Security log</label>
+        {{ form.log_text }}
+    </div>
+    <button type="submit">Predict threat type</button>
+</form>
+
+<div id="live-events" data-url="{% url 'live_events' %}">{% include "_live_events.html" %}</div>
+
+<section class="panel">
+    <h2>Attack traffic worldwide</h2>
+    <div id="live-feed" data-url="{% url 'live_feed' %}"><p>Loading the DShield feed.</p></div>
+</section>
+<script src="{% static 'js/live.js' %}" defer></script>
+{% endblock %}

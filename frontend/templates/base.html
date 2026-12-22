@@ -10,21 +10,24 @@
 <body>
 <header class="site-header">
     <nav aria-label="Main">
-        <a class="brand" href="{% url 'login' %}">
+        <a class="brand" href="{% url 'live' %}">
             <img src="{% static 'images/logo.svg' %}" alt="" width="28" height="28">
             Adaptive AI SIEM
         </a>
-        {% if user.is_authenticated %}
         {% with page=request.resolver_match.url_name %}
-        <a href="{% url 'dashboard' %}"{% if page == 'dashboard' %} aria-current="page"{% endif %}>Dashboard</a>
+        <a href="{% url 'live' %}"{% if page == 'live' %} aria-current="page"{% endif %}>Live</a>
         <a href="{% url 'Predict_CyberThreat_Type' %}"{% if page == 'Predict_CyberThreat_Type' %} aria-current="page"{% endif %}>Classify a log</a>
-        {% endwith %}
+        {% if user.is_authenticated %}
+        <a href="{% url 'dashboard' %}"{% if page == 'dashboard' %} aria-current="page"{% endif %}>Dashboard</a>
         {% if user.is_staff %}<a href="{% url 'admin:index' %}">Admin</a>{% endif %}
         <form method="post" action="{% url 'logout' %}">
             {% csrf_token %}
             <button class="quiet" type="submit">Log out</button>
         </form>
+        {% else %}
+        <a href="{% url 'login' %}"{% if page == 'login' %} aria-current="page"{% endif %}>Log in</a>
         {% endif %}
+        {% endwith %}
     </nav>
 </header>
 <main class="{% block width %}{% endblock %}">

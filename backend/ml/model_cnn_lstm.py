@@ -6,8 +6,8 @@ from tensorflow.keras.layers import LSTM, Conv1D, Dense, Dropout, Flatten, MaxPo
 from . import config
 
 
-def build_model():
-    inputs = Input(shape=(config.N_FEATURES, 1))
+def build_model(n_features):
+    inputs = Input(shape=(n_features, 1))
     x = Conv1D(64, 3, activation="relu")(inputs)
     x = MaxPooling1D(2)(x)
     x = Dropout(0.3)(x)

@@ -1,0 +1,86 @@
+{
+  "trained": {
+    "accuracy": 0.9408695652173913,
+    "macro_f1": 0.9395307989683385,
+    "test_rows": 575,
+    "per_class": {
+      "Benign": {
+        "precision": 0.9715909090909091,
+        "recall": 0.855,
+        "f1-score": 0.9095744680851063,
+        "support": 200.0
+      },
+      "Anomaly": {
+        "precision": 0.8717948717948718,
+        "recall": 0.9714285714285714,
+        "f1-score": 0.918918918918919,
+        "support": 175.0
+      },
+      "Attack": {
+        "precision": 0.9803921568627451,
+        "recall": 1.0,
+        "f1-score": 0.9900990099009901,
+        "support": 200.0
+      }
+    },
+    "confusion_matrix": [
+      [
+        171,
+        25,
+        4
+      ],
+      [
+        5,
+        170,
+        0
+      ],
+      [
+        0,
+        0,
+        200
+      ]
+    ]
+  },
+  "federated": {
+    "accuracy": 0.92,
+    "macro_f1": 0.9181031700284893,
+    "test_rows": 575,
+    "per_class": {
+      "Benign": {
+        "precision": 0.9710982658959537,
+        "recall": 0.84,
+        "f1-score": 0.900804289544236,
+        "support": 200.0
+      },
+      "Anomaly": {
+        "precision": 0.8655913978494624,
+        "recall": 0.92,
+        "f1-score": 0.8919667590027701,
+        "support": 175.0
+      },
+      "Attack": {
+        "precision": 0.9259259259259259,
+        "recall": 1.0,
+        "f1-score": 0.9615384615384616,
+        "support": 200.0
+      }
+    },
+    "confusion_matrix": [
+      [
+        168,
+        25,
+        7
+      ],
+      [
+        5,
+        161,
+        9
+      ],
+      [
+        0,
+        0,
+        200
+      ]
+    ]
+  }
+}
