@@ -1,0 +1,65 @@
+{% extends "base.html" %}
+{% block title %}Dashboard | Adaptive AI SIEM{% endblock %}
+{% block content %}
+<h1>Dashboard</h1>
+<p class="lead">{% if user.is_staff %}Logs classified by all users.{% else %}Logs you have classified.{% endif %}</p>
+
+<dl class="tiles">
+    <div><dt>All logs</dt><dd>{{ total }}</dd></div>
+    {% for label, count in tiles %}
+    <div><dt>{{ label }}</dt><dd class="{{ label }}">{{ count }}</dd></div>
+    {% endfor %}
+</dl>
+
+{% if user.is_staff %}
+<section class="panel">
+    <h2>Model</h2>
+    {% if metrics %}
+    <div class="table-wrap">
+        <table>
+            <thead><tr><th scope="col">Model</th><th scope="col" class="number">Held-out accuracy</th><th scope="col" class="number">Macro F1</th></tr></thead>
+            <tbody>
+                {% for name, row in metrics.items %}
+                <tr><td>{{ name|capfirst }}</td><td class="number">{{ row.accuracy|floatformat:3 }}</td><td class="number">{{ row.macro_f1|floatformat:3 }}</td></tr>
+                {% endfor %}
+            </tbody>
+        </table>
+    </div>
+    {% else %}
+    <p>No model has been trained yet.</p>
+    {% endif %}
+    <p class="help">Training takes up to a minute. Keep this page open until it finishes.</p>
+    <div class="actions" style="margin-top: 16px">
+        <form method="post" action="{% url 'train_model' %}">{% csrf_token %}<button type="submit">Train model</button></form>
+        <form method="post" action="{% url 'federated_aggregation' %}">{% csrf_token %}<button class="quiet" type="submit">Run federated round</button></form>
+        <a class="button quiet" href="{% url 'Download_Trained_DataSets' %}">Download processed dataset</a>
+    </div>
+</section>
+{% elif not model_ready %}
+<section class="panel"><p style="margin: 0">The model is not trained yet, so logs cannot be classified. Ask an admin to train it.</p></section>
+{% endif %}
+
+<section class="panel">
+    <h2>Recent logs</h2>
+    {% if events %}
+    <div class="table-wrap">
+        <table>
+            <thead><tr><th scope="col">Time</th><th scope="col">Result</th><th scope="col">Score</th><th scope="col">Log</th>{% if user.is_staff %}<th scope="col">User</th>{% endif %}</tr></thead>
+            <tbody>
+                {% for event in events %}
+                <tr>
+                    <td class="nowrap">{{ event.created_at|date:"d M, H:i" }}</td>
+                    <td class="label {{ event.label }}">{{ event.label }}</td>
+                    <td>{% widthratio event.confidence 1 100 %}%</td>
+                    <td class="log">{{ event.log_text|truncatechars:160 }}</td>
+                    {% if user.is_staff %}<td>{{ event.user }}</td>{% endif %}
+                </tr>
+                {% endfor %}
+            </tbody>
+        </table>
+    </div>
+    {% else %}
+    <p>Nothing here yet. <a href="{% url 'Predict_CyberThreat_Type' %}">Classify your first log</a></p>
+    {% endif %}
+</section>
+{% endblock %}

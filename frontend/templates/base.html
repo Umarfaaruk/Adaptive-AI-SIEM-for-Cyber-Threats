@@ -1,0 +1,40 @@
+{% load static %}<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>{% block title %}Adaptive AI SIEM{% endblock %}</title>
+    <link rel="icon" href="{% static 'images/logo.svg' %}" type="image/svg+xml">
+    <link rel="stylesheet" href="{% static 'css/app.css' %}">
+</head>
+<body>
+<header class="site-header">
+    <nav aria-label="Main">
+        <a class="brand" href="{% url 'login' %}">
+            <img src="{% static 'images/logo.svg' %}" alt="" width="28" height="28">
+            Adaptive AI SIEM
+        </a>
+        {% if user.is_authenticated %}
+        {% with page=request.resolver_match.url_name %}
+        <a href="{% url 'dashboard' %}"{% if page == 'dashboard' %} aria-current="page"{% endif %}>Dashboard</a>
+        <a href="{% url 'Predict_CyberThreat_Type' %}"{% if page == 'Predict_CyberThreat_Type' %} aria-current="page"{% endif %}>Classify a log</a>
+        {% endwith %}
+        {% if user.is_staff %}<a href="{% url 'admin:index' %}">Admin</a>{% endif %}
+        <form method="post" action="{% url 'logout' %}">
+            {% csrf_token %}
+            <button class="quiet" type="submit">Log out</button>
+        </form>
+        {% endif %}
+    </nav>
+</header>
+<main class="{% block width %}{% endblock %}">
+    {% if messages %}
+    <ul class="messages" role="status">
+        {% for message in messages %}<li class="{{ message.tags }}">{{ message }}</li>{% endfor %}
+    </ul>
+    {% endif %}
+    {% block content %}{% endblock %}
+</main>
+<footer>Adaptive AI SIEM, developed by Mahmmed Umar Faaruk</footer>
+</body>
+</html>

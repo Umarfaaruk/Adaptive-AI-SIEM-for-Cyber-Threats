@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.ruff_cache/
+.DS_Store
+.idea/
+.vscode/
+
+# Generated locally
+backend/db.sqlite3
+backend/logs/
+backend/artifacts/
+backend/staticfiles/

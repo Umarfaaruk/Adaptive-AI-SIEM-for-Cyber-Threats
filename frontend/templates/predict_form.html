@@ -1,0 +1,12 @@
+{% extends "base.html" %}
+{% block title %}Classify a log | Adaptive AI SIEM{% endblock %}
+{% block width %}medium{% endblock %}
+{% block content %}
+<h1>Classify a log</h1>
+<p class="lead">Paste one security log line.</p>
+<form class="panel" method="post">
+    {% csrf_token %}
+    {% include "_fields.html" %}
+    <button type="submit">Predict threat type</button>
+</form>
+{% endblock %}
