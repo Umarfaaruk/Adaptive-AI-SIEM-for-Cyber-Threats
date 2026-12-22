@@ -2,6 +2,8 @@
 
 A prototype Security Information and Event Management (SIEM) tool. It classifies a security log line as **Benign**, **Anomaly** or **Attack** with a CNN + LSTM model, and simulates federated learning, where several clients improve one model without sharing their logs.
 
+**Live demo: https://adaptive-ai-siem.onrender.com** (the first visit can take up to a minute while the free server wakes up)
+
 ![Live monitor with threat counts and a stream of classified logs](docs/live.png)
 
 ## Features

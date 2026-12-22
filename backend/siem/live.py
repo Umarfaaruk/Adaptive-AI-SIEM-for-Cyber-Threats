@@ -16,7 +16,7 @@ from django.db.models import Count
 from django.http import HttpResponse
 from django.shortcuts import render
 from django.utils import timezone
-from django.views.decorators.http import require_GET
+from django.views.decorators.http import require_safe
 from ml import config, predictor
 from ml.generate_dataset import TEMPLATES, fill
 
@@ -105,13 +105,13 @@ def public_events():
     }
 
 
-@require_GET
+@require_safe
 def live(request):
     add_samples()
     return render(request, "live.html", {**public_events(), "form": LogForm()})
 
 
-@require_GET
+@require_safe
 def events(request):
     add_samples()
     return render(request, "_live_events.html", public_events())
@@ -143,7 +143,7 @@ def load_feed():
     }
 
 
-@require_GET
+@require_safe
 def feed(request):
     data = cache.get("dshield")
     if data is None:
@@ -157,6 +157,6 @@ def feed(request):
     return render(request, "_live_feed.html", {"feed": data})
 
 
-@require_GET
+@require_safe
 def healthz(request):
     return HttpResponse("ok", content_type="text/plain")
